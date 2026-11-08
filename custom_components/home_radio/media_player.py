@@ -37,6 +37,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import config_validation as cv, entity_platform
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
+from homeassistant.helpers.restore_state import RestoreEntity
 from homeassistant.helpers.event import async_call_later, async_track_state_change_event, async_track_time_interval
 from homeassistant.util import dt as dt_util
 
@@ -155,7 +156,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry, async_add_e
     )
 
 
-class HomeRadioPlayer(MediaPlayerEntity):
+class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
     _attr_has_entity_name = True
     _attr_name = None
     _attr_icon = "mdi:radio"
@@ -210,20 +211,52 @@ class HomeRadioPlayer(MediaPlayerEntity):
         self._heard_written = 0.0
         # When the player (VLC) last dropped out; short drop-outs don't make this entity unavailable.
         self._gone_since: float | None = None
+        # The station that was on before a restart: taken up again if VLC is still playing it.
+        self._restored_station: str | None = None
 
     # ---- lifecycle -------------------------------------------------------------------------
 
     async def async_added_to_hass(self) -> None:
+        await super().async_added_to_hass()
+        self._added_at = self.hass.loop.time()
+        last = await self.async_get_last_state()
+        if last is not None:
+            if last.attributes.get("kind") == KIND_STATION and last.attributes.get("station_id"):
+                self._restored_station = last.attributes["station_id"]
+            if not self._recent and isinstance(last.attributes.get("recent_searches"), list):
+                self._recent = [q for q in last.attributes["recent_searches"] if isinstance(q, str)][:20]
         self.async_on_remove(
             async_track_state_change_event(self.hass, [self._target], self._on_target_change)
         )
         self.async_on_remove(self._stations.add_listener(self.async_write_ha_state))
         self.async_on_remove(self._playlists.add_listener(self.async_write_ha_state))
         self.async_on_remove(async_track_time_interval(self.hass, self._tick, timedelta(seconds=1)))
+        self._adopt_restored()
+
+    @callback
+    def _adopt_restored(self) -> None:
+        """After a restart VLC may still be playing the station picked before it: show it again
+        instead of "idle". (A YouTube track can't carry on — its relay lived in the old HA.)"""
+        if self._restored_station is None or self._kind is not None:
+            return
+        tgt = self._tgt
+        if tgt is None or tgt.state in (STATE_UNAVAILABLE, STATE_UNKNOWN):
+            return  # VLC isn't up yet: try again when it is
+        if tgt.state not in (STATE_PLAYING, STATE_PAUSED, STATE_BUFFERING):
+            # VLC's first reading can come before it's caught up: give it a little while.
+            if self.hass.loop.time() - self._added_at > 90:
+                self._restored_station = None
+            return
+        station = self._stations.find(self._restored_station)
+        self._restored_station = None
+        if station is not None:
+            self._kind, self._station = KIND_STATION, station
+            dlog(self.hass, f"RESTORED station {station['id']} (VLC {tgt.state})")
 
     @callback
     def _on_target_change(self, event: Event[EventStateChangedData]) -> None:
         old, new = event.data["old_state"], event.data["new_state"]
+        self._adopt_restored()
         if new is None or new.state == STATE_UNAVAILABLE:
             if self._gone_since is None:
                 self._gone_since = self.hass.loop.time()
