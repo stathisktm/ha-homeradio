@@ -37,7 +37,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import config_validation as cv, entity_platform
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
-from homeassistant.helpers.event import async_track_state_change_event, async_track_time_interval
+from homeassistant.helpers.event import async_call_later, async_track_state_change_event, async_track_time_interval
 from homeassistant.util import dt as dt_util
 
 from .const import (
@@ -72,10 +72,13 @@ from . import mixer, spotify
 from .playlists import PlaylistStore
 from .stations import StationStore
 from .debuglog import dlog
+from .logos import display_logo
 from .stream_view import register_mix, short_url
 from .youtube import ResolvedAudio, YoutubeTrack, async_resolve, async_search
 
 _LOGGER = logging.getLogger(__name__)
+
+UNAVAILABLE_GRACE_S = 45
 
 SUPPORTED = (
     MediaPlayerEntityFeature.PLAY
@@ -205,6 +208,8 @@ class HomeRadioPlayer(MediaPlayerEntity):
         self._heard: tuple[int, float] | None = None
         self._heard_at: datetime | None = None
         self._heard_written = 0.0
+        # When the player (VLC) last dropped out; short drop-outs don't make this entity unavailable.
+        self._gone_since: float | None = None
 
     # ---- lifecycle -------------------------------------------------------------------------
 
@@ -219,6 +224,14 @@ class HomeRadioPlayer(MediaPlayerEntity):
     @callback
     def _on_target_change(self, event: Event[EventStateChangedData]) -> None:
         old, new = event.data["old_state"], event.data["new_state"]
+        if new is None or new.state == STATE_UNAVAILABLE:
+            if self._gone_since is None:
+                self._gone_since = self.hass.loop.time()
+                # re-check once the grace time is over, so a real outage does show
+                self.async_on_remove(async_call_later(
+                    self.hass, UNAVAILABLE_GRACE_S + 1, self._recheck_available))
+        else:
+            self._gone_since = None
         if old is None or new is None or old.state != new.state:
             dlog(self.hass, f"TARGET {old.state if old else None} -> {new.state if new else None} "
                             f"title={new.attributes.get('media_title') if new else None!r} kind={self._kind}")
@@ -259,6 +272,11 @@ class HomeRadioPlayer(MediaPlayerEntity):
                 self.hass.async_create_task(self._async_advance(1, autoplay=True))
         self.async_write_ha_state()
 
+    @callback
+    def _recheck_available(self, _now: datetime) -> None:
+        # (@callback: a plain lambda here would run in a worker thread)
+        self.async_write_ha_state()
+
     # ---- mirrored state ---------------------------------------------------------------------
 
     @property
@@ -268,7 +286,11 @@ class HomeRadioPlayer(MediaPlayerEntity):
     @property
     def available(self) -> bool:
         tgt = self._tgt
-        return tgt is not None and tgt.state != STATE_UNAVAILABLE
+        if tgt is not None and tgt.state != STATE_UNAVAILABLE:
+            return True
+        # VLC's telnet link drops for a few seconds now and then: ride that out instead of
+        # flickering between available and unavailable.
+        return self._gone_since is not None and self.hass.loop.time() - self._gone_since < UNAVAILABLE_GRACE_S
 
     @property
     def state(self) -> MediaPlayerState | None:
@@ -377,7 +399,8 @@ class HomeRadioPlayer(MediaPlayerEntity):
             "queue": [t.as_dict() for t in self._queue] if self._kind == KIND_YOUTUBE else [],
             "recent_searches": self._recent,
             "stations": [
-                {"id": s["id"], "name": s["name"], "logo": s.get("logo", ""), "category": s.get("category", "")}
+                {"id": s["id"], "name": s["name"], "logo": display_logo(s),
+                 "category": s.get("category", "")}
                 for s in self._stations.stations
             ],
             "target": self._target,

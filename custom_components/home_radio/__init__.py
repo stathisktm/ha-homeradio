@@ -14,6 +14,8 @@ from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.event import async_track_time_interval
 
 from .const import CARD_URL, CONF_TV_URLS, DOMAIN, SERVICE_REFRESH_STATIONS, STATION_SYNC_INTERVAL_S
+from . import logos
+from .logos import StationLogoView
 from .playlists import PlaylistStore
 from .stations import StationStore
 from .stream_view import MixStreamView, YoutubeStreamView
@@ -53,8 +55,12 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         hass.data[f"{DOMAIN}_view"] = True
         hass.http.register_view(YoutubeStreamView())
         hass.http.register_view(MixStreamView())
+        hass.http.register_view(StationLogoView())
     stations = StationStore(hass, entry.entry_id, tv_urls(entry))
     await stations.async_load()
+    entry.async_create_background_task(
+        hass, logos.async_prefetch(hass, list(stations.stations)), "home_radio_logo_prefetch"
+    )
     playlists = PlaylistStore(hass, entry.entry_id)
     await playlists.async_load()
     hass.data.setdefault(DOMAIN, {})[entry.entry_id] = {"stations": stations, "playlists": playlists}

@@ -24,7 +24,8 @@ const fmt = (s) => {
 };
 
 const STYLE = `
-:host { --hr-accent: var(--primary-color, #03a9f4); display:block; }
+:host { --hr-accent: var(--primary-color, #03a9f4); --hr-accent-2: color-mix(in srgb, var(--hr-accent) 55%, #000);
+  --hr-on-accent: var(--text-primary-color, #fff); display:block; }
 ha-card { display:block; position:relative; overflow:hidden; padding:0; }
 .hero { position:relative; padding:20px; color:#fff; min-height:170px; isolation:isolate; overflow:hidden; }
 [hidden] { display:none !important; }
@@ -32,7 +33,7 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
   filter:blur(38px) saturate(1.5) brightness(.55); transform:scale(1.15); z-index:-2; transition:background-image .6s; }
 .hero::after { content:""; position:absolute; inset:0; z-index:-1;
   background:linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.45)); }
-.hero.empty .bg { background:linear-gradient(135deg, var(--hr-accent), #6a1b9a); filter:none; }
+.hero.empty .bg { background:linear-gradient(135deg, var(--hr-accent), var(--hr-accent-2)); filter:none; }
 .top { display:flex; gap:18px; align-items:center; }
 .art { flex:none; width:118px; height:118px; border-radius:18px; background:#fff center/contain no-repeat;
   box-shadow:0 12px 30px rgba(0,0,0,.45); position:relative; overflow:hidden; }
@@ -71,10 +72,12 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
 .cat { font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--secondary-text-color); margin:4px 2px 10px; }
 .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(96px, 1fr)); gap:12px; margin-bottom:14px; }
 .st { border:0; background:none; padding:0; cursor:pointer; text-align:center; color:var(--primary-text-color); font:inherit; }
-.st .logo { aspect-ratio:1; border-radius:16px; background:#fff center/72% no-repeat; position:relative;
+.st .logo { aspect-ratio:1; border-radius:16px; background:#fff; position:relative; overflow:hidden;
+  border:1px solid var(--divider-color, rgba(127,127,127,.2)); display:grid; place-items:center;
   box-shadow:0 2px 8px rgba(0,0,0,.12); transition:transform .15s, box-shadow .2s; }
-.st .logo.text { display:grid; place-items:center; font-weight:800; font-size:1.4rem; color:#fff;
-  background:linear-gradient(135deg, var(--hr-accent), #7b1fa2); }
+.st .logo img { width:76%; height:76%; object-fit:contain; }
+.st .logo.text { font-weight:800; font-size:1.4rem; color:var(--hr-on-accent); border:0;
+  background:linear-gradient(135deg, var(--hr-accent), var(--hr-accent-2)); }
 .st:hover .logo { transform:translateY(-2px); box-shadow:0 8px 18px rgba(0,0,0,.18); }
 .st.on .logo { box-shadow:0 0 0 3px var(--hr-accent), 0 8px 18px rgba(0,0,0,.2); }
 .st .logo .eq { position:absolute; right:8px; bottom:8px; color:var(--hr-accent); }
@@ -82,7 +85,7 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
 .searchbox { display:flex; gap:8px; }
 .searchbox input { flex:1; min-width:0; padding:11px 14px; border-radius:12px; font:inherit;
   border:1px solid var(--divider-color, rgba(127,127,127,.3)); background:var(--secondary-background-color, transparent); color:var(--primary-text-color); }
-.searchbox button { border:0; border-radius:12px; padding:0 16px; background:var(--hr-accent); color:#fff; cursor:pointer; display:grid; place-items:center; }
+.searchbox button { border:0; border-radius:12px; padding:0 16px; background:var(--hr-accent); color:var(--hr-on-accent); cursor:pointer; display:grid; place-items:center; }
 .recent { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px; }
 .recent button { border:1px solid var(--divider-color, rgba(127,127,127,.3)); background:none; color:var(--primary-text-color);
   border-radius:99px; padding:5px 12px; font:inherit; font-size:.8rem; cursor:pointer; }
@@ -91,7 +94,7 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
   padding:6px; border-radius:12px; cursor:pointer; font:inherit; }
 .row:hover { background:var(--secondary-background-color, rgba(127,127,127,.1)); }
 .row.on { background:color-mix(in srgb, var(--hr-accent) 14%, transparent); }
-.row img { width:84px; height:48px; object-fit:cover; border-radius:8px; flex:none; background:#000; }
+.row img { width:84px; height:48px; object-fit:cover; border-radius:8px; flex:none; background:var(--secondary-background-color, #000); }
 .row .t { min-width:0; flex:1; }
 .row .t div:first-child { font-weight:600; font-size:.9rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 .row .t div:last-child { font-size:.78rem; color:var(--secondary-text-color); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -101,13 +104,14 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
   animation:spin .8s linear infinite; margin:24px auto; }
 @keyframes spin { to { transform:rotate(360deg); } }
 .pl { position:relative; }
-.pl .logo { background-size:cover; background-color:#222; }
+.pl .logo { background-size:cover; background-position:center; background-color:var(--secondary-background-color, #222); }
 .pl .count { position:absolute; left:8px; bottom:8px; font-size:.68rem; font-weight:700; color:#fff;
   background:rgba(0,0,0,.55); padding:2px 7px; border-radius:99px; }
 .pl .del { position:absolute; top:4px; right:4px; width:24px; height:24px; border:0; border-radius:50%; cursor:pointer;
   background:rgba(0,0,0,.55); color:#fff; font-size:15px; line-height:24px; padding:0; opacity:0; transition:opacity .2s; }
 .pl:hover .del, .pl:focus-within .del { opacity:1; }
 @media (hover: none) { .pl .del { opacity:.8; } }
+.hero.off .controls, .hero.off .vol, .hero.off .progress { opacity:.4; pointer-events:none; }
 @media (max-width: 420px) { .art { width:92px; height:92px; } .title { font-size:1.15rem; } }
 `;
 
@@ -133,6 +137,14 @@ class HomeRadioCard extends HTMLElement {
   }
 
   get _st() { return this._hass?.states[this._config.entity]; }
+
+  // Logos come through HA (fetched once and kept there): station sites often block or drop them.
+  // ?v= changes when the logo's source does, so browsers don't keep showing an old one.
+  _logo(s) {
+    let h = 0;
+    for (const c of String(s.logo || "")) h = (h * 31 + c.charCodeAt(0)) | 0;
+    return this._hass.hassUrl(`/api/home_radio/logo/${encodeURIComponent(s.id)}?v=${(h >>> 0).toString(36)}`);
+  }
 
   _call(service, data = {}, response = false) {
     return this._hass.callService(service.includes(".") ? service.split(".")[0] : "media_player",
@@ -201,6 +213,15 @@ class HomeRadioCard extends HTMLElement {
       const id = ev.target.closest(".st")?.dataset.id;
       if (id) this._call("home_radio.play_station", { station: id });
     });
+    // A logo that still can't load turns into the station's initials.
+    $('[data-pane="stations"]').addEventListener("error", (ev) => {
+      const img = ev.target;
+      if (img.tagName !== "IMG") return;
+      const logo = img.parentElement;
+      img.remove();
+      logo.classList.add("text");
+      logo.insertAdjacentText("afterbegin", logo.dataset.abbr || "");
+    }, true);
     $('[data-pane="lists"]').addEventListener("click", (ev) => {
       const tile = ev.target.closest(".pl");
       if (!tile) return;
@@ -265,11 +286,18 @@ class HomeRadioCard extends HTMLElement {
   _update() {
     const st = this._st, $ = this.$;
     if (!st || !$) return;
-    const a = st.attributes;
+    // An unavailable entity has no attributes: keep showing the last ones (stations, queue…).
+    const off = st.state === "unavailable";
+    if (!off) this._lastA = st.attributes;
+    const a = off ? (this._lastA || st.attributes) : st.attributes;
     const playing = st.state === "playing" || st.state === "buffering";
     const hero = $(".hero");
     hero.classList.toggle("playing", playing);
-    const img = a.entity_picture ? (a.entity_picture.startsWith("http") ? a.entity_picture : this._hass.hassUrl(a.entity_picture)) : "";
+    hero.classList.toggle("off", off);
+    const cur = a.kind === "station" && a.station_id ? (a.stations || []).find((s) => s.id === a.station_id && s.logo) : null;
+    const img = cur
+      ? this._logo(cur)
+      : a.entity_picture ? (a.entity_picture.startsWith("http") ? a.entity_picture : this._hass.hassUrl(a.entity_picture)) : "";
     hero.classList.toggle("empty", !img);
     if (this._img !== img) {
       this._img = img;
@@ -279,7 +307,7 @@ class HomeRadioCard extends HTMLElement {
       art.style.backgroundImage = img ? `url("${img}")` : "";
       art.innerHTML = img ? "" : svg(ICONS.radio, 44);
     }
-    $(".kind").textContent = st.state === "buffering" ? "Φόρτωση…" : a.kind === "youtube" ? "YouTube" : a.kind === "station" ? "Ραδιόφωνο" : "Home Radio";
+    $(".kind").textContent = off ? "Ο player δεν απαντά" : st.state === "buffering" ? "Φόρτωση…" : a.kind === "youtube" ? "YouTube" : a.kind === "station" ? "Ραδιόφωνο" : "Home Radio";
     $(".title").textContent = a.media_title || "Διάλεξε σταθμό ή τραγούδι";
     $(".artist").textContent = a.media_artist || (a.kind === "youtube" && a.youtube_query ? `«${a.youtube_query}»` : "");
     $(".main").innerHTML = svg(playing ? ICONS.pause : ICONS.play, 32);
@@ -302,8 +330,8 @@ class HomeRadioCard extends HTMLElement {
         ${names.length > 1 ? `<div class="cat">${esc(label(c))}</div>` : ""}
         <div class="grid">${cats[c].map((s) => `
           <button class="st${a.kind === "station" && a.station_id === s.id ? " on" : ""}" data-id="${esc(s.id)}">
-            <div class="logo${s.logo ? "" : " text"}" ${s.logo ? `style="background-image:url('${esc(s.logo)}')"` : ""}>
-              ${s.logo ? "" : esc(s.name.slice(0, 2))}
+            <div class="logo${s.logo ? "" : " text"}" data-abbr="${esc(s.name.slice(0, 2))}">
+              ${s.logo ? `<img loading="lazy" alt="" src="${esc(this._logo(s))}">` : esc(s.name.slice(0, 2))}
               ${a.kind === "station" && a.station_id === s.id && playing ? `<span class="eq"><i></i><i></i><i></i><i></i></span>` : ""}
             </div>
             <div class="name">${esc(s.name)}</div>
