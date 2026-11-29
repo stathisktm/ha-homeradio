@@ -29,13 +29,20 @@ def _from_tv(item: dict[str, Any]) -> dict[str, str] | None:
     # Logos picked from a file on the TV are content:// URIs only that TV can open.
     if not logo.startswith("http"):
         logo = ""
-    return {
+    station = {
         "id": item["id"],
         "name": item.get("name") or item["id"],
         "url": item["streamUrl"],
         "logo": logo,
         "category": item.get("category") or "",
     }
+    for key in ("city", "genre", "freq"):
+        if item.get(key):
+            station[key] = item[key]
+    # The TV app's favorites, in the order set there (0 = first); absent = not a favorite.
+    if isinstance(item.get("fav"), int) and item["fav"] >= 0:
+        station["fav"] = item["fav"]
+    return station
 
 
 class StationStore:
@@ -53,14 +60,20 @@ class StationStore:
 
     async def async_load(self) -> None:
         saved = await self._store.async_load()
-        if saved and saved.get("stations"):
+        path = Path(__file__).parent / "stations.json"
+        bundled = await self.hass.async_add_executor_job(
+            lambda: json.loads(path.read_text(encoding="utf-8"))
+        )
+        if saved and saved.get("stations") and any("fav" in s for s in saved["stations"]):
             self.stations = saved["stations"]
             self.source = saved.get("source", "tv")
+        elif saved and saved.get("stations"):
+            # Saved by an older TV app (no favorites, 19 stations): the bundled 581 with their
+            # favorites win until the TV answers again; hand-added TV stations are kept.
+            known = {s["id"] for s in bundled}
+            self.stations = bundled + [s for s in saved["stations"] if s["id"] not in known]
         else:
-            path = Path(__file__).parent / "stations.json"
-            self.stations = await self.hass.async_add_executor_job(
-                lambda: json.loads(path.read_text(encoding="utf-8"))
-            )
+            self.stations = bundled
 
     async def async_sync(self) -> bool:
         """Takes the first TV that answers; keeps the current list if none does."""
@@ -87,6 +100,17 @@ class StationStore:
                 _LOGGER.info("home_radio: %d stations synced from %s", len(stations), base)
             return True
         return False
+
+    @property
+    def favorites(self) -> list[dict[str, Any]]:
+        """Favorite stations in the TV app's order; the whole list when none are marked."""
+        favs = sorted((s for s in self.stations if "fav" in s), key=lambda s: s["fav"])
+        return favs or self.stations
+
+    def queue_for(self, station_id: str) -> list[dict[str, Any]]:
+        """What next/previous walk: the favorites for a favorite, otherwise every station."""
+        favs = self.favorites
+        return favs if any(s["id"] == station_id for s in favs) else self.stations
 
     def find(self, key: str) -> dict[str, str] | None:
         key_l = key.strip().lower()

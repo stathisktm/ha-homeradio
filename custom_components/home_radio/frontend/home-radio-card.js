@@ -82,6 +82,12 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
 .st.on .logo { box-shadow:0 0 0 3px var(--hr-accent), 0 8px 18px rgba(0,0,0,.2); }
 .st .logo .eq { position:absolute; right:8px; bottom:8px; color:var(--hr-accent); }
 .st .name { font-size:.8rem; margin-top:6px; line-height:1.2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.stbar { display:flex; gap:6px; align-items:center; margin-bottom:12px; flex-wrap:wrap; }
+.stbar button { border:1px solid var(--divider-color, rgba(127,127,127,.3)); background:none; color:var(--primary-text-color);
+  border-radius:99px; padding:6px 12px; font:inherit; font-size:.82rem; cursor:pointer; white-space:nowrap; }
+.stbar button.on { background:var(--hr-accent); color:var(--hr-on-accent); border-color:transparent; }
+.stbar input { flex:1; min-width:120px; padding:7px 12px; border-radius:99px; font:inherit; font-size:.85rem;
+  border:1px solid var(--divider-color, rgba(127,127,127,.3)); background:var(--secondary-background-color, transparent); color:var(--primary-text-color); }
 .searchbox { display:flex; gap:8px; }
 .searchbox input { flex:1; min-width:0; padding:11px 14px; border-radius:12px; font:inherit;
   border:1px solid var(--divider-color, rgba(127,127,127,.3)); background:var(--secondary-background-color, transparent); color:var(--primary-text-color); }
@@ -98,6 +104,9 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
 .row .t { min-width:0; flex:1; }
 .row .t div:first-child { font-weight:600; font-size:.9rem; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 .row .t div:last-child { font-size:.78rem; color:var(--secondary-text-color); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.row .enq { flex:none; width:34px; height:34px; border:0; border-radius:50%; cursor:pointer; font-size:1.3rem; line-height:34px;
+  padding:0; color:var(--hr-on-accent); background:linear-gradient(135deg, var(--hr-accent), var(--hr-accent-2)); }
+.row .enq.done { font-size:1rem; opacity:.7; }
 .row .d { font-size:.78rem; color:var(--secondary-text-color); font-variant-numeric:tabular-nums; }
 .muted { color:var(--secondary-text-color); text-align:center; padding:24px 8px; }
 .spin { width:22px; height:22px; border:3px solid rgba(127,127,127,.25); border-top-color:var(--hr-accent); border-radius:50%;
@@ -179,7 +188,10 @@ class HomeRadioCard extends HTMLElement {
           <div class="vol"><button data-a="mute">${svg(ICONS.vol, 22)}</button><input type="range" min="0" max="100" step="1"></div>
         </div>
         <div class="tabs">${this._config.tabs.map((t) => `<button data-tab="${t}">${tabNames[t] || t}</button>`).join("")}</div>
-        <div class="pane" data-pane="stations"></div>
+        <div class="pane" data-pane="stations">
+          <div class="stbar"><button data-f="fav">★ Αγαπημένα</button><button data-f="all">Όλοι</button><input type="search" placeholder="Αναζήτηση σταθμού, πόλης, είδους…"></div>
+          <div class="stlist"></div>
+        </div>
         <div class="pane" data-pane="youtube">
           <form class="searchbox"><input placeholder="Αναζήτηση, ή link λίστας Spotify / YouTube…" enterkeyhint="search"><button>${svg(ICONS.search, 22)}</button></form>
           <div class="recent"></div><div class="list results"><div class="muted">Γράψε καλλιτέχνη, τραγούδι ή είδος.</div></div>
@@ -189,6 +201,7 @@ class HomeRadioCard extends HTMLElement {
       </ha-card>`;
     const $ = (s) => root.querySelector(s);
     this.$ = $;
+    $(".stbar input").value = this._stQuery || "";
 
     root.querySelector(".controls").addEventListener("click", (ev) => {
       const a = ev.target.closest("button")?.dataset.a;
@@ -208,6 +221,17 @@ class HomeRadioCard extends HTMLElement {
     $(".tabs").addEventListener("click", (ev) => {
       const t = ev.target.closest("button")?.dataset.tab;
       if (t) { this._tab = t; this._update(); }
+    });
+    // Favorites (set on the TV app, same order) or every station, narrowed by the search box.
+    $(".stbar").addEventListener("click", (ev) => {
+      const f = ev.target.closest("button")?.dataset.f;
+      if (f) { this._stFilter = f; this._stKey = undefined; this._update(); }
+    });
+    $(".stbar input").addEventListener("input", (ev) => {
+      this._stQuery = ev.target.value;
+      if (this._stQuery.trim() && this._stFilter !== "all") this._stFilter = "all";
+      this._stKey = undefined;
+      this._update();
     });
     $('[data-pane="stations"]').addEventListener("click", (ev) => {
       const id = ev.target.closest(".st")?.dataset.id;
@@ -238,7 +262,18 @@ class HomeRadioCard extends HTMLElement {
     });
     const playRow = (ev) => {
       const row = ev.target.closest(".row");
-      if (row) this._call("home_radio.play_youtube", { url: row.dataset.url, ...(row.dataset.q ? { query: row.dataset.q } : {}) });
+      if (!row) return;
+      // "+" queues the song after the ones added before it; YouTube's Mix follows them.
+      if (ev.target.closest(".enq")) {
+        const t = (this._results?.items || [])[+row.dataset.i] || {};
+        this._call("home_radio.enqueue_youtube", { url: row.dataset.url, title: t.title || "", channel: t.channel || "",
+          duration: t.duration || 0 });
+        const b = ev.target.closest(".enq");
+        b.classList.add("done");
+        b.textContent = "✓";
+        return;
+      }
+      this._call("home_radio.play_youtube", { url: row.dataset.url, ...(row.dataset.q ? { query: row.dataset.q } : {}) });
     };
     $(".results").addEventListener("click", playRow);
     // A queue row jumps to that place in the queue (Spotify songs have no YouTube link until then).
@@ -267,20 +302,21 @@ class HomeRadioCard extends HTMLElement {
       const res = await this._call("home_radio.search_youtube", { query: q }, true);
       const items = res?.response?.[this._config.entity]?.results || res?.response?.results || [];
       this._results = { q, items };
-      this._renderRows(list, items, q, null);
+      this._renderRows(list, items, q, null, true);
     } catch (e) {
       list.innerHTML = `<div class="muted">Η αναζήτηση απέτυχε.</div>`;
     }
   }
 
-  _renderRows(el, items, q, activeIndex) {
+  _renderRows(el, items, q, activeIndex, enqueue = false) {
     if (!items.length) { el.innerHTML = `<div class="muted">Τίποτα εδώ ακόμα.</div>`; return; }
     el.innerHTML = items.map((t, i) => `
-      <button class="row${i === activeIndex ? " on" : ""}" data-i="${i}" data-url="${esc(t.url)}" data-q="${esc(q || "")}">
+      <div role="button" tabindex="0" class="row${i === activeIndex ? " on" : ""}" data-i="${i}" data-url="${esc(t.url)}" data-q="${esc(q || "")}">
         <img loading="lazy" src="${esc(t.thumbnail)}" alt="">
         <div class="t"><div>${esc(t.title)}</div><div>${esc(t.channel)}</div></div>
         <span class="d">${t.duration ? fmt(t.duration) : ""}</span>
-      </button>`).join("");
+        ${enqueue ? `<button class="enq" title="Στην ουρά">+</button>` : ""}
+      </div>`).join("");
   }
 
   _update() {
@@ -318,15 +354,24 @@ class HomeRadioCard extends HTMLElement {
     for (const b of this.shadowRoot.querySelectorAll(".tabs button")) b.classList.toggle("on", b.dataset.tab === this._tab);
     for (const p of this.shadowRoot.querySelectorAll(".pane")) p.hidden = p.dataset.pane !== this._tab;
 
-    const stations = a.stations || [];
-    const key = JSON.stringify(stations) + "|" + a.station_id + "|" + (a.kind === "station" && playing);
+    const allStations = a.stations || [];
+    const favs = allStations.filter((s) => s.fav !== undefined && s.fav >= 0).sort((x, y) => x.fav - y.fav);
+    this._stFilter ||= favs.length ? "fav" : "all";
+    const norm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ");
+    const needle = norm((this._stQuery || "").trim());
+    const stations = (this._stFilter === "fav" && favs.length ? favs : allStations)
+      .filter((s) => !needle || norm(`${s.name} ${s.city || ""} ${s.genre || ""} ${s.freq || ""}`).includes(needle));
+    const key = JSON.stringify(allStations) + "|" + a.station_id + "|" + (a.kind === "station" && playing) + "|" + this._stFilter + "|" + needle;
     if (this._stKey !== key) {
       this._stKey = key;
-      const cats = {};
-      for (const s of stations) (cats[s.category || ""] ||= []).push(s);
+      for (const b of this.shadowRoot.querySelectorAll(".stbar button")) {
+        b.classList.toggle("on", b.dataset.f === this._stFilter);
+        b.textContent = b.dataset.f === "fav" ? `★ Αγαπημένα (${favs.length})` : `Όλοι (${allStations.length})`;
+      }
+      const cats = { "": stations };
       const names = Object.keys(cats);
-      const label = (c) => ({ greek: "Ελληνικοί", "": "Σταθμοί" })[c] || c;
-      $('[data-pane="stations"]').innerHTML = stations.length ? names.map((c) => `
+      const label = () => "";
+      $(".stlist").innerHTML = stations.length ? names.map((c) => `
         ${names.length > 1 ? `<div class="cat">${esc(label(c))}</div>` : ""}
         <div class="grid">${cats[c].map((s) => `
           <button class="st${a.kind === "station" && a.station_id === s.id ? " on" : ""}" data-id="${esc(s.id)}">
@@ -335,7 +380,7 @@ class HomeRadioCard extends HTMLElement {
               ${a.kind === "station" && a.station_id === s.id && playing ? `<span class="eq"><i></i><i></i><i></i><i></i></span>` : ""}
             </div>
             <div class="name">${esc(s.name)}</div>
-          </button>`).join("")}</div>`).join("") : `<div class="muted">Δεν υπάρχουν σταθμοί.</div>`;
+          </button>`).join("")}</div>`).join("") : `<div class="muted">${needle ? "Δεν βρέθηκε σταθμός." : "Δεν υπάρχουν σταθμοί."}</div>`;
       $('[data-pane="stations"]').classList.toggle("playing", playing);
     }
 

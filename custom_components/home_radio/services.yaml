@@ -23,6 +23,28 @@ play_youtube:
       example: https://www.youtube.com/watch?v=dQw4w9WgXcQ
       selector:
         text:
+enqueue_youtube:
+  target:
+    entity:
+      integration: home_radio
+      domain: media_player
+  fields:
+    url:
+      required: true
+      example: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+      selector:
+        text:
+    title:
+      selector:
+        text:
+    channel:
+      selector:
+        text:
+    duration:
+      selector:
+        number:
+          min: 0
+          max: 36000
 search_youtube:
   target:
     entity:

@@ -137,6 +137,28 @@
           "description": "0 to 12."
         }
       }
+    },
+    "enqueue_youtube": {
+      "name": "Queue YouTube song",
+      "description": "Puts a YouTube song after what's playing and after the songs queued before it; YouTube's Mix carries on after them.",
+      "fields": {
+        "url": {
+          "name": "Video URL",
+          "description": "The YouTube video to queue."
+        },
+        "title": {
+          "name": "Title",
+          "description": "Shown in the queue."
+        },
+        "channel": {
+          "name": "Channel",
+          "description": "Shown in the queue."
+        },
+        "duration": {
+          "name": "Duration",
+          "description": "Seconds."
+        }
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 """End-to-end checks against a real Home Assistant core, with the VLC player replaced by a fake
 media_player entity: every command Home Radio sends it is recorded, and its state is driven by hand."""
 
-from unittest.mock import patch
+from unittest.mock import AsyncMock, patch
 
 import pytest
 from pytest_homeassistant_custom_component.common import (
@@ -147,17 +147,21 @@ async def test_select_source_plays_station_and_shows_icy(hass, calls):
 
 
 async def test_youtube_queue_and_autoplay(hass, calls):
-    with patch(f"{MP}.async_search", return_value=_tracks()) as srch, patch(f"{MP}.async_resolve", side_effect=_resolved):
+    with patch(f"{MP}.async_search", return_value=_tracks()) as srch, patch(f"{MP}.async_resolve", side_effect=_resolved), \
+            patch(f"{MP}.async_mix", AsyncMock(return_value=_tracks(4, "m"))):
         await hass.services.async_call(DOMAIN, "play_youtube", {"entity_id": ENTITY, "query": "rock"}, blocking=True)
+        await hass.async_block_till_done()
         assert last_url(calls) == "https://audio/v0"
         await _target(hass, "playing", media_position=10, media_duration=200)
         st = hass.states.get(ENTITY)
         assert st.attributes["kind"] == "youtube" and st.attributes["queue_index"] == 0
-        assert len(st.attributes["queue"]) == 5 and st.attributes["recent_searches"] == ["rock"]
+        # the first result, then YouTube's Mix for it — not the other search results
+        assert [t["video_id"] for t in st.attributes["queue"]] == ["v0", "m0", "m1", "m2", "m3"]
+        assert st.attributes["recent_searches"] == ["rock"]
         assert st.attributes["media_duration"] == 200
         # the track ends on its own -> the next one plays
         await _target(hass, "idle")
-        assert last_url(calls) == "https://audio/v1"
+        assert last_url(calls) == "https://audio/m0"
         # a user stop must NOT advance
         await _target(hass, "playing")
         n = len(plays(calls))
@@ -166,10 +170,10 @@ async def test_youtube_queue_and_autoplay(hass, calls):
         assert len(plays(calls)) == n
         # play resumes the same track; previous goes back
         await hass.services.async_call("media_player", "media_play", {"entity_id": ENTITY}, blocking=True)
-        assert last_url(calls) == "https://audio/v1"
+        assert last_url(calls) == "https://audio/m0"
         await hass.services.async_call("media_player", "media_previous_track", {"entity_id": ENTITY}, blocking=True)
         assert last_url(calls) == "https://audio/v0"
-        # the card plays a chosen result with the search as its queue (search is cached)
+        # the card plays a chosen result (the search is cached, not run again)
         await hass.services.async_call(DOMAIN, "play_youtube", {"entity_id": ENTITY, "query": "rock",
                                        "url": "https://www.youtube.com/watch?v=v3"}, blocking=True)
         assert last_url(calls) == "https://audio/v3"
@@ -177,15 +181,17 @@ async def test_youtube_queue_and_autoplay(hass, calls):
 
 
 async def test_autoplay_fetches_more_at_end(hass, calls):
-    with patch(f"{MP}.async_search", side_effect=[_tracks(2, "a"), _tracks(3, "b")]), \
+    """Without a readable Mix, a bigger page of the same search fills the queue instead."""
+    with patch(f"{MP}.async_search", side_effect=[_tracks(2, "a"), _tracks(3, "b"), _tracks(2, "c")]), \
          patch(f"{MP}.async_resolve", side_effect=_resolved):
         await hass.services.async_call(DOMAIN, "play_youtube", {"entity_id": ENTITY, "query": "x"}, blocking=True)
+        await hass.async_block_till_done()
+        assert len(hass.states.get(ENTITY).attributes["queue"]) == 4  # a0 + b0..b2
         await hass.services.async_call("media_player", "media_next_track", {"entity_id": ENTITY}, blocking=True)
-        assert last_url(calls) == "https://audio/a1"
+        assert last_url(calls) == "https://audio/b0"
         await _target(hass, "playing")
         await _target(hass, "idle")
-        assert last_url(calls) == "https://audio/b0"
-        assert len(hass.states.get(ENTITY).attributes["queue"]) == 5
+        assert last_url(calls) == "https://audio/b1"
 
 
 async def test_unresolvable_track_is_skipped(hass, calls):
@@ -212,9 +218,11 @@ async def test_search_response_volume_and_text(hass, calls):
 async def test_browse_and_play_media(hass, calls):
     player = next(iter(hass.data[DOMAIN].values()))["player"]
     root = await player.async_browse_media()
-    assert [c.media_content_id for c in root.children] == ["stations", "recent"]
+    assert [c.media_content_id for c in root.children] == ["stations", "all_stations", "recent"]
     stations = await player.async_browse_media("home_radio", "stations")
-    assert len(stations.children) == 19
+    assert len(stations.children) == 19  # the favorites
+    everything = await player.async_browse_media("home_radio", "all_stations")
+    assert len(everything.children) > 500
     pick = stations.children[2].media_content_id
     await hass.services.async_call("media_player", "play_media", {"entity_id": ENTITY,
         "media_content_id": pick, "media_content_type": "station"}, blocking=True)
@@ -566,3 +574,64 @@ async def test_youtube_music_list_plays_and_is_kept(hass, calls):
             "entity_id": ENTITY, "media_content_id": "list:ytlist:OLAK5uy_abcdefghijk@2",
             "media_content_type": "playlist"}, blocking=True)
         assert last_url(calls) == "https://audio/m2" and not srch.called
+
+
+async def test_tv_favorites_order_source_list_and_next(hass, aioclient_mock):
+    """The TV app's favorites (with their order) drive the source list, and next/previous stay
+    inside them while a favorite plays; a non-favorite steps through every station."""
+    aioclient_mock.get("http://tv:8698/stations", json=[
+        {"id": "b", "name": "B", "streamUrl": "http://s/b", "logoUrl": "", "category": "greek", "fav": 1},
+        {"id": "a", "name": "A", "streamUrl": "http://s/a", "logoUrl": "", "category": "greek", "fav": 0},
+        {"id": "x", "name": "X", "streamUrl": "http://s/x", "logoUrl": "", "category": "greek", "fav": -1, "genre": "Ροκ"},
+    ])
+    await _fake_vlc(hass)
+    entry = MockConfigEntry(domain=DOMAIN, data={"target": TARGET, "tv_urls": "http://tv:8698"})
+    entry.add_to_hass(hass)
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done()
+    st = hass.states.get(ENTITY)
+    assert st.attributes["source_list"] == ["A", "B"]
+    assert [s.get("fav") for s in st.attributes["stations"]] == [1, 0, None]
+    assert st.attributes["stations"][2]["genre"] == "Ροκ"
+
+    async def play_then_next(station):
+        await hass.services.async_call(DOMAIN, "play_station", {"entity_id": ENTITY, "station": station}, blocking=True)
+        await hass.services.async_call("media_player", "media_next_track", {"entity_id": ENTITY}, blocking=True)
+        return hass.states.get(ENTITY).attributes["station_id"]
+
+    assert await play_then_next("b") == "a"  # wraps within the favorites, never reaches X
+    assert await play_then_next("x") == "b"  # X is not a favorite: the whole list
+
+
+async def test_search_pick_continues_into_youtubes_mix(hass, calls):
+    """A song picked from a search is followed by YouTube's own Mix for it, not the next result."""
+    mix = AsyncMock(return_value=_tracks(3, "m"))
+    with patch(f"{MP}.async_search", return_value=_tracks()), patch(f"{MP}.async_resolve", side_effect=_resolved),             patch(f"{MP}.async_mix", mix):
+        await hass.services.async_call(DOMAIN, "play_youtube", {"entity_id": ENTITY, "query": "rock",
+                                       "url": "https://www.youtube.com/watch?v=v2"}, blocking=True)
+        await hass.async_block_till_done()
+        assert last_url(calls) == "https://audio/v2"
+        assert mix.call_args.args[1] == "v2"
+        assert [t["video_id"] for t in hass.states.get(ENTITY).attributes["queue"]] == ["v2", "m0", "m1", "m2"]
+        await hass.services.async_call("media_player", "media_next_track", {"entity_id": ENTITY}, blocking=True)
+        assert last_url(calls) == "https://audio/m0"
+
+
+async def test_plus_queues_songs_in_order_then_the_mix(hass, calls):
+    """"+" puts songs after the playing one and after each other, the Mix goes after them."""
+    mix = AsyncMock(side_effect=lambda hass_, vid, size: _tracks(3, f"m{vid}-"))
+    with patch(f"{MP}.async_search", return_value=_tracks()), patch(f"{MP}.async_resolve", side_effect=_resolved), \
+            patch(f"{MP}.async_mix", mix):
+        await hass.services.async_call(DOMAIN, "play_youtube", {"entity_id": ENTITY, "query": "rock"}, blocking=True)
+        await hass.async_block_till_done()
+        ids = lambda: [t["video_id"] for t in hass.states.get(ENTITY).attributes["queue"]]  # noqa: E731
+        assert ids() == ["v0", "mv0-0", "mv0-1", "mv0-2"]
+        for vid in ("a", "b"):
+            await hass.services.async_call(DOMAIN, "enqueue_youtube", {"entity_id": ENTITY,
+                "url": f"https://www.youtube.com/watch?v={vid}", "title": vid.upper()}, blocking=True)
+        await hass.async_block_till_done()
+        assert ids()[:3] == ["v0", "a", "b"]  # the old Mix is out, the added songs in order
+        await hass.services.async_call("media_player", "media_next_track", {"entity_id": ENTITY}, blocking=True)
+        await hass.async_block_till_done()
+        assert last_url(calls) == "https://audio/a"
+        assert ids()[:3] == ["v0", "a", "b"] and ids()[3:] == ["ma-0", "ma-1", "ma-2"]  # Mix after the added songs

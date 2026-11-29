@@ -25,6 +25,7 @@ RECENT_SEARCHES = 12
 SERVICE_PLAY_STATION = "play_station"
 SERVICE_PLAY_YOUTUBE = "play_youtube"
 SERVICE_SEARCH_YOUTUBE = "search_youtube"
+SERVICE_ENQUEUE_YOUTUBE = "enqueue_youtube"
 SERVICE_REFRESH_STATIONS = "refresh_stations"
 SERVICE_PLAY_CAST = "play_cast"
 SERVICE_PLAY_SPOTIFY = "play_spotify"

@@ -135,6 +135,36 @@ def _playlist(list_id: str, size: int) -> tuple[str, list[YoutubeTrack]] | None:
     return (info.get("title") or "YouTube"), tracks
 
 
+def _mix(video_id: str, size: int) -> list[YoutubeTrack]:
+    """YouTube's own Mix for a video (watch?v=ID&list=RDID — what YouTube / YouTube Music play
+    after it), without the video itself. The /playlist?list=RD… form is refused by YouTube."""
+    import yt_dlp
+
+    opts = {"quiet": True, "no_warnings": True, "extract_flat": True, "skip_download": True, "playlistend": size + 1}
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}&list=RD{video_id}", download=False)
+    return [
+        YoutubeTrack(
+            video_id=e["id"],
+            url=f"https://www.youtube.com/watch?v={e['id']}",
+            title=e.get("title") or "",
+            channel=e.get("channel") or e.get("uploader") or "",
+            duration=int(e.get("duration") or 0),
+            thumbnail=_thumb(e["id"]),
+        )
+        for e in (info or {}).get("entries") or []
+        if e and e.get("id") and e["id"] != video_id and e.get("live_status") != "is_live"
+    ]
+
+
+async def async_mix(hass: HomeAssistant, video_id: str, size: int = 25) -> list[YoutubeTrack]:
+    try:
+        return await hass.async_add_executor_job(_mix, video_id, size)
+    except Exception as err:  # noqa: BLE001 - yt-dlp raises many kinds; a missing mix just means "use the search"
+        _LOGGER.debug("home_radio: no mix for %s: %s", video_id, err)
+        return []
+
+
 async def async_playlist(hass: HomeAssistant, list_id: str, size: int = 300) -> tuple[str, list[YoutubeTrack]] | None:
     try:
         return await hass.async_add_executor_job(_playlist, list_id, size)

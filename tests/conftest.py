@@ -31,3 +31,13 @@ def _mixer_only_when_asked(request):
 
     with patch("custom_components.home_radio.mixer.AVAILABLE", False):
         yield
+
+
+@pytest.fixture(autouse=True)
+def _no_live_mix(request):
+    """YouTube's Mix is network; tests get none (so autoplay falls back to the search) unless
+    they patch media_player.async_mix themselves."""
+    from unittest.mock import AsyncMock, patch
+
+    with patch("custom_components.home_radio.media_player.async_mix", AsyncMock(return_value=[])):
+        yield

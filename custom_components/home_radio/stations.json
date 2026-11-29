@@ -4,132 +4,5468 @@
   "name": "Vanilla Radio",
   "url": "https://stream.vanillaradio.com:8003/live",
   "logo": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 0
  },
  {
   "id": "mad_radio",
   "name": "Mad Radio 106.2",
   "url": "https://mediaserver.mad.tv/stream",
   "logo": "https://mad.tv/wp-content/uploads/2020/06/mad-dark.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 1
  },
  {
   "id": "athens_dj",
   "name": "Athens DeeJay 95.2",
   "url": "https://netradio.live24.gr/athensdeejay",
   "logo": "https://www.atticaradios.gr/content/images/covers/deejay-player.jpg",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "95.2",
+  "fav": 2
  },
  {
   "id": "best_radio",
   "name": "Best Radio",
   "url": "http://best926live.mdc.akamaized.net/strmBest/userBest/chunks.m3u8",
   "logo": "https://www.atticaradios.gr/content/images/covers/best-player.jpg",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "92.6",
+  "fav": 3
  },
  {
   "id": "fly_909",
   "name": "Fly FM",
   "url": "http://eco.onestreaming.com:8602/;",
   "logo": "",
-  "category": "greek"
+  "category": "greek",
+  "fav": 4
  },
  {
   "id": "hit_fm",
   "name": "Hit FM",
   "url": "https://n10a-eu.rcs.revma.com/e4661aft4c3vv?rj-ttl=5&rj-tok=AAABnRbVaDAA1aczyKJ3F05MOw",
   "logo": "https://resources.live24.gr/resources/images/stations/0ee12f2d-3bbc-4d01-befc-b8edc3c229b6.jpg",
-  "category": "greek"
+  "category": "greek",
+  "fav": 5
  },
  {
   "id": "pepper_963",
   "name": "Pepper 96.6",
   "url": "https://netradio.live24.gr/pepper9660",
   "logo": "https://www.pepper966.gr/wp-content/uploads/2020/01/Pepper-radio-new-logo.jpg",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening",
+  "freq": "96",
+  "fav": 6
  },
  {
   "id": "sfaira",
   "name": "Sfera 102.2",
   "url": "https://sfera.live24.gr/sfera4132",
   "logo": "https://sfera.gr/assets/gifs/Sfera-gif.gif",
-  "category": "greek"
+  "category": "greek",
+  "fav": 7
  },
  {
   "id": "kiss_fm",
   "name": "Kiss FM 92.9",
   "url": "https://kissfm.live24.gr/kissfmathens",
   "logo": "https://www.kiss929.gr/sites/all/themes/kiss/images/logo-kiss-2023.jpg",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop",
+  "freq": "92.9",
+  "fav": 8
  },
  {
   "id": "lampsi_fm",
   "name": "Lampsi FM 92.3",
   "url": "https://az11.yesstreaming.net:8140/radio.mp3",
   "logo": "https://cdn.e-radio.gr/logos/gr/big/lampsifm.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 9
  },
  {
   "id": "rythmos_fm",
   "name": "Rythmos FM",
   "url": "http://ample.radiojar.com/aw1w2xfx1vduv.mp3",
   "logo": "https://api.soundis.gr/resized/streams/2024/01/29/rythmos-logo-red-star_a678fca2aee4e0439592c1be8bf9e5a9.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 10
  },
  {
   "id": "menta_radio",
   "name": "Menta 88",
   "url": "https://netradio.live24.gr/menta88ath",
   "logo": "https://menta88.gr/wp-content/uploads/2021/12/-LOGO-02-2021-e1639364215612.jpg",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "88",
+  "fav": 11
  },
  {
   "id": "en_lefko",
   "name": "En Lefko 87.7",
   "url": "https://n12a-eu.rcs.revma.com/trm75ret4c3vv?rj-ttl=5&rj-tok=AAABnHLBW28A7OTR3a298An3Yg",
   "logo": "https://mmo.aiircdn.com/342/5e62318b7f017.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 12
  },
  {
   "id": "dromos_fm",
   "name": "Dromos 89.8",
   "url": "https://netradio.live24.gr/dromos2",
   "logo": "https://www.dromosfm.gr/wp-content/uploads/2017/03/dromosfmlogo3d-retina.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 13
  },
  {
   "id": "diesi_fm",
   "name": "Diesi 101.3",
   "url": "https://n05a-eu.rcs.revma.com/gkfwrhqxbfhvv",
   "logo": "https://diesi.gr/wp-content/uploads/2024/03/favicon-2.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 14
  },
  {
   "id": "athens_party",
   "name": "Athens Party",
   "url": "https://link.onestreaming.com/athensparty",
   "logo": "https://www.athensparty.com/_img/logos/athensparty.png",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "fav": 15
  },
  {
   "id": "melodia_fm",
   "name": "Melodia FM 99.2",
   "url": "https://stream.rcs.revma.com/8tdwa6ez1duvv",
   "logo": "",
-  "category": "greek"
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "99.2",
+  "fav": 16
  },
  {
   "id": "red_fm",
   "name": "Red FM 96.3",
   "url": "https://netradio.live24.gr/red9630",
   "logo": "https://cdn.onlineradiobox.com/img/l/5/15525.v6.png",
-  "category": "greek"
+  "category": "greek",
+  "fav": 17
  },
  {
   "id": "sfera_fm",
   "name": "Sfera FM",
   "url": "https://sfera.live24.gr/sfera4132",
   "logo": "https://sfera.gr/assets/gifs/Sfera-gif.gif",
-  "category": "greek"
+  "category": "greek",
+  "fav": 18
+ },
+ {
+  "id": "s350963",
+  "name": "02 dance radio",
+  "url": "https://centova.gr-net.gr/proxy/dimitrio/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350963/images/logoq.png?t=639030301580000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ακουστικά"
+ },
+ {
+  "id": "s336622",
+  "name": "1007 fm",
+  "url": "https://sp3.streams.ovh/8026/stream",
+  "logo": "https://cdn-profiles.tunein.com/s336622/images/logoq.png?t=638703568960000000",
+  "category": "greek",
+  "city": "Πάτρα",
+  "genre": "Μουσική",
+  "freq": "100.7"
+ },
+ {
+  "id": "s330961",
+  "name": "101 ROCK",
+  "url": "https://sh.onweb.gr:7079",
+  "logo": "https://cdn-profiles.tunein.com/s330961/images/logoq.jpg?t=638585202570000000",
+  "category": "greek",
+  "city": "Λαμία",
+  "genre": "Ροκ",
+  "freq": "101.0"
+ },
+ {
+  "id": "s363491",
+  "name": "101,2 Kiss",
+  "url": "https://s6.e-resellers.gr:8064",
+  "logo": "https://cdn-profiles.tunein.com/s363491/images/logoq.png?t=639282517760000000",
+  "category": "greek",
+  "city": "Χαλκίδα",
+  "genre": "Top 40 & pop",
+  "freq": "10.2"
+ },
+ {
+  "id": "s47804",
+  "name": "1055 Rock",
+  "url": "http://radio.1055rock.gr:30000/1055",
+  "logo": "https://cdn-profiles.tunein.com/s47804/images/logoq.jpg?t=637226596540000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ",
+  "freq": "105.5"
+ },
+ {
+  "id": "s282857",
+  "name": "1234.gr Radio",
+  "url": "http://proxima.shoutca.st:8456/stream",
+  "logo": "https://cdn-profiles.tunein.com/s282857/images/logoq.jpg?t=636582640306330000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s361233",
+  "name": "1st Greek 80s FLAC Radio",
+  "url": "https://stream.newageradio.gr/listen/80s/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s361233/images/logoq.png?t=639251856460000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s361820",
+  "name": "1st Greek Classical FLAC Radio",
+  "url": "https://stream.newageradio.gr/listen/classical/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s361820/images/logoq.png?t=639263941940000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s361845",
+  "name": "1st Greek Folk FLAC Radio",
+  "url": "https://stream.newageradio.gr/listen/folk_gr/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s361845/images/logoq.png?t=639264088480000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παραδοσιακή"
+ },
+ {
+  "id": "s356803",
+  "name": "1st Greek Hits FLAC Non-Stop Radio",
+  "url": "https://stream.newageradio.gr/listen/flac_gr/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s356803/images/logoq.png?t=639150407860000000",
+  "category": "greek",
+  "city": "Μαρούσι",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s361235",
+  "name": "1st Greek Jazz FLAC Radio",
+  "url": "https://stream.newageradio.gr/listen/jazz/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s361235/images/logoq.png?t=639251882770000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s356804",
+  "name": "1st Greek New Age FLAC Radio",
+  "url": "https://stream.newageradio.gr/listen/hq/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s356804/images/logoq.png?t=639150418600000000",
+  "category": "greek",
+  "city": "Μαρούσι",
+  "genre": "New age & χαλάρωση"
+ },
+ {
+  "id": "s330471",
+  "name": "70s 80s Hits Radio",
+  "url": "https://az1.mediacp.eu/listen/70s_80s_hits_radio/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s330471/images/logoq.jpg?t=638579356840000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s87077",
+  "name": "89 Rainbow",
+  "url": "https://stream.radiojar.com/083wqknmsuhvv",
+  "logo": "https://cdn-profiles.tunein.com/s87077/images/logoq.png?t=637908984920000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "89.0"
+ },
+ {
+  "id": "s226211",
+  "name": "89.5 MY FM",
+  "url": "http://cast.radiohost.ovh:9037/",
+  "logo": "https://cdn-profiles.tunein.com/s226211/images/logoq.png?t=637568785290000000",
+  "category": "greek",
+  "city": "Κομοτηνή",
+  "genre": "Top 40 & pop",
+  "freq": "89.5"
+ },
+ {
+  "id": "s114541",
+  "name": "89.6 Ioannina Radio DeeJay",
+  "url": "http://live.idj.gr:8089/stream",
+  "logo": "https://cdn-profiles.tunein.com/s114541/images/logoq.png?t=637455701360000000",
+  "category": "greek",
+  "city": "Ιωάννινα",
+  "genre": "Trance",
+  "freq": "89.6"
+ },
+ {
+  "id": "s349962",
+  "name": "905 ROCK",
+  "url": "https://sh.onweb.gr:8905",
+  "logo": "https://cdn-profiles.tunein.com/s349962/images/logoq.jpg?t=639003120240000000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ροκ",
+  "freq": "90.5"
+ },
+ {
+  "id": "s288636",
+  "name": "95,8FM ERT-3",
+  "url": "https://radiostreaming.ert.gr/ert-958fm",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s288636q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνικός λόγος"
+ },
+ {
+  "id": "s203649",
+  "name": "95.7 Radio Deejay",
+  "url": "https://netradio.live24.gr/deejay957",
+  "logo": "https://cdn-profiles.tunein.com/s203649/images/logoq.jpg?t=638228777000000000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Dance & electronic",
+  "freq": "95.7"
+ },
+ {
+  "id": "s161301",
+  "name": "Aegina Portal Talk Radio",
+  "url": "https://talkradio.icu/studio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s161301/images/logoq.png?t=637080441990000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ειδήσεις"
+ },
+ {
+  "id": "s364363",
+  "name": "AI MUSIC GARDEN",
+  "url": "https://aimusicgarden.com/api/radio/top-100/stream.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s364363/images/logoq.png?t=639296692890000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s15791",
+  "name": "AIGAIO live",
+  "url": "https://stream.radiojar.com/nkqh9th47vzuv.m3u",
+  "logo": "https://cdn-profiles.tunein.com/s15791/images/logoq.png?t=637227378230000000",
+  "category": "greek",
+  "city": "Ελληνικά νησιά",
+  "genre": "Ελληνική μουσική",
+  "freq": "95.8"
+ },
+ {
+  "id": "s201718",
+  "name": "AK Radio",
+  "url": "https://akradio.radiq.gr/listen/ak_radio/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s201718/images/logoq.jpg?t=637816697940000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s166504",
+  "name": "Akous 80s",
+  "url": "https://ice2.onestreaming.com/akous80s",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s166504q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s228588",
+  "name": "Akous Breeze",
+  "url": "https://ice2.onestreaming.com/akousbreeze",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s228588q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη"
+ },
+ {
+  "id": "s126378",
+  "name": "Akous Domotel Deluxe",
+  "url": "https://ice2.onestreaming.com/akousdeluxe",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s126378q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s126371",
+  "name": "Akous Gazi",
+  "url": "https://ice2.onestreaming.com/akousgazi",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s126371q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s162796",
+  "name": "Akous Jazzin",
+  "url": "https://ice2.onestreaming.com/akousjazzin",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s162796q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s186706",
+  "name": "Akous Palko",
+  "url": "https://ice2.onestreaming.com/akouspalko",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s186706q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s103654",
+  "name": "Akroama FM",
+  "url": "http://s1.onweb.gr:8066/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103654q.png",
+  "category": "greek",
+  "city": "Σέρρες",
+  "genre": "Ελληνική μουσική",
+  "freq": "94.6"
+ },
+ {
+  "id": "s108599",
+  "name": "Akroama Radio",
+  "url": "http://live.e-streaming.eu:8100",
+  "logo": "https://cdn-profiles.tunein.com/s108599/images/logoq.png?t=637629162020000000",
+  "category": "greek",
+  "city": "Κόρινθος",
+  "genre": "Ελληνική μουσική",
+  "freq": "95.5"
+ },
+ {
+  "id": "s87059",
+  "name": "Aktina Radio",
+  "url": "http://sc2.streamwithq.com:8016/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s87059q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Top 40 & pop",
+  "freq": "104.7"
+ },
+ {
+  "id": "s356694",
+  "name": "Alepou Radio",
+  "url": "https://stream.radiojar.com/h693vkmhe5uvv",
+  "logo": "https://cdn-profiles.tunein.com/s356694/images/logoq.jpg?t=639148103710000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s241739",
+  "name": "ALFA 98.1",
+  "url": "https://i8.streams.ovh/sc/radioalf/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s241739q.png",
+  "category": "greek",
+  "city": "Πρέβεζα",
+  "genre": "Ελληνική μουσική",
+  "freq": "98.1"
+ },
+ {
+  "id": "s103656",
+  "name": "Alfa Radio",
+  "url": "http://s2.onweb.gr:8624/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103656q.png",
+  "category": "greek",
+  "city": "Σέρρες",
+  "genre": "Ελληνική μουσική",
+  "freq": "96.0"
+ },
+ {
+  "id": "s230773",
+  "name": "ALPHANEWS 106,2 CRETE",
+  "url": "https://antares.dribbcast.com/proxy/alpha1062?mp=/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s230773q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s80347",
+  "name": "AlphaRadio989",
+  "url": "https://stream.radiojar.com/xcdg6yggzfeuv",
+  "logo": "https://cdn-profiles.tunein.com/s80347/images/logoq.png?t=638827648060000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Τοπικά νέα",
+  "freq": "98.9"
+ },
+ {
+  "id": "s202109",
+  "name": "ALTERNATIVE & HOUSE MUSIC",
+  "url": "http://live3.istoikona.net:8602/",
+  "logo": "https://cdn-profiles.tunein.com/s202109/images/logoq.jpg?t=637227476120000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s255272",
+  "name": "Amvrakia Fm 91.9",
+  "url": "https://ice.streams.ovh:1195/stream",
+  "logo": "https://cdn-profiles.tunein.com/s255272/images/logoq.png?t=638829319770000000",
+  "category": "greek",
+  "city": "Άρτα",
+  "genre": "Easy listening",
+  "freq": "91.9"
+ },
+ {
+  "id": "s15789",
+  "name": "Andromeda FM",
+  "url": "https://stream1.468.gr/8010/stream",
+  "logo": "https://cdn-profiles.tunein.com/s15789/images/logoq.png?t=637378580620000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "90s",
+  "freq": "87.5"
+ },
+ {
+  "id": "s294847",
+  "name": "Anemos 92",
+  "url": "http://s4.onweb.gr:8842/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s294847q.png",
+  "category": "greek",
+  "city": "Τρίκαλα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s102637",
+  "name": "Angel 102.8",
+  "url": "http://s5.onweb.gr:8502",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102637q.png",
+  "category": "greek",
+  "city": "Καρδίτσα",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.8"
+ },
+ {
+  "id": "s285131",
+  "name": "Antennes FM 93.6",
+  "url": "http://cast.streams.ovh:9177/live",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s285131q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s102697",
+  "name": "Aquarius FM 105,5",
+  "url": "https://cast6.my-control-panel.com/proxy/aquarius1055/stream",
+  "logo": "https://cdn-profiles.tunein.com/s102697/images/logoq.png?t=637986897510000000",
+  "category": "greek",
+  "city": "Πύργος",
+  "genre": "Ελληνική μουσική",
+  "freq": "105.5"
+ },
+ {
+  "id": "s87062",
+  "name": "Arhaggelos FM",
+  "url": "http://s5.onweb.gr:8846/;",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s87062q.png",
+  "category": "greek",
+  "city": "Ρόδος",
+  "genre": "Dance & electronic",
+  "freq": "94.1"
+ },
+ {
+  "id": "s187566",
+  "name": "Arion Christmas",
+  "url": "https://ice.onestreaming.com/arionchristmas",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s187566q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Γιορτινή μουσική"
+ },
+ {
+  "id": "s133845",
+  "name": "Arion Kids",
+  "url": "https://ice.onestreaming.com/arionkids",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s133845q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παιδικά"
+ },
+ {
+  "id": "s49391",
+  "name": "Arion Laikos",
+  "url": "https://ice.onestreaming.com/arionlaikos",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s49391q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s1949",
+  "name": "Arion Radio",
+  "url": "https://ice.onestreaming.com/arion",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s1949q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s187565",
+  "name": "Arion Stigmes",
+  "url": "https://ice.onestreaming.com/arionstigmes",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s187565q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s273407",
+  "name": "Arktosfm/Defi radio",
+  "url": "https://toradio.cc/listen/defi/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s273407/images/logoq.png?t=637746994620000000",
+  "category": "greek",
+  "city": "Καρδίτσα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s108711",
+  "name": "Armonia Radio",
+  "url": "http://s3.onweb.gr:8500",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s108711q.png",
+  "category": "greek",
+  "city": "Σάμος",
+  "genre": "Ελληνική μουσική",
+  "freq": "103.2"
+ },
+ {
+  "id": "s141847",
+  "name": "ARTY RADIO THESSALONIKI GREECE",
+  "url": "https://radio.streamings.gr/proxy/artyradio?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s141847/images/logoq.jpg?t=637408409930000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s233247",
+  "name": "Astra Radio",
+  "url": "http://eco.onestreaming.com:8554/",
+  "logo": "https://cdn-profiles.tunein.com/s233247/images/logoq.png?t=636716639940700000",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική",
+  "freq": "93.2"
+ },
+ {
+  "id": "s300151",
+  "name": "Athens Free Radio",
+  "url": "https://streamer.out.gr:7027/stream",
+  "logo": "https://cdn-profiles.tunein.com/s300151/images/logoq.jpg?t=638587008650000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s187570",
+  "name": "Athens Party RNB",
+  "url": "https://ice.onestreaming.com/athenspartyrnb",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s187570q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "R&B"
+ },
+ {
+  "id": "s25782",
+  "name": "Athina 984",
+  "url": "https://athina984.live24.gr/athina984",
+  "logo": "https://cdn-profiles.tunein.com/s25782/images/logoq.jpg?t=636590480564900000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ειδήσεις",
+  "freq": "98.3"
+ },
+ {
+  "id": "s8311",
+  "name": "Avanti FM",
+  "url": "https://avantifm.live24.gr/avantifm",
+  "logo": "https://cdn-profiles.tunein.com/s8311/images/logoq.jpg?t=636536893399070000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Παγκόσμια μουσική",
+  "freq": "107.6"
+ },
+ {
+  "id": "s206228",
+  "name": "avatarwebradio",
+  "url": "https://s6.e-resellers.gr/8050/stream",
+  "logo": "https://cdn-profiles.tunein.com/s206228/images/logoq.png?t=637581620960000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s163557",
+  "name": "Bangee Radio",
+  "url": "http://stream.bangee.gr/",
+  "logo": "https://cdn-profiles.tunein.com/s163557/images/logoq.png?t=636530738745730000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s112796",
+  "name": "Bar Legend Radio",
+  "url": "https://solid24.streamupsolutions.com/proxy/nilxzqeg?mp=/;type=mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s112796q.png",
+  "category": "greek",
+  "city": "ΛΑΡΙΣΑ",
+  "genre": "Blues"
+ },
+ {
+  "id": "s228803",
+  "name": "baraza radio deep house",
+  "url": "https://i6.streams.ovh/sc/barazar1/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s228803q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s212943",
+  "name": "beradio",
+  "url": "https://radio.streamings.gr/proxy/beradio?mp=%2Flive",
+  "logo": "https://cdn-profiles.tunein.com/s212943/images/logoq.jpg?t=637205954160000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Σπίτι & διακόσμηση"
+ },
+ {
+  "id": "s122218",
+  "name": "BeRock Radio",
+  "url": "http://solid55.streamupsolutions.com:30013/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s122218q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s116742",
+  "name": "Best Greek",
+  "url": "https://bestgreek.info:8292",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s116742q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s297428",
+  "name": "Beton7artradio",
+  "url": "http://uk1.streamingpulse.com:8092/;stream.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s297428q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s363916",
+  "name": "BILLPØ'S RADIO",
+  "url": "https://129.152.12.211/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s363916/images/logoq.png?t=639288946630000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s354772",
+  "name": "blacklightwebradio",
+  "url": "https://radio.webhosting4u.gr/stream/blacklightwebradio",
+  "logo": "https://cdn-profiles.tunein.com/s354772/images/logoq.png?t=639117569270000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s290707",
+  "name": "Ble.fm",
+  "url": "http://radio.lancom.gr:8004/stream1",
+  "logo": "https://cdn-profiles.tunein.com/s290707/images/logoq.jpg?t=636282222387900000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s102925",
+  "name": "Blue Radio",
+  "url": "http://sip.blueradio.gr:8033/",
+  "logo": "https://cdn-profiles.tunein.com/s102925/images/logoq.png?t=637642951240000000",
+  "category": "greek",
+  "city": "Κορυδαλλός",
+  "genre": "Blues"
+ },
+ {
+  "id": "s255678",
+  "name": "Blues Radio",
+  "url": "https://i4.streams.ovh/sc/bluesrad/stream",
+  "logo": "https://cdn-profiles.tunein.com/s255678/images/logoq.png?t=637370766610000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασικό ροκ"
+ },
+ {
+  "id": "s336420",
+  "name": "BluesWave Radio",
+  "url": "https://blueswave.radio:8002/blues320",
+  "logo": "https://cdn-profiles.tunein.com/s336420/images/logoq.png?t=638984744040000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s290189",
+  "name": "Bocca Radio",
+  "url": "http://65.108.98.93:7653/stream",
+  "logo": "https://cdn-profiles.tunein.com/s290189/images/logoq.jpg?t=636310539019570000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s168951",
+  "name": "Boite surreal radio",
+  "url": "http://stream.zeno.fm/ss5reb8pnm0uv",
+  "logo": "https://cdn-profiles.tunein.com/s168951/images/logoq.png?t=637461586610000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s229213",
+  "name": "Bottle o' Groove",
+  "url": "https://ample.radiojar.com/n8buhxbsk9duv",
+  "logo": "https://cdn-profiles.tunein.com/s229213/images/logoq.jpg?t=636639835459900000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Blues"
+ },
+ {
+  "id": "s346770",
+  "name": "boxradio",
+  "url": "https://boxradiogr.radioca.st/stream",
+  "logo": "https://cdn-profiles.tunein.com/s346770/images/logoq.png?t=638916290110000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s358257",
+  "name": "Boxradio Disco 12''",
+  "url": "https://i2.streams.ovh:7095/stream",
+  "logo": "https://cdn-profiles.tunein.com/s358257/images/logoq.png?t=639181806660000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "80s"
+ },
+ {
+  "id": "s151455",
+  "name": "Bravo Radio 89,6",
+  "url": "https://sp3.streams.ovh/8046/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s151455q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "89.6"
+ },
+ {
+  "id": "s337767",
+  "name": "CAPITAL 1048",
+  "url": "https://rdst.win:59354/stream",
+  "logo": "https://cdn-profiles.tunein.com/s337767/images/logoq.png?t=638731091310000000",
+  "category": "greek",
+  "city": "Σέρρες",
+  "genre": "Μουσική",
+  "freq": "104.8"
+ },
+ {
+  "id": "s340837",
+  "name": "Capital Radio 907",
+  "url": "https://hotsoft.net.gr:9100/stream",
+  "logo": "https://cdn-profiles.tunein.com/s340837/images/logoq.png?t=638773081930000000",
+  "category": "greek",
+  "city": "Ρέθυμνο",
+  "genre": "Top 40 & pop",
+  "freq": "90.7"
+ },
+ {
+  "id": "s337751",
+  "name": "CAPITAL107",
+  "url": "https://neos.win:59350/stream",
+  "logo": "https://cdn-profiles.tunein.com/s337751/images/logoq.jpg?t=638730685710000000",
+  "category": "greek",
+  "city": "Καβάλα",
+  "genre": "Μουσική",
+  "freq": "107"
+ },
+ {
+  "id": "s236590",
+  "name": "captain-radio.com",
+  "url": "https://i4.streams.ovh:2200/ssl/captainr?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s236590/images/logoq.jpg?t=637189361740000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Κλασικό ροκ"
+ },
+ {
+  "id": "s103394",
+  "name": "CavoParadiso Radio",
+  "url": "http://s5.onweb.gr:8488",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103394q.png",
+  "category": "greek",
+  "city": "Ελληνικά νησιά",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s358923",
+  "name": "Chill fm",
+  "url": "https://stream.fancymg.com/listen/chill/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s358923/images/logoq.png?t=639198923350000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Chill"
+ },
+ {
+  "id": "s286845",
+  "name": "ChilloutTreePinesRadio",
+  "url": "https://stream.radiojar.com/n4dzb3znn3quv.m3u",
+  "logo": "https://cdn-profiles.tunein.com/s286845/images/logoq.jpg?t=636946476880000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Chill"
+ },
+ {
+  "id": "s360865",
+  "name": "Chordix Radio",
+  "url": "https://icy.cloudrad.io/8c3be37b",
+  "logo": "https://cdn-profiles.tunein.com/s360865/images/logoq.png?t=639243784560000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "2000s"
+ },
+ {
+  "id": "s15768",
+  "name": "Christianity 90 FM",
+  "url": "http://cast5.magicstreams.gr:8019/",
+  "logo": "https://cdn-profiles.tunein.com/s15768/images/logoq.png?t=638069457890000000",
+  "category": "greek",
+  "city": "Ρόδος",
+  "genre": "Χριστιανική σύγχρονη",
+  "freq": "90.0"
+ },
+ {
+  "id": "s102705",
+  "name": "City FM",
+  "url": "https://server.el1.info:37027/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102705q.png",
+  "category": "greek",
+  "city": "Καλαμάτα",
+  "genre": "Top 40 & pop",
+  "freq": "103.8"
+ },
+ {
+  "id": "s102931",
+  "name": "City FM 100",
+  "url": "http://eco.onestreaming.com:8173/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102931q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Ευρωπαϊκή μουσική",
+  "freq": "100.0"
+ },
+ {
+  "id": "s358900",
+  "name": "Club Fm",
+  "url": "https://stream.fancymg.com/listen/club_fm/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s358900/images/logoq.jpg?t=639198284290000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s248476",
+  "name": "Coni On Air",
+  "url": "https://streams.radiomast.io/01fc3a97-3029-4f16-aa3e-ef242b042ff5",
+  "logo": "https://cdn-profiles.tunein.com/s248476/images/logoq.png?t=637115881590000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s205910",
+  "name": "Cool Cat Radio",
+  "url": "https://stream.radiojar.com/tfmszuxk28nb",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s205910q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s102693",
+  "name": "Cool FM",
+  "url": "http://solid1.streamupsolutions.com:11004/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102693q.png",
+  "category": "greek",
+  "city": "Άργος",
+  "genre": "Top 40 & pop",
+  "freq": "90.7"
+ },
+ {
+  "id": "s47808",
+  "name": "Cool FM Radio",
+  "url": "https://sh.onweb.gr:7081",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s47808q.png",
+  "category": "greek",
+  "city": "Ρέθυμνο",
+  "genre": "Ελληνική μουσική",
+  "freq": "106.8"
+ },
+ {
+  "id": "s337749",
+  "name": "COSMOS 932",
+  "url": "https://neos.win:59320/stream",
+  "logo": "https://cdn-profiles.tunein.com/s337749/images/logoq.png?t=638730670070000000",
+  "category": "greek",
+  "city": "Καβάλα",
+  "genre": "Top 40 & pop",
+  "freq": "93.2"
+ },
+ {
+  "id": "s107465",
+  "name": "Cosmos 965 Kefalonia",
+  "url": "https://sp3.streams.ovh/8064/stream",
+  "logo": "https://cdn-profiles.tunein.com/s107465/images/logoq.png?t=636627587263570000",
+  "category": "greek",
+  "city": "Αργοστόλι",
+  "genre": "Ελληνική μουσική",
+  "freq": "96.5"
+ },
+ {
+  "id": "s297586",
+  "name": "Cosmos 99,5 FM",
+  "url": "http://solid2.streamupsolutions.com:24896/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s297586q.png",
+  "category": "greek",
+  "city": "Καρδίτσα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s102619",
+  "name": "Cosmos Radio",
+  "url": "https://cast5.magicstreams.gr:8132",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102619q.png",
+  "category": "greek",
+  "city": "Σέρρες",
+  "genre": "Dance & electronic",
+  "freq": "93.0"
+ },
+ {
+  "id": "s338384",
+  "name": "COSMOS RADIO 971",
+  "url": "https://rdst.win:59710/stream",
+  "logo": "https://cdn-profiles.tunein.com/s338384/images/logoq.png?t=638734536190000000",
+  "category": "greek",
+  "city": "Δράμα",
+  "genre": "Μουσική",
+  "freq": "97.1"
+ },
+ {
+  "id": "s250137",
+  "name": "CosmosFm",
+  "url": "http://162.244.80.118:5814/;stream.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s250137q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s357208",
+  "name": "CRETA FANS RADIO",
+  "url": "https://live.radiq.gr/listen/cretafans/stream",
+  "logo": "https://cdn-profiles.tunein.com/s357208/images/logoq.png?t=639159877760000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Αθλητικά"
+ },
+ {
+  "id": "s352047",
+  "name": "Creta One Radio",
+  "url": "https://netradio.live24.gr/radio1023crete?1600.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s352047/images/logoq.png?t=639051175370000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s102804",
+  "name": "D-Code 96,2 FM",
+  "url": "https://s15.myradiostream.com/13980/listen.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s102804/images/logoq.jpg?t=639108051110000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "96"
+ },
+ {
+  "id": "s104971",
+  "name": "Dalkas 88.2",
+  "url": "https://stream.radiojar.com/pr9r38w802hvv",
+  "logo": "https://cdn-profiles.tunein.com/s104971/images/logoq.png?t=636511734611030000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop",
+  "freq": "88.2"
+ },
+ {
+  "id": "s109088",
+  "name": "Dear Radio Station",
+  "url": "https://drs953.live24.gr/drs953",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109088q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Disco",
+  "freq": "95.3"
+ },
+ {
+  "id": "s239272",
+  "name": "DeeJay 97.5 Corfu Greece",
+  "url": "https://sh.onweb.gr:7083/stream?type=http&nocache=35812",
+  "logo": "https://cdn-profiles.tunein.com/s239272/images/logoq.jpg?t=637239429310000000",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s24865",
+  "name": "Deftero",
+  "url": "https://radiostreaming.ert.gr/ert-deftero",
+  "logo": "https://cdn-profiles.tunein.com/s24865/images/logoq.png?t=639190265540000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Πολιτισμός",
+  "freq": "103"
+ },
+ {
+  "id": "s242496",
+  "name": "detox web radio",
+  "url": "https://sp1.32bit.gr:10998/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s242496q.png",
+  "category": "greek",
+  "city": "Ελλάδα"
+ },
+ {
+  "id": "s142133",
+  "name": "Dice Radio",
+  "url": "https://s2.radio.co/s4648f1c61/listen",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s142133q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Trance"
+ },
+ {
+  "id": "s177388",
+  "name": "Diktyo FM",
+  "url": "https://eu10.fastcast4u.com/diktyofm",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s177388q.png",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ελληνική μουσική",
+  "freq": "91.5"
+ },
+ {
+  "id": "s109047",
+  "name": "Dionysos FM",
+  "url": "http://s6.onweb.gr:8054/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109047q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "89.2"
+ },
+ {
+  "id": "s80196",
+  "name": "Discomania Radio",
+  "url": "http://radio2.discomaniaradio.com:7000/live",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s80196q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s102617",
+  "name": "Diva FM",
+  "url": "https://s17.myradiostream.com:6404/listen.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102617q.png",
+  "category": "greek",
+  "city": "Κοζάνη",
+  "genre": "Dance & electronic",
+  "freq": "91.6"
+ },
+ {
+  "id": "s218864",
+  "name": "DMST radio",
+  "url": "https://stream.radiojar.com/opa-radio",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s218864q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s145830",
+  "name": "Downtuned Radio",
+  "url": "https://a7.asurahosting.com/listen/downtuned_radio/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s145830/images/logoq.png?t=636259558963530000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s25860",
+  "name": "Dream Fm 90.7",
+  "url": "https://neos.win:48420/stream?fbclid=IwAR1-OaAnR4icsVwyVAAaMQNf2pnHB_U9Pnl9ArFkCRXlejSZVZFs6nKG-ag",
+  "logo": "https://cdn-profiles.tunein.com/s25860/images/logoq.png?t=636501664660830000",
+  "category": "greek",
+  "city": "Μοίρες",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "90.6"
+ },
+ {
+  "id": "s354349",
+  "name": "DREAMER RADIO",
+  "url": "https://cast1.asurahosting.com/proxy/ermis/stream",
+  "logo": "https://cdn-profiles.tunein.com/s354349/images/logoq.jpg?t=639098080660000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Soundtracks"
+ },
+ {
+  "id": "s345293",
+  "name": "Dust radio",
+  "url": "https://eu10.fastcast4u.com:15950",
+  "logo": "https://cdn-profiles.tunein.com/s345293/images/logoq.jpg?t=638879069670000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Κλασικό ροκ"
+ },
+ {
+  "id": "s330718",
+  "name": "EASY 105.3",
+  "url": "https://sh.onweb.gr:7073/",
+  "logo": "https://cdn-profiles.tunein.com/s330718/images/logoq.jpg?t=638582048590000000",
+  "category": "greek",
+  "city": "Τρίκαλα",
+  "genre": "80s",
+  "freq": "105.3"
+ },
+ {
+  "id": "s291260",
+  "name": "Easy 97.2",
+  "url": "https://stream.rcs.revma.com/4vr91u5r4a0uv",
+  "logo": "https://cdn-profiles.tunein.com/s291260/images/logoq.jpg?t=637471983070000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening",
+  "freq": "97.2"
+ },
+ {
+  "id": "s200997",
+  "name": "Edit Radio",
+  "url": "https://sc.cast-control.eu:8054/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s200997q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s216722",
+  "name": "electricradio",
+  "url": "https://eu4.fastcast4u.com/proxy/electric?mp=/1",
+  "logo": "https://cdn-profiles.tunein.com/s216722/images/logoq.jpg?t=636897250970000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s8368",
+  "name": "Ellinikos 932",
+  "url": "https://orange.live24.gr/orange9320",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s8368q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "93.2"
+ },
+ {
+  "id": "s107482",
+  "name": "Ellinikos FM",
+  "url": "http://live.ellinikos.gr:8010/903.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s107482q.png",
+  "category": "greek",
+  "city": "Demation",
+  "genre": "Ελληνική μουσική",
+  "freq": "90.3"
+ },
+ {
+  "id": "s275282",
+  "name": "Emfasis 91.8",
+  "url": "https://streams.enjoyfm.gr:48502/emfasis.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s275282/images/logoq.png?t=636723687145300000",
+  "category": "greek",
+  "city": "Καλαμάτα",
+  "genre": "Ελληνική μουσική",
+  "freq": "91.8"
+ },
+ {
+  "id": "s126578",
+  "name": "Empneusi 107 FM",
+  "url": "https://stream.radiojar.com/2rsrhmepefq.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s126578q.png",
+  "category": "greek",
+  "city": "Ελληνικά νησιά",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s351647",
+  "name": "eMusic Site",
+  "url": "https://solid67.streamupsolutions.com/proxy/wvsivbgn/stream",
+  "logo": "https://cdn-profiles.tunein.com/s351647/images/logoq.png?t=639224937540000000",
+  "category": "greek",
+  "city": "Αθήνα"
+ },
+ {
+  "id": "s103375",
+  "name": "Energy FM",
+  "url": "http://s1.onweb.gr:8412/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103375q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Top 40 & pop",
+  "freq": "88.3"
+ },
+ {
+  "id": "s109130",
+  "name": "Energy Radio 94,2",
+  "url": "https://netradio.live24.gr/energy942art",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109130q.png",
+  "category": "greek",
+  "city": "Αγρίνιο",
+  "genre": "Ελληνική μουσική",
+  "freq": "94.2"
+ },
+ {
+  "id": "s208754",
+  "name": "EnergyMixRadio",
+  "url": "https://cast.magicstreams.gr/sc/jziwpfyo/stream",
+  "logo": "https://cdn-profiles.tunein.com/s208754/images/logoq.jpg?t=637152420460000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "House"
+ },
+ {
+  "id": "s353017",
+  "name": "Enploradio",
+  "url": "https://premium.streams.gr:8104/stream",
+  "logo": "https://cdn-profiles.tunein.com/s353017/images/logoq.png?t=639068693270000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s103234",
+  "name": "Entasi Radio 93.5 FM",
+  "url": "https://entasistream.tuc.gr:8000/main.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s103234/images/logoq.png?t=637534924260000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Πανεπιστημιακό ραδιόφωνο",
+  "freq": "93.5"
+ },
+ {
+  "id": "s351678",
+  "name": "Entechnos 92.5",
+  "url": "https://stream-mp3aac.live24.gr/max925-her",
+  "logo": "https://cdn-profiles.tunein.com/s351678/images/logoq.jpg?t=639067486620000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Παραδοσιακή",
+  "freq": "925"
+ },
+ {
+  "id": "s206863",
+  "name": "Envy Radio",
+  "url": "https://i6.streams.ovh/sc/envyradi/stream",
+  "logo": "https://cdn-profiles.tunein.com/s206863/images/logoq.jpg?t=637204936450000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s363599",
+  "name": "Epic Radio",
+  "url": "https://ec4.yesstreaming.net:2135/stream",
+  "logo": "https://cdn-profiles.tunein.com/s363599/images/logoq.png?t=639283615890000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Soul"
+ },
+ {
+  "id": "s103512",
+  "name": "Epikinonia FM",
+  "url": "http://s2.onweb.gr:8608/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103512q.png",
+  "category": "greek",
+  "city": "Κόρινθος",
+  "genre": "Top 40 & pop",
+  "freq": "89.1"
+ },
+ {
+  "id": "s103609",
+  "name": "Epiloges Fm 102.8",
+  "url": "http://ice.streamcloud.mediacdn.com/epiloges1028",
+  "logo": "https://cdn-profiles.tunein.com/s103609/images/logoq.png?t=638066112280000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.8"
+ },
+ {
+  "id": "s261069",
+  "name": "ERA Open",
+  "url": "http://radio.ertopen.com/erasport",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s287692",
+  "name": "ERA Sport",
+  "url": "http://radiostreaming.ert.gr/ert-erasport",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s287692q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνικός λόγος"
+ },
+ {
+  "id": "s342641",
+  "name": "Eroticos 948",
+  "url": "https://eu1.fastcast4u.com/proxy/nmarog01?mp=/1",
+  "logo": "https://cdn-profiles.tunein.com/s342641/images/logoq.jpg?t=638815076670000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Easy listening",
+  "freq": "94.8"
+ },
+ {
+  "id": "s24864",
+  "name": "ERT News Radio",
+  "url": "https://radiostreaming.ert.gr/ert-proto",
+  "logo": "https://cdn-profiles.tunein.com/s24864/images/logoq.png?t=639190132650000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ειδήσεις",
+  "freq": "91.6"
+ },
+ {
+  "id": "s303683",
+  "name": "ESSENTIAL MIX RADIO Athens",
+  "url": "https://stream.rcast.net/66852",
+  "logo": "https://cdn-profiles.tunein.com/s303683/images/logoq.png?t=636821959110000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s285537",
+  "name": "Eternal Radio",
+  "url": "https://stream.radiojar.com/su1eg54afzwtv",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s285537q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s354117",
+  "name": "Eurofans Radio",
+  "url": "https://radio.hostchefs.net/proxy/eurofansradio?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s354117/images/logoq.jpg?t=639093487270000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ευρωπαϊκή μουσική"
+ },
+ {
+  "id": "s148955",
+  "name": "European School Radio",
+  "url": "https://icecast.europeanschoolradio.eu/live/esradio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s148955/images/logoq.png?t=638959092230000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s109180",
+  "name": "Evripos FM",
+  "url": "http://hyades.shoutca.st:8570",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109180q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "90.0"
+ },
+ {
+  "id": "s363144",
+  "name": "EXTRA 958 CORFU",
+  "url": "https://streams.enjoyfm.gr:48502/kiis958.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s363144/images/logoq.png?t=639275256680000000",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "95.8"
+ },
+ {
+  "id": "s360918",
+  "name": "Fancy Euro",
+  "url": "https://stream.fancymg.com/listen/euro/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s360918/images/logoq.png?t=639244612450000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "90s"
+ },
+ {
+  "id": "s358901",
+  "name": "Fancy Radio",
+  "url": "https://stream.fancymg.com/listen/fancy_radio/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s358901/images/logoq.png?t=639198293900000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s275402",
+  "name": "Fantastic4Radio",
+  "url": "http://cast.streams.ovh:9145/live",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s275402q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s120154",
+  "name": "Fasma FM 99.7",
+  "url": "https://fasmafm.radioca.st/",
+  "logo": "https://cdn-profiles.tunein.com/s120154/images/logoq.png?t=637882006910000000",
+  "category": "greek",
+  "city": "Πάτρα",
+  "genre": "Top 40 & pop",
+  "freq": "99.7"
+ },
+ {
+  "id": "s282757",
+  "name": "Feel Radio",
+  "url": "https://i3.streams.ovh/ic/feelradio/stream",
+  "logo": "https://cdn-profiles.tunein.com/s282757/images/logoq.png?t=636691681003470000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "House"
+ },
+ {
+  "id": "s266902",
+  "name": "FLY 104",
+  "url": "https://imagine2.radioca.st/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s266902q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s25891",
+  "name": "Fly FM",
+  "url": "http://sc2.streamwithq.com:8040/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s25891q.png",
+  "category": "greek",
+  "city": "Ρέθυμνο",
+  "genre": "Ελληνική μουσική",
+  "freq": "95.9"
+ },
+ {
+  "id": "s103555",
+  "name": "FMLIFE",
+  "url": "http://s6.onweb.gr:8044/;",
+  "logo": "https://cdn-profiles.tunein.com/s103555/images/logoq.jpg?t=636596454156500000",
+  "category": "greek",
+  "city": "Κάλυμνος",
+  "genre": "Top 40 & pop",
+  "freq": "105.3"
+ },
+ {
+  "id": "s267821",
+  "name": "Focus 88,8",
+  "url": "http://s3.onweb.gr:8014/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s267821q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s102469",
+  "name": "FOCUS FM",
+  "url": "https://ice.greekstream.net/focusfm",
+  "logo": "https://cdn-profiles.tunein.com/s102469/images/logoq.png?t=638070767790000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Easy listening",
+  "freq": "103.6"
+ },
+ {
+  "id": "s109199",
+  "name": "Forever FM",
+  "url": "http://lofos.win:9630/stream",
+  "logo": "https://cdn-profiles.tunein.com/s109199/images/logoq.png?t=637423629310000000",
+  "category": "greek",
+  "city": "Agora",
+  "genre": "Easy listening",
+  "freq": "96.3"
+ },
+ {
+  "id": "s292009",
+  "name": "Freedom web radio",
+  "url": "http://stream.radiojar.com/freedomwebradio",
+  "logo": "https://cdn-profiles.tunein.com/s292009/images/logoq.jpg?t=636580306612470000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s283527",
+  "name": "Freegr.gr radio",
+  "url": "http://s7.myradiostream.com:59540/",
+  "logo": "https://cdn-profiles.tunein.com/s283527/images/logoq.jpg?t=637032828850000000",
+  "category": "greek",
+  "city": "Κυπαρισσία",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s361868",
+  "name": "Freq Radio",
+  "url": "https://stream.zeno.fm/dzfxmstwkdduv",
+  "logo": "https://cdn-profiles.tunein.com/s361868/images/logoq.png?t=639264702530000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική 00s"
+ },
+ {
+  "id": "s143351",
+  "name": "Fresh 92.9",
+  "url": "http://eu1.fastcast4u.com:3062/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s143351q.png",
+  "category": "greek",
+  "city": "Κοζάνη",
+  "genre": "Ελληνική μουσική",
+  "freq": "92.9"
+ },
+ {
+  "id": "s154598",
+  "name": "Fun Radio",
+  "url": "https://solid9.streamupsolutions.com/proxy/wpgqrttp/stream",
+  "logo": "https://cdn-profiles.tunein.com/s154598/images/logoq.jpg?t=639300471640000000",
+  "category": "greek",
+  "city": "Λουτράκι",
+  "genre": "Easy listening",
+  "freq": "104.3"
+ },
+ {
+  "id": "s242800",
+  "name": "futurewebradio.gr",
+  "url": "https://ams-pioneer02.dedicateware.com:2905/stream",
+  "logo": "https://cdn-profiles.tunein.com/s242800/images/logoq.png?t=638121429310000000",
+  "category": "greek",
+  "city": "Μοσχάτο",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s182599",
+  "name": "G Radio",
+  "url": "https://stream.radiojar.com/garavelas-radio-gr",
+  "logo": "https://cdn-profiles.tunein.com/s182599/images/logoq.jpg?t=636935218770000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Country"
+ },
+ {
+  "id": "s205598",
+  "name": "Ga Ga Radio",
+  "url": "http://s4.onweb.gr:8840",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s205598q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Μουσική",
+  "freq": "98.4"
+ },
+ {
+  "id": "s15800",
+  "name": "Galaxy FM",
+  "url": "https://galaxy.live24.gr/galaxy9292",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s15800q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "92.0"
+ },
+ {
+  "id": "s347154",
+  "name": "Genesisfm",
+  "url": "https://greeksonic.alphaserver.gr/8018/stream",
+  "logo": "https://cdn-profiles.tunein.com/s347154/images/logoq.jpg?t=638927269200000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s103553",
+  "name": "Glenti FM",
+  "url": "https://onairmediagroup.live24.gr/glenti1011xanthi",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103553q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "101.1"
+ },
+ {
+  "id": "s350989",
+  "name": "Gnisios.gr",
+  "url": "https://streamyourdream.org:8138/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350989/images/logoq.png?t=639031197110000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s129905",
+  "name": "Gold Radio",
+  "url": "https://shoutcast.k-planet.eu/8032/pls",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s129905q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s343526",
+  "name": "GRD Terra Radio",
+  "url": "https://play.streams.gr:22072/stream",
+  "logo": "https://cdn-profiles.tunein.com/s343526/images/logoq.jpg?t=638836062160000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Παραδοσιακή"
+ },
+ {
+  "id": "s179722",
+  "name": "Greatest Hits Radio",
+  "url": "https://usa8.fastcast4u.com/proxy/grerad00?mp=/1",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s"
+ },
+ {
+  "id": "s79986",
+  "name": "Greca FM",
+  "url": "https://cast2.radiohost.ovh/greca994?mp=/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s79986q.png",
+  "category": "greek",
+  "city": "Ηλεία",
+  "genre": "Ελληνική μουσική",
+  "freq": "99.4"
+ },
+ {
+  "id": "s287581",
+  "name": "Greek Otaku Radio",
+  "url": "http://usa2.fastcast4u.com:3684/1/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s287581q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s355968",
+  "name": "GTcreteradio.gr  Γιατί; ...έτσι.",
+  "url": "https://sp2.streams.ovh/8038/stream",
+  "logo": "https://cdn-profiles.tunein.com/s355968/images/logoq.png?t=639131512960000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Μουσική 50s"
+ },
+ {
+  "id": "s352593",
+  "name": "Happy 104",
+  "url": "https://ath10400fm-radioplayer.live24.gr/ath10400fm",
+  "logo": "https://cdn-profiles.tunein.com/s352593/images/logoq.png?t=639059720610000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική",
+  "freq": "104"
+ },
+ {
+  "id": "s297836",
+  "name": "Headmasters Radio",
+  "url": "http://solid2.streamupsolutions.com:24902/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s297836q.png",
+  "category": "greek",
+  "city": "Ελλάδα"
+ },
+ {
+  "id": "s103550",
+  "name": "Heart FM",
+  "url": "http://s3.onweb.gr:8462/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103550q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop",
+  "freq": "103.5"
+ },
+ {
+  "id": "s108373",
+  "name": "HEAT MALLORCA",
+  "url": "https://ukwesta.streaming.broadcast.radio:18740/heatmallorca",
+  "logo": "https://cdn-profiles.tunein.com/s108373/images/logoq.png?t=638675573190000000",
+  "category": "greek",
+  "city": "Palma",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s79832",
+  "name": "HEAT RADIO",
+  "url": "http://solid67.streamupsolutions.com:15037/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s79832q.png",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "88.3"
+ },
+ {
+  "id": "s347030",
+  "name": "Heraklion Web Radio",
+  "url": "https://webradio.heraklion.gr/listen/hwr/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s347030/images/logoq.jpg?t=639031999920000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Λόγος"
+ },
+ {
+  "id": "s119833",
+  "name": "HIT 93.5",
+  "url": "http://s3.onweb.gr:8006/",
+  "logo": "https://cdn-profiles.tunein.com/s119833/images/logoq.jpg?t=637090643560000000",
+  "category": "greek",
+  "city": "Ιωάννινα",
+  "genre": "Ελληνική μουσική",
+  "freq": "93.5"
+ },
+ {
+  "id": "s222241",
+  "name": "Hit FM",
+  "url": "https://cast.radiohost.ovh:2200/proxy/hitfm?mp=/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s222241q.png",
+  "category": "greek",
+  "city": "Χαλκίδα",
+  "genre": "Ποικίλο",
+  "freq": "103.5"
+ },
+ {
+  "id": "s287182",
+  "name": "HOLY METROPOLIS OF SYROS",
+  "url": "https://sh.onweb.gr/8852/stream",
+  "logo": "https://cdn-profiles.tunein.com/s287182/images/logoq.png?t=638654593890000000",
+  "category": "greek",
+  "city": "Ελληνικά νησιά",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s231847",
+  "name": "Home 891",
+  "url": "http://185.14.203.115:8004",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s231847q.png",
+  "category": "greek",
+  "city": "Χαλκίδα",
+  "genre": "Dance & electronic",
+  "freq": "89.1"
+ },
+ {
+  "id": "s137729",
+  "name": "I Love Radio",
+  "url": "https://loveradio.live24.gr/loveradio-1000?acd38184f882e3b5b8c378f21e31b137",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s137729q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s120201",
+  "name": "Iera Arhiepiskopi Kritis",
+  "url": "https://i7.streams.ovh/ic/iakradi1/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Χριστιανικός λόγος",
+  "freq": "99.500"
+ },
+ {
+  "id": "s102988",
+  "name": "Ikariaki Radiofonia",
+  "url": "http://sc2.streamwithq.com:8042/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102988q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s79446",
+  "name": "Imagine FM",
+  "url": "https://imagine897.radioca.st/;",
+  "logo": "https://cdn-profiles.tunein.com/s79446/images/logoq.jpg?t=638670908600000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ",
+  "freq": "89.7"
+ },
+ {
+  "id": "s272659",
+  "name": "INKEFALONIA 89.2",
+  "url": "https://sp3.streams.ovh:7048/",
+  "logo": "https://cdn-profiles.tunein.com/s272659/images/logoq.jpg?t=637899415320000000",
+  "category": "greek",
+  "city": "Αργοστόλι",
+  "genre": "Ελληνική μουσική",
+  "freq": "89.2"
+ },
+ {
+  "id": "s102778",
+  "name": "Ionian Galaxy 90.8",
+  "url": "http://ionian.yourstreaming.gr:9302/",
+  "logo": "https://cdn-profiles.tunein.com/s102778/images/logoq.png?t=637329322070000000",
+  "category": "greek",
+  "city": "Αργοστόλι",
+  "genre": "Ελληνική μουσική",
+  "freq": "90.8"
+ },
+ {
+  "id": "s340516",
+  "name": "Ios Explorer Radio",
+  "url": "https://a8.asurahosting.com:8660/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s340516/images/logoq.png?t=638766468540000000",
+  "category": "greek",
+  "city": "Ίος",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s340517",
+  "name": "Ios Explorer Radio GR",
+  "url": "https://a8.asurahosting.com:8650/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s340517/images/logoq.png?t=638766470380000000",
+  "category": "greek",
+  "city": "Ίος",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s335727",
+  "name": "Iraklis radio",
+  "url": "https://centova.gr-net.gr/proxy/iraklisradio/stream",
+  "logo": "https://cdn-profiles.tunein.com/s335727/images/logoq.png?t=638675448980000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη"
+ },
+ {
+  "id": "s97535",
+  "name": "Island FM",
+  "url": "https://sp3.streams.ovh/8014/stream",
+  "logo": "https://cdn-profiles.tunein.com/s97535/images/logoq.jpg?t=637148909140000000",
+  "category": "greek",
+  "city": "Ζάκυνθος",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "88.6"
+ },
+ {
+  "id": "s258339",
+  "name": "jazzcaferadio",
+  "url": "https://node-23.zeno.fm/hx6t4t15e8zuv.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s258339q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s102659",
+  "name": "Just Radio 93 FM",
+  "url": "https://sp3.streams.ovh:7055/stream",
+  "logo": "https://cdn-profiles.tunein.com/s102659/images/logoq.png?t=639268678990000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ",
+  "freq": "93"
+ },
+ {
+  "id": "s109640",
+  "name": "Just Radio 96.4",
+  "url": "https://live.just964.gr:8000/main",
+  "logo": "https://cdn-profiles.tunein.com/s109640/images/logoq.png?t=636915354640000000",
+  "category": "greek",
+  "city": "Κόρινθος",
+  "genre": "Παγκόσμια μουσική",
+  "freq": "96.4"
+ },
+ {
+  "id": "s251358",
+  "name": "KANALI 5 ALEXANDROUPOLIS",
+  "url": "https://solid1.streamupsolutions.com/proxy/kanali5?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s251358/images/logoq.jpg?t=637190401820000000",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Μπαλάντες",
+  "freq": "97.3"
+ },
+ {
+  "id": "s103092",
+  "name": "Kanali Ena 90,4 FM",
+  "url": "https://netradio.live24.gr/kanali1peiraia",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική",
+  "freq": "90.4"
+ },
+ {
+  "id": "s79268",
+  "name": "Kastoria FM",
+  "url": "http://eco.onestreaming.com:8107",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s79268q.png",
+  "category": "greek",
+  "city": "Καστοριά",
+  "genre": "Ελληνική μουσική",
+  "freq": "91.5"
+ },
+ {
+  "id": "s232496",
+  "name": "kifissiaradio",
+  "url": "http://cast.streams.ovh:12097/;stream/1",
+  "logo": "https://cdn-profiles.tunein.com/s232496/images/logoq.jpg?t=636779576950000000",
+  "category": "greek",
+  "city": "Ελλάδα"
+ },
+ {
+  "id": "s211356",
+  "name": "KIIS EXTRA CORFU 95.8",
+  "url": "http://streams.enjoyfm.gr:48500/kiis958.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s211356/images/logoq.png?t=636481585991000000",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "80s",
+  "freq": "95.8"
+ },
+ {
+  "id": "s116740",
+  "name": "Kiss 91.1 FM",
+  "url": "https://kissfm.live24.gr/kiss2111",
+  "logo": "https://cdn-profiles.tunein.com/s116740/images/logoq.jpg?t=637879941630000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s",
+  "freq": "91.1"
+ },
+ {
+  "id": "s336567",
+  "name": "KISS 957 ITEA",
+  "url": "https://stream-42.zeno.fm/7r9bc928qxhvv?zs=TBpMbWNzRHaPE-Lkjp9BVw%22",
+  "logo": "https://cdn-profiles.tunein.com/s336567/images/logoq.png?t=638702603240000000",
+  "category": "greek",
+  "city": "Ιτέα",
+  "genre": "Μουσική",
+  "freq": "95.7"
+ },
+ {
+  "id": "s131680",
+  "name": "Kiss fm",
+  "url": "https://s6.onweb.gr:7029/",
+  "logo": "https://cdn-profiles.tunein.com/s131680/images/logoq.png?t=637408001010000000",
+  "category": "greek",
+  "city": "Βόλος",
+  "genre": "Κλασικές επιτυχίες",
+  "freq": "98.0"
+ },
+ {
+  "id": "s103840",
+  "name": "Kiss FM 101.5",
+  "url": "http://eco.onestreaming.com:8550",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103840q.png",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "101.5"
+ },
+ {
+  "id": "s172390",
+  "name": "KISS FM 89.0",
+  "url": "https://kiss-89-kalamata.live24.gr/kiss89kalamata",
+  "logo": "https://cdn-profiles.tunein.com/s172390/images/logoq.png?t=637266208690000000",
+  "category": "greek",
+  "city": "Καλαμάτα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s79172",
+  "name": "KISS FM 9.61 Crete",
+  "url": "https://antares.dribbcast.com/proxy/kiss961?mp=/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s79172q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "96.1"
+ },
+ {
+  "id": "s8563",
+  "name": "KISS Fresh",
+  "url": "https://rdst.win:59110/stream",
+  "logo": "https://cdn-profiles.tunein.com/s8563/images/logoq.png?t=639104206680000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s273446",
+  "name": "KOI sushi radio",
+  "url": "http://koi.eu.gr:8034/stream",
+  "logo": "https://cdn-profiles.tunein.com/s273446/images/logoq.jpg?t=637638853650000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s25485",
+  "name": "Kosmos",
+  "url": "https://radiostreaming.ert.gr/ert-kosmos",
+  "logo": "https://cdn-profiles.tunein.com/s25485/images/logoq.png?t=639190281840000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "freq": "93.6"
+ },
+ {
+  "id": "s100255",
+  "name": "Kosmos FM 100",
+  "url": "http://s1.onweb.gr:8856/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s100255q.png",
+  "category": "greek",
+  "city": "Ιστιαία",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "100.0"
+ },
+ {
+  "id": "s137583",
+  "name": "Kosmos FM 100",
+  "url": "http://s1.onweb.gr:8856/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s100255q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "100.0"
+ },
+ {
+  "id": "s103266",
+  "name": "Kral FM",
+  "url": "https://onairmediagroup.live24.gr/kralfm100xanthi",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103266q.png",
+  "category": "greek",
+  "city": "Ξάνθη",
+  "genre": "Τουρκική ποπ",
+  "freq": "107.8"
+ },
+ {
+  "id": "s79036",
+  "name": "Kriti FM Athens",
+  "url": "http://s3.onweb.gr:8878/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s79036q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "87.5"
+ },
+ {
+  "id": "s78837",
+  "name": "Kritikorama FM",
+  "url": "http://prech.kritikorama.eu:9382/prech",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78837q.png",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ελληνικός λόγος",
+  "freq": "93.8"
+ },
+ {
+  "id": "s103858",
+  "name": "Kyma FM",
+  "url": "http://s1.onweb.gr:8028/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103858q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Τέχνη",
+  "freq": "90.3"
+ },
+ {
+  "id": "s87063",
+  "name": "Laiko Radio",
+  "url": "https://stream.zeno.fm/58uqx820dnzuv",
+  "logo": "https://cdn-profiles.tunein.com/s87063/images/logoq.png?t=638012794820000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "107.00"
+ },
+ {
+  "id": "s267580",
+  "name": "Laikofono.gr",
+  "url": "https://cast5.magicstreams.gr:2200/ssl/laikofono?mp=/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s267580q.png",
+  "category": "greek",
+  "city": "Λαμία",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s102976",
+  "name": "Lakka Souli Radio",
+  "url": "http://eco.onestreaming.com:8286/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102976q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s103759",
+  "name": "Lamia FM1",
+  "url": "http://sc2.streamwithq.com:8092/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103759q.png",
+  "category": "greek",
+  "city": "Λαμία",
+  "genre": "Ειδήσεις",
+  "freq": "96.2"
+ },
+ {
+  "id": "s121150",
+  "name": "Lampsi 88.6 FM",
+  "url": "http://s6.onweb.gr:8036/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s121150q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "88.6"
+ },
+ {
+  "id": "s351646",
+  "name": "Lampsi Laiko Internet Radio",
+  "url": "https://play.streams.gr:22035/",
+  "logo": "https://cdn-profiles.tunein.com/s351646/images/logoq.jpg?t=639042520280000000",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s107290",
+  "name": "Lefkatas",
+  "url": "https://n0b.radiojar.com/kdf46t0c1quvv",
+  "logo": "https://cdn-profiles.tunein.com/s107290/images/logoq.png?t=638554402520000000",
+  "category": "greek",
+  "city": "Λευκάδα",
+  "genre": "Ελληνική μουσική",
+  "freq": "90.5"
+ },
+ {
+  "id": "s103679",
+  "name": "Legend FM",
+  "url": "https://onairmediagroup.live24.gr/legend1016xanthi",
+  "logo": "https://cdn-profiles.tunein.com/s103679/images/logoq.jpg?t=637879939520000000",
+  "category": "greek",
+  "city": "Ξάνθη",
+  "genre": "Ροκ",
+  "freq": "101.6"
+ },
+ {
+  "id": "s109747",
+  "name": "Lelevose FM",
+  "url": "https://neos.win:59652/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109747q.png",
+  "category": "greek",
+  "city": "Καβάλα",
+  "genre": "Ελληνική μουσική",
+  "freq": "101.3"
+ },
+ {
+  "id": "s78742",
+  "name": "LIBERO",
+  "url": "https://radio.libero.fm:10750/live",
+  "logo": "https://cdn-profiles.tunein.com/s78742/images/logoq.png?t=637441809100000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ανάλυση & σχολιασμός",
+  "freq": "107.4"
+ },
+ {
+  "id": "s284395",
+  "name": "Life FM 88",
+  "url": "https://streams.enjoyfm.gr:48502/life.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s284395q.png",
+  "category": "greek",
+  "city": "Καλαμάτα",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s25036",
+  "name": "Life Radio",
+  "url": "http://s1.onweb.gr:8836/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s25036q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Soundtracks",
+  "freq": "102.9"
+ },
+ {
+  "id": "s47813",
+  "name": "Lihnari FM",
+  "url": "http://eco.onestreaming.com:8037/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s47813q.png",
+  "category": "greek",
+  "city": "Ρόδος",
+  "genre": "Indie",
+  "freq": "91.7"
+ },
+ {
+  "id": "s191542",
+  "name": "Like Radio Greece",
+  "url": "https://srv.radiocaster.gr:10997/",
+  "logo": "https://cdn-profiles.tunein.com/s191542/images/logoq.png?t=638138047400000000",
+  "category": "greek",
+  "city": "Γλυφάδα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s151649",
+  "name": "Limnos FM100",
+  "url": "http://radio.limnosfm100.gr:9998",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s151649q.png",
+  "category": "greek",
+  "city": "Λήμνος",
+  "genre": "Ελληνική μουσική",
+  "freq": "100.0"
+ },
+ {
+  "id": "s128283",
+  "name": "Liquid Radio",
+  "url": "http://ice.streamcloud.mediacdn.com:80/freeradio-1000",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s128283q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "House"
+ },
+ {
+  "id": "s363545",
+  "name": "LiveFm 89,6",
+  "url": "https://s6.e-resellers.gr:8088",
+  "logo": "https://cdn-profiles.tunein.com/s363545/images/logoq.png?t=639282507400000000",
+  "category": "greek",
+  "city": "Χαλκίδα",
+  "genre": "Top 40 & pop",
+  "freq": "89.6"
+ },
+ {
+  "id": "s6183",
+  "name": "Lobby Radio Rap & Trap",
+  "url": "https://stream.zeno.fm/erzpzalnqeitv",
+  "logo": "https://cdn-profiles.tunein.com/s6183/images/logoq.png?t=638210172660000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Hip hop",
+  "freq": "103.1"
+ },
+ {
+  "id": "s354124",
+  "name": "LoubogRadio",
+  "url": "https://radio.loubogradio.gr/sid=1",
+  "logo": "https://cdn-profiles.tunein.com/s354124/images/logoq.jpg?t=639093639950000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική 60s"
+ },
+ {
+  "id": "s47818",
+  "name": "Loud Radio 88.8",
+  "url": "http://s3.onweb.gr:8888",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s47818q.png",
+  "category": "greek",
+  "city": "Τρίκαλα",
+  "genre": "Ελληνική μουσική",
+  "freq": "88.8"
+ },
+ {
+  "id": "s103776",
+  "name": "Loutraki FM",
+  "url": "https://sp3.streams.ovh:8044/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103776q.png",
+  "category": "greek",
+  "city": "Λουτράκι",
+  "genre": "Indie",
+  "freq": "96.9"
+ },
+ {
+  "id": "s15774",
+  "name": "Love 97.5 Athens",
+  "url": "https://loveradio.live24.gr/loveradio-1000",
+  "logo": "https://cdn-profiles.tunein.com/s15774/images/logoq.jpg?t=637160150590000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "80s",
+  "freq": "97"
+ },
+ {
+  "id": "s351676",
+  "name": "Love Radio Crete 102.8",
+  "url": "https://loveradio-her.live24.gr/loveradio-her2",
+  "logo": "https://cdn-profiles.tunein.com/s351676/images/logoq.jpg?t=639067485980000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Ελληνική μουσική",
+  "freq": "1028"
+ },
+ {
+  "id": "s133847",
+  "name": "Love Radio Mytiline",
+  "url": "https://solid1.streamupsolutions.com/proxy/apzxhsah?mp=/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Κλασικές επιτυχίες",
+  "freq": "88.2"
+ },
+ {
+  "id": "s351428",
+  "name": "Macaya Live Radio",
+  "url": "https://streaming.radio.co/s8e9ec9bc1/listen",
+  "logo": "https://cdn-profiles.tunein.com/s351428/images/logoq.jpg?t=639038252080000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "House"
+ },
+ {
+  "id": "s223023",
+  "name": "Mad Radio 107 Agrinio",
+  "url": "https://i4.streams.ovh/sc/madradio/stream",
+  "logo": "https://cdn-profiles.tunein.com/s223023/images/logoq.png?t=637250081070000000",
+  "category": "greek",
+  "city": "Αγρίνιο",
+  "genre": "Pop country"
+ },
+ {
+  "id": "s197272",
+  "name": "Mad World Radio",
+  "url": "https://s3.radio.co/sfa2995218/listen",
+  "logo": "https://cdn-profiles.tunein.com/s197272/images/logoq.png?t=638021189500000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s284017",
+  "name": "MAGIA1047FM",
+  "url": "https://s2.e-resellers.gr/proxy/magiafm1047/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s284017q.png",
+  "category": "greek",
+  "city": "ΑΣΤΑΚΟΣ"
+ },
+ {
+  "id": "s16845",
+  "name": "Magic FM",
+  "url": "https://live.magicdj.gr/",
+  "logo": "https://cdn-profiles.tunein.com/s16845/images/logoq.jpg?t=639151489750000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ελληνική μουσική",
+  "freq": "98"
+ },
+ {
+  "id": "s142936",
+  "name": "MAGIC FM AGRINIO",
+  "url": "https://live.magicfmagrinio.net:9500",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s142936q.png",
+  "category": "greek",
+  "city": "Αγρίνιο",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s78260",
+  "name": "Makedonissa Radio",
+  "url": "https://netradio.live24.gr/makedonissa1064",
+  "logo": "https://cdn-profiles.tunein.com/s78260/images/logoq.png?t=636549743336470000",
+  "category": "greek",
+  "city": "Καβάλα",
+  "genre": "Ελληνική μουσική",
+  "freq": "106.4"
+ },
+ {
+  "id": "s289982",
+  "name": "MANCODE RADIO",
+  "url": "https://sheepfish.radioca.st/stream",
+  "logo": "https://cdn-profiles.tunein.com/s289982/images/logoq.jpg?t=636705458523300000",
+  "category": "greek",
+  "city": "Χαλάνδρι",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s340765",
+  "name": "MANCODE RADIO",
+  "url": "https://stream.radiojar.com/2kqw1800x68uv",
+  "logo": "https://cdn-profiles.tunein.com/s340765/images/logoq.jpg?t=638771689300000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s199481",
+  "name": "Master FM",
+  "url": "http://streaming.468.gr:9902/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s199481q.png",
+  "category": "greek",
+  "city": "Αίγιο",
+  "genre": "Ποικίλο",
+  "freq": "90.2"
+ },
+ {
+  "id": "s102474",
+  "name": "Maximum FM",
+  "url": "http://s1.onweb.gr:8838/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102474q.png",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Ελληνική μουσική",
+  "freq": "93.6"
+ },
+ {
+  "id": "s109789",
+  "name": "Melodia 102.4",
+  "url": "https://radio.streamings.gr/proxy/melodia1024?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s109789/images/logoq.png?t=637237884820000000",
+  "category": "greek",
+  "city": "Πτολεμαΐδα",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.4"
+ },
+ {
+  "id": "s135950",
+  "name": "Melodia 106.6 Fm",
+  "url": "https://rdst.win:59316/stream",
+  "logo": "https://cdn-profiles.tunein.com/s135950/images/logoq.jpg?t=637515075160000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Top 40 & pop",
+  "freq": "106.6"
+ },
+ {
+  "id": "s240741",
+  "name": "Melodia 106.8",
+  "url": "https://eu5.fastcast4u.com/proxy/melodia?mp=/1",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s240741q.png",
+  "category": "greek",
+  "city": "Τρίκαλα",
+  "genre": "Ελληνική μουσική",
+  "freq": "106.8"
+ },
+ {
+  "id": "s195978",
+  "name": "Melodia Artas",
+  "url": "http://s14.myradiostream.com:11840",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s195978q.png",
+  "category": "greek",
+  "city": "Άρτα",
+  "genre": "Ελληνική μουσική",
+  "freq": "101.1"
+ },
+ {
+  "id": "s242916",
+  "name": "Melodies Web Radio Athens",
+  "url": "https://i.streams.ovh:2200/ssl/melodies?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s242916/images/logoq.jpg?t=637206836040000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s99032",
+  "name": "Metalzone.Gr Radio",
+  "url": "https://neos.win:48282/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s99032q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Metal"
+ },
+ {
+  "id": "s349622",
+  "name": "Metro Mall Radio",
+  "url": "https://srv.radiocaster.gr:9300",
+  "logo": "https://cdn-profiles.tunein.com/s349622/images/logoq.png?t=638994067630000000",
+  "category": "greek",
+  "city": "Άγιος Δημήτριος",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s3055",
+  "name": "Metropolis",
+  "url": "https://metromedia.live24.gr/metropolis955thess",
+  "logo": "https://cdn-profiles.tunein.com/s3055/images/logoq.jpg?t=637093450790000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ανάλυση & σχολιασμός",
+  "freq": "95.5"
+ },
+ {
+  "id": "s286184",
+  "name": "MikelRadio",
+  "url": "https://i6.streams.ovh/sc/jitechdj/;stream.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s286184q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s361503",
+  "name": "Mikis Theodorakis Official Radio",
+  "url": "https://radio.hostchefs.net/proxy/mikisradio?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s361503/images/logoq.png?t=639257118910000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική 00s"
+ },
+ {
+  "id": "s290251",
+  "name": "Mikrasiatis Radio",
+  "url": "https://stream.radio.co/s584f20f45/listen",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s290251q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s348015",
+  "name": "Minore Kallonis",
+  "url": "https://i4.streams.ovh/ic/minore/stream",
+  "logo": "https://cdn-profiles.tunein.com/s348015/images/logoq.png?t=638973483730000000",
+  "category": "greek",
+  "city": "Καλλονή",
+  "genre": "Top 40 & pop",
+  "freq": "96.8"
+ },
+ {
+  "id": "s342291",
+  "name": "Monkey Bros Radio",
+  "url": "https://stream.radiojar.com/5tyqrwpgpfeuv",
+  "logo": "https://cdn-profiles.tunein.com/s342291/images/logoq.jpg?t=638807704710000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s120770",
+  "name": "Mood Radio",
+  "url": "https://us1new.listen2myradio.com:2199/listen.php?port=10034&type=s2&mount=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s120770/images/logoq.jpg?t=638069476140000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Κλασικές επιτυχίες"
+ },
+ {
+  "id": "s102725",
+  "name": "More Radio",
+  "url": "http://eco.onestreaming.com:8041/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102725q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "103.0"
+ },
+ {
+  "id": "s272715",
+  "name": "MousiRadio",
+  "url": "https://sp.streams.ovh:7029/mousiradio",
+  "logo": "https://cdn-profiles.tunein.com/s272715/images/logoq.jpg?t=636232780224930000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Blues"
+ },
+ {
+  "id": "s103081",
+  "name": "Music Art Club",
+  "url": "https://eu9.fastcast4u.com/proxy/musicart?mp=/1",
+  "logo": "https://cdn-profiles.tunein.com/s103081/images/logoq.jpg?t=637242190660000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s108495",
+  "name": "MUSIC FACTORY",
+  "url": "https://i4.streams.ovh/sc/musicfactory/stream",
+  "logo": "https://cdn-profiles.tunein.com/s108495/images/logoq.jpg?t=636800452000000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s116602",
+  "name": "Music Galaxy Radio",
+  "url": "https://rdst.win:37474/",
+  "logo": "https://cdn-profiles.tunein.com/s116602/images/logoq.png?t=638759813440000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s298934",
+  "name": "Musica Radio",
+  "url": "https://stream.radiojar.com/w6c6bssk95vtv",
+  "logo": "https://cdn-profiles.tunein.com/s298934/images/logoq.png?t=636976017680000000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s355931",
+  "name": "Musicaferadio",
+  "url": "https://stream.zeno.fm/cngtgn2wea0uv",
+  "logo": "https://cdn-profiles.tunein.com/s355931/images/logoq.png?t=639130892130000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s354851",
+  "name": "MyLaikos.gr",
+  "url": "https://mcr.streams.gr:10200/stream",
+  "logo": "https://cdn-profiles.tunein.com/s354851/images/logoq.jpg?t=639108936310000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s345858",
+  "name": "Mythos 93.4",
+  "url": "https://stream.mythosradio.gr/listen/mythos/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s345858/images/logoq.png?t=638893051440000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Μουσική",
+  "freq": "93.4"
+ },
+ {
+  "id": "s103267",
+  "name": "Neo Radiofono (Kerkira)",
+  "url": "http://s1.onweb.gr:8820/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103267q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Ελληνική μουσική",
+  "freq": "97.9"
+ },
+ {
+  "id": "s208532",
+  "name": "Next Fm",
+  "url": "http://eu3.fastcast4u.com:5262/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s208532q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Μουσική",
+  "freq": "96.1"
+ },
+ {
+  "id": "s214594",
+  "name": "nJoy radio",
+  "url": "https://i7.streams.ovh/ic/njoyradi/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s214594q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s133388",
+  "name": "North Radio",
+  "url": "http://netradio.live24.gr:80/north98thess",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s133388q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Κλασικές επιτυχίες",
+  "freq": "98.0"
+ },
+ {
+  "id": "s284607",
+  "name": "Nostos 100.6 FM",
+  "url": "https://neos.win:37878/stream",
+  "logo": "https://cdn-profiles.tunein.com/s284607/images/logoq.png?t=637190421310000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Indie"
+ },
+ {
+  "id": "s355600",
+  "name": "Notes Radio",
+  "url": "https://radio.streams.gr/ic/notesradio/stream",
+  "logo": "https://cdn-profiles.tunein.com/s355600/images/logoq.jpg?t=639124107890000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s8270",
+  "name": "Nova Sport FM",
+  "url": "https://sportfm.live24.gr/sportfm7712",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s8270q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Αθλητικά & ειδήσεις",
+  "freq": "94.6"
+ },
+ {
+  "id": "s206313",
+  "name": "NovaFM106",
+  "url": "http://novafm106.media.friktoria.net:8000/novafm106.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s206313/images/logoq.jpg?t=637085614600000000",
+  "category": "greek",
+  "city": "Βόλος",
+  "genre": "Μουσική",
+  "freq": "106.0"
+ },
+ {
+  "id": "s103757",
+  "name": "NRG 95",
+  "url": "https://stream.radiojar.com/93c3avwu48hvv",
+  "logo": "https://cdn-profiles.tunein.com/s103757/images/logoq.png?t=636674234915170000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "95.0"
+ },
+ {
+  "id": "s211195",
+  "name": "NRG 98.5",
+  "url": "http://eco.onestreaming.com:8452/",
+  "logo": "https://cdn-profiles.tunein.com/s211195/images/logoq.jpg?t=636455823321330000",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Top 40 & pop",
+  "freq": "98.5"
+ },
+ {
+  "id": "s187759",
+  "name": "NRG Radio",
+  "url": "https://i4.streams.ovh:8078/",
+  "logo": "https://cdn-profiles.tunein.com/s187759/images/logoq.jpg?t=638002211650000000",
+  "category": "greek",
+  "city": "Κοζάνη",
+  "genre": "Ελληνική μουσική",
+  "freq": "89.5"
+ },
+ {
+  "id": "s281394",
+  "name": "NRG.91",
+  "url": "https://sh.onweb.gr:7129/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s281394q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Euro hits"
+ },
+ {
+  "id": "s354047",
+  "name": "Nt00 Radio",
+  "url": "https://nt00.xyz/listen/escape_the_algorithm/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s354047/images/logoq.png?t=639093143910000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Εκλεκτική μουσική"
+ },
+ {
+  "id": "s103078",
+  "name": "OFFradio",
+  "url": "https://s3.yesstreaming.net:17062/stream",
+  "logo": "https://cdn-profiles.tunein.com/s103078/images/logoq.png?t=637261319230000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Chill"
+ },
+ {
+  "id": "s257849",
+  "name": "OK web Radio",
+  "url": "https://cast.magicstreams.gr:9147/live",
+  "logo": "https://cdn-profiles.tunein.com/s257849/images/logoq.jpg?t=636910364590000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s350136",
+  "name": "Old Gold Radio",
+  "url": "https://oldgoldradio.com:10443/listen/oldgoldradio/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s350136/images/logoq.png?t=639007334270000000",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s355982",
+  "name": "Old School Radio",
+  "url": "https://stream.zeno.fm/c5rxupaxvchvv",
+  "logo": "https://cdn-profiles.tunein.com/s355982/images/logoq.jpg?t=639131706430000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική 00s",
+  "freq": "107"
+ },
+ {
+  "id": "s358777",
+  "name": "OnlineGreekRadio",
+  "url": "https://play.onlinegreekradio.com:8001/live",
+  "logo": "https://cdn-profiles.tunein.com/s358777/images/logoq.jpg?t=639195198160000000",
+  "category": "greek",
+  "city": "Παραλία Οφρυνίου",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s362503",
+  "name": "Opa fm 106,4",
+  "url": "https://solid33.streamupsolutions.com/proxy/kkcajamp/stream",
+  "logo": "https://cdn-profiles.tunein.com/s362503/images/logoq.jpg?t=639267880190000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "90s",
+  "freq": "106.4"
+ },
+ {
+  "id": "s356834",
+  "name": "Original 94.4",
+  "url": "https://live.originaldj.gr/",
+  "logo": "https://cdn-profiles.tunein.com/s356834/images/logoq.jpg?t=639151506100000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Top 40 & pop",
+  "freq": "94"
+ },
+ {
+  "id": "s350967",
+  "name": "ORIGINAL LAIKOS",
+  "url": "https://play.streams.gr:22035/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350967/images/logoq.jpg?t=639037362250000000",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s151082",
+  "name": "Original Radio",
+  "url": "http://eco.onestreaming.com:8105/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s151082q.png",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ποικίλο",
+  "freq": "94.4"
+ },
+ {
+  "id": "s356298",
+  "name": "ORP RADIO",
+  "url": "https://eu1.reliastream.com/proxy/peran/orp",
+  "logo": "https://cdn-profiles.tunein.com/s356298/images/logoq.jpg?t=639138235970000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Θρησκευτικά"
+ },
+ {
+  "id": "s6658",
+  "name": "Paidaki 97.5",
+  "url": "http://jett.shoutca.st:8012/stream",
+  "logo": "https://cdn-profiles.tunein.com/s6658/images/logoq.jpg?t=638373746530000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Παιδικά",
+  "freq": "97.5"
+ },
+ {
+  "id": "s10000",
+  "name": "Palace 91,4",
+  "url": "https://sh.onweb.gr/8848/stream",
+  "logo": "https://cdn-profiles.tunein.com/s10000/images/logoq.png?t=638874370840000000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "91.4"
+ },
+ {
+  "id": "s103546",
+  "name": "Palmos On Air FM",
+  "url": "http://s6.onweb.gr:8010/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103546q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "105.4"
+ },
+ {
+  "id": "s141094",
+  "name": "Panikosfm",
+  "url": "https://toradio.cc/listen/panikosfm/stream",
+  "logo": "https://cdn-profiles.tunein.com/s141094/images/logoq.png?t=637369076690000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ελληνική μουσική",
+  "freq": "99"
+ },
+ {
+  "id": "s199259",
+  "name": "panikosfm laika",
+  "url": "https://toradio.cc/radio/8010/stream",
+  "logo": "https://cdn-profiles.tunein.com/s199259/images/logoq.png?t=637375951080000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s165201",
+  "name": "Panorama 100.8FM",
+  "url": "https://radio.streamings.gr/proxy/panorama?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s165201/images/logoq.jpg?t=637200780240000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "100.8"
+ },
+ {
+  "id": "s78416",
+  "name": "Paradise Radio",
+  "url": "http://stream-mp3aac.live24.gr:80/paradise903",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78416q.png",
+  "category": "greek",
+  "city": "Θραψανό",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "90.3"
+ },
+ {
+  "id": "s104790",
+  "name": "Paranoise Radio",
+  "url": "https://paranoisewebcast.radioca.st/stream",
+  "logo": "https://cdn-profiles.tunein.com/s104790/images/logoq.png?t=637698472790000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Electronic garage"
+ },
+ {
+  "id": "s275903",
+  "name": "Parapolitika",
+  "url": "http://netradio.live24.gr/athinaradio",
+  "logo": "https://cdn-profiles.tunein.com/s275903/images/logoq.png?t=636512013743830000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνικός λόγος"
+ },
+ {
+  "id": "s102784",
+  "name": "Paros FM",
+  "url": "http://s1.onweb.gr:8098/;",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102784q.png",
+  "category": "greek",
+  "city": "Ελληνικά νησιά",
+  "genre": "Ελληνική μουσική",
+  "freq": "98.5"
+ },
+ {
+  "id": "s103227",
+  "name": "Party 97,1",
+  "url": "https://sh.onweb.gr/8824/stream",
+  "logo": "https://cdn-profiles.tunein.com/s103227/images/logoq.png?t=638976200840000000",
+  "category": "greek",
+  "city": "Ελασσόνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "97"
+ },
+ {
+  "id": "s134098",
+  "name": "Pavlios Logos",
+  "url": "http://eco.onestreaming.com:8548/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s134098q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Θρησκευτική μουσική",
+  "freq": "90.2"
+ },
+ {
+  "id": "s225374",
+  "name": "Peek Radio",
+  "url": "https://securestreams6.autopo.st:2184/stream/;",
+  "logo": "https://cdn-profiles.tunein.com/s225374/images/logoq.jpg?t=637208595530000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Κλασικό ροκ"
+ },
+ {
+  "id": "s209041",
+  "name": "Peiraias TOP Fm",
+  "url": "https://stream.peiraiasfm.com/",
+  "logo": "https://cdn-profiles.tunein.com/s209041/images/logoq.jpg?t=637678431760000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "107"
+ },
+ {
+  "id": "s226559",
+  "name": "pemptousia.fm",
+  "url": "https://stream.radiojar.com/48cz219puzzuv",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s226559q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Θρησκευτική μουσική"
+ },
+ {
+  "id": "s263565",
+  "name": "PERAN NET",
+  "url": "https://eu1.reliastream.com/proxy/peran/stream",
+  "logo": "https://cdn-profiles.tunein.com/s263565/images/logoq.jpg?t=639138127310000000",
+  "category": "greek",
+  "city": "Γαλατάς",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s345113",
+  "name": "Pink Radio",
+  "url": "https://a6.asurahosting.com:7000/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s345113/images/logoq.png?t=639272494320000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Εναλλακτικό ροκ"
+ },
+ {
+  "id": "s15798",
+  "name": "Piraiki Ecclesia",
+  "url": "http://116.203.218.1:8002/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s15798q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Θρησκευτική μουσική",
+  "freq": "91.2"
+ },
+ {
+  "id": "s47815",
+  "name": "Pirate Radio GR",
+  "url": "https://live.piratefm.net/top",
+  "logo": "https://cdn-profiles.tunein.com/s47815/images/logoq.jpg?t=637159981810000000",
+  "category": "greek",
+  "city": "Λήμνος",
+  "genre": "Top 40 & pop",
+  "freq": "91.0"
+ },
+ {
+  "id": "s266526",
+  "name": "Piratiko",
+  "url": "http://lyra.shoutca.st:8511/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s266526q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s162728",
+  "name": "Playfm.gr",
+  "url": "http://c36.radioboss.fm:8106/stream",
+  "logo": "https://cdn-profiles.tunein.com/s162728/images/logoq.png?t=636800437410000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s362074",
+  "name": "plur Underground",
+  "url": "https://stream.plurradio.com/listen/p.l.u.r._underground/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s362074/images/logoq.jpg?t=639265463760000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "House"
+ },
+ {
+  "id": "s102465",
+  "name": "Plus Radio",
+  "url": "http://eco.onestreaming.com:8039/",
+  "logo": "https://cdn-profiles.tunein.com/s102465/images/logoq.png?t=638067378930000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Top 40 & pop",
+  "freq": "102.6"
+ },
+ {
+  "id": "s103680",
+  "name": "Polis 102.6 FM",
+  "url": "http://eco.onestreaming.com:8334/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103680q.png",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.6"
+ },
+ {
+  "id": "s363544",
+  "name": "Polis 91,1",
+  "url": "https://s6.e-resellers.gr:8062/",
+  "logo": "https://cdn-profiles.tunein.com/s363544/images/logoq.png?t=639282499410000000",
+  "category": "greek",
+  "city": "Χαλκίδα",
+  "genre": "Ελληνική μουσική",
+  "freq": "91.1"
+ },
+ {
+  "id": "s232509",
+  "name": "Pontos Radio",
+  "url": "https://usa2.fastcast4u.com/proxy/s01?mp=/1",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s232509q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s78309",
+  "name": "Pop FM",
+  "url": "http://s1.onweb.gr:8422",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78309q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Παγκόσμια μουσική",
+  "freq": "102.1"
+ },
+ {
+  "id": "s244794",
+  "name": "portokaliradio",
+  "url": "https://stream.radiojar.com/un4tp96kb",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s244794q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s272892",
+  "name": "pothosfm",
+  "url": "https://toradio.cc/radio/8000/stream",
+  "logo": "https://cdn-profiles.tunein.com/s272892/images/logoq.png?t=637491098530000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s139585",
+  "name": "Power 93.2",
+  "url": "https://sp1.32bit.gr:10997/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s139585q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Top 40 & pop",
+  "freq": "93.2"
+ },
+ {
+  "id": "s78306",
+  "name": "Power FM",
+  "url": "http://s1.onweb.gr:8854",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78306q.png",
+  "category": "greek",
+  "city": "Βόλος",
+  "genre": "Euro hits",
+  "freq": "100.2"
+ },
+ {
+  "id": "s78297",
+  "name": "Prime Radio 100.3",
+  "url": "https://s20.myradiostream.com/6738/listen.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s78297/images/logoq.png?t=636934376880000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop",
+  "freq": "100.3"
+ },
+ {
+  "id": "s189909",
+  "name": "Prisma",
+  "url": "https://i3.streams.ovh:12210/",
+  "logo": "https://cdn-profiles.tunein.com/s189909/images/logoq.jpg?t=636870356240000000",
+  "category": "greek",
+  "city": "Πρέβεζα",
+  "genre": "Ποικίλο",
+  "freq": "91.6"
+ },
+ {
+  "id": "s103233",
+  "name": "Proto FM",
+  "url": "http://s1.onweb.gr:8052",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103233q.png",
+  "category": "greek",
+  "city": "Καρδίτσα",
+  "genre": "Ελληνική μουσική",
+  "freq": "99.0"
+ },
+ {
+  "id": "s348285",
+  "name": "PSYCHO net Radio",
+  "url": "https://fra-pioneer01.dedicateware.com:1500/psychoradio/1/winamp.m3u",
+  "logo": "https://cdn-profiles.tunein.com/s348285/images/logoq.png?t=638959839640000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s248971",
+  "name": "Psyndora Chillout",
+  "url": "https://cast.magicstreams.gr:2200/ssl/psychill?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s248971/images/logoq.jpg?t=636311645042370000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ambient"
+ },
+ {
+  "id": "s229185",
+  "name": "Psyndora Psytrance",
+  "url": "https://cast.magicstreams.gr:2200/ssl/psyndora?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s229185/images/logoq.jpg?t=636311643732200000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Trance"
+ },
+ {
+  "id": "s301709",
+  "name": "Purple Radio Athens",
+  "url": "http://stream.radiojar.com/weqykpegsm5tv",
+  "logo": "https://cdn-profiles.tunein.com/s301709/images/logoq.jpg?t=636663894567800000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Dance"
+ },
+ {
+  "id": "s185402",
+  "name": "Pylos Live Radio",
+  "url": "https://s4.myradiostream.com/14374/listen.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s185402/images/logoq.png?t=638821630230000000",
+  "category": "greek",
+  "city": "Πύλος",
+  "genre": "Εναλλακτικό ροκ"
+ },
+ {
+  "id": "s78164",
+  "name": "radio 1",
+  "url": "https://stream.radiojar.com/t0x7dyqmsuhvv.m3u",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78164q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "99.0"
+ },
+ {
+  "id": "s269522",
+  "name": "RADIO 1000 ASTERIA",
+  "url": "https://i4.streams.ovh:8035/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s269522q.png",
+  "category": "greek",
+  "city": "Δράμα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s192855",
+  "name": "RADIO 322",
+  "url": "https://stream.zeno.fm/qdi2wkplpdwuv",
+  "logo": "https://cdn-profiles.tunein.com/s192855/images/logoq.jpg?t=637527333080000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s300770",
+  "name": "Radio 69",
+  "url": "https://live.radio69.gr:6969/stream",
+  "logo": "https://cdn-profiles.tunein.com/s300770/images/logoq.jpg?t=636978499520000000",
+  "category": "greek",
+  "city": "Βόλος",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s120231",
+  "name": "Radio Amore",
+  "url": "http://s4.onweb.gr:8442/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s120231q.png",
+  "category": "greek",
+  "city": "Φλώρινα",
+  "genre": "Παραδοσιακή",
+  "freq": "87.5"
+ },
+ {
+  "id": "s134405",
+  "name": "RADIO APOLLON 1242 AM",
+  "url": "https://webinternetradio.eu:57026",
+  "logo": "https://cdn-profiles.tunein.com/s134405/images/logoq.jpg?t=638544003700000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "1242"
+ },
+ {
+  "id": "s102437",
+  "name": "Radio Argosaronikos",
+  "url": "http://s3.onweb.gr:8536",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102437q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "106.4"
+ },
+ {
+  "id": "s247254",
+  "name": "Radio Art - Acoustic Blues",
+  "url": "https://air-tunein.radioart.com/fAcoustic_blues.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247254/images/logoq.jpg?t=636631874634900000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Blues"
+ },
+ {
+  "id": "s247236",
+  "name": "Radio Art - After Midnight",
+  "url": "https://air-tunein.radioart.com/fAfter_midnight.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247236/images/logoq.jpg?t=636631964600870000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s187622",
+  "name": "Radio Art - Antonio Vivaldi",
+  "url": "https://air-tunein.radioart.com/fVivaldi.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187622/images/logoq.jpg?t=636631927622870000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247241",
+  "name": "Radio Art - Ballet Music",
+  "url": "https://air-tunein.radioart.com/fBallet_music.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247241/images/logoq.jpg?t=636631896021570000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247251",
+  "name": "Radio Art - Big Bands",
+  "url": "https://air-tunein.radioart.com/fBig_bands.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247251/images/logoq.jpg?t=636631881374730000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s290986",
+  "name": "Radio Art - Bossa Nova",
+  "url": "https://air-tunein.radioart.com/fBosa_nova.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s290986/images/logoq.jpg?t=636631278612630000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Λατινική"
+ },
+ {
+  "id": "s247248",
+  "name": "Radio Art - Broadway",
+  "url": "https://air-tunein.radioart.com/fBroadway.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247248/images/logoq.jpg?t=636631898354200000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247260",
+  "name": "Radio Art - Celtic",
+  "url": "https://air-tunein.radioart.com/fCeltic.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247260/images/logoq.jpg?t=636631862819600000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s187616",
+  "name": "Radio Art - Classical",
+  "url": "https://air-tunein.radioart.com/fClassical.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187616/images/logoq.jpg?t=636631271042030000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s187617",
+  "name": "Radio Art - Classical Crossover",
+  "url": "https://air-tunein.radioart.com/fClassical_crossover.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187617/images/logoq.jpg?t=636631894295300000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247235",
+  "name": "Radio Art - Classical for sleep",
+  "url": "https://live.radioart.com/fClassical_for_sleep.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78276q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247252",
+  "name": "Radio Art - Cool Jazz",
+  "url": "https://air-tunein.radioart.com/fCool_jazz.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247252/images/logoq.jpg?t=636631885830730000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s247255",
+  "name": "Radio Art - Country",
+  "url": "https://air-tunein.radioart.com/fCountry.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247255/images/logoq.jpg?t=636631872281370000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Country"
+ },
+ {
+  "id": "s187615",
+  "name": "Radio Art - Ethnic",
+  "url": "https://air-tunein.radioart.com/fEthnic.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187615/images/logoq.jpg?t=636631868770770000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s187618",
+  "name": "Radio Art - Film Scores",
+  "url": "https://air-tunein.radioart.com/fFilm_scores.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187618/images/logoq.jpg?t=636631900239500000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247256",
+  "name": "Radio Art - Folk and Soft Rock",
+  "url": "https://air-tunein.radioart.com/fFolk_and_soft_rock.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247256/images/logoq.jpg?t=636631870050370000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασικό ροκ"
+ },
+ {
+  "id": "s247244",
+  "name": "Radio Art - For Inspiration",
+  "url": "https://air-tunein.radioart.com/fFor_inspiration.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247244/images/logoq.jpg?t=636631936443970000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s247243",
+  "name": "Radio Art - For Study",
+  "url": "https://air-tunein.radioart.com/fFor_study.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247243/images/logoq.jpg?t=636631940396400000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ambient"
+ },
+ {
+  "id": "s247242",
+  "name": "Radio Art - For Work",
+  "url": "https://air-tunein.radioart.com/fFor_work.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247242/images/logoq.jpg?t=636631944858670000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s187620",
+  "name": "Radio Art - Frederic Chopin",
+  "url": "https://air-tunein.radioart.com/fChopin.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187620/images/logoq.jpg?t=636631930586700000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247258",
+  "name": "Radio Art - Greek Art Manos & Mikis",
+  "url": "https://air-tunein.radioart.com/fManos_and_mikis.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247258/images/logoq.jpg?t=636631856681830000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s138804",
+  "name": "Radio Art - Greek Art Standards",
+  "url": "https://air-tunein.radioart.com/fGreek_art_standards.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s138804/images/logoq.jpg?t=636631859590870000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s247240",
+  "name": "Radio Art - Guitar",
+  "url": "https://air-tunein.radioart.com/fGuitar.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247240/images/logoq.jpg?t=636631946371070000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247246",
+  "name": "Radio Art - J.S.Bach",
+  "url": "https://air-tunein.radioart.com/fBach.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247246/images/logoq.jpg?t=636631921346600000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s187599",
+  "name": "Radio Art - Jazz Piano",
+  "url": "https://air-tunein.radioart.com/fJazz_piano.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187599/images/logoq.jpg?t=636631887546570000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s247253",
+  "name": "Radio Art - Just Blues",
+  "url": "https://air-tunein.radioart.com/fJust_blues.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247253/images/logoq.jpg?t=636631879091300000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Blues"
+ },
+ {
+  "id": "s247237",
+  "name": "Radio Art - Just Classical",
+  "url": "https://air-tunein.radioart.com/fJust_classical.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247237/images/logoq.jpg?t=636631958913970000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s187597",
+  "name": "Radio Art - Just Jazz",
+  "url": "https://air-tunein.radioart.com/fJust_jazz.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187597/images/logoq.jpg?t=636631891752870000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s247245",
+  "name": "Radio Art - L.B. Beethoven",
+  "url": "https://air-tunein.radioart.com/fBeethoven.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247245/images/logoq.jpg?t=636631925805300000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247265",
+  "name": "Radio Art - Latin",
+  "url": "https://air-tunein.radioart.com/fLatin.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247265/images/logoq.jpg?t=636631276446330000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Λατινική"
+ },
+ {
+  "id": "s247232",
+  "name": "Radio Art - Love Songs",
+  "url": "https://air-tunein.radioart.com/fLove_songs.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247232/images/logoq.jpg?t=636632001402370000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ambient"
+ },
+ {
+  "id": "s187596",
+  "name": "Radio Art - Meditation",
+  "url": "https://air-tunein.radioart.com/fMeditation.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187596/images/logoq.jpg?t=636625030796600000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s247257",
+  "name": "Radio Art - Oldies",
+  "url": "https://air-tunein.radioart.com/fOldies.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247257/images/logoq.jpg?t=636631865873130000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική 60s"
+ },
+ {
+  "id": "s247262",
+  "name": "Radio Art - Paris",
+  "url": "https://air-tunein.radioart.com/fParis.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247262/images/logoq.jpg?t=636631295619600000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s247239",
+  "name": "Radio Art - Piano",
+  "url": "https://air-tunein.radioart.com/fPiano.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247239/images/logoq.jpg?t=636631955864670000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s154174",
+  "name": "Radio Art - Piano & Guitar",
+  "url": "https://air-tunein.radioart.com/fPiano_and_guitar.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s154174/images/logoq.jpg?t=636625047027170000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s187591",
+  "name": "Radio Art - Positivity",
+  "url": "https://air-tunein.radioart.com/fPositivity.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187591/images/logoq.jpg?t=636625044727900000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s247247",
+  "name": "Radio Art - R.Schumann",
+  "url": "https://air-tunein.radioart.com/fSchumann.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247247/images/logoq.jpg?t=636631919279100000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s187595",
+  "name": "Radio Art - Relationship",
+  "url": "https://air-tunein.radioart.com/fRelationship.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187595/images/logoq.jpg?t=636632005096030000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247269",
+  "name": "Radio Art - Rock & Indie",
+  "url": "https://air-tunein.radioart.com/fRock_and_indie.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247269/images/logoq.jpg?t=636631268355500000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Indie"
+ },
+ {
+  "id": "s247263",
+  "name": "Radio Art - Rome",
+  "url": "https://air-tunein.radioart.com/fRome.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247263/images/logoq.jpg?t=636631293792000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s187594",
+  "name": "Radio Art - Sleep",
+  "url": "https://air-tunein.radioart.com/fSleep.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187594/images/logoq.jpg?t=636631988295330000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ambient"
+ },
+ {
+  "id": "s247250",
+  "name": "Radio Art - Smooth Jazz",
+  "url": "https://air-tunein.radioart.com/fSmooth_jazz.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247250/images/logoq.jpg?t=636631883243930000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s187593",
+  "name": "Radio Art - Solo Flute",
+  "url": "https://air-tunein.radioart.com/fSolo_flute.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187593/images/logoq.jpg?t=636625040193330000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s187592",
+  "name": "Radio Art - Solo Harp",
+  "url": "https://air-tunein.radioart.com/fSolo_harp.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187592/images/logoq.jpg?t=636625042493830000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s187590",
+  "name": "Radio Art - Solo Piano",
+  "url": "https://air-tunein.radioart.com/fSolo_piano.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187590/images/logoq.jpg?t=636625052026300000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s247230",
+  "name": "Radio Art - Spa",
+  "url": "https://air-tunein.radioart.com/fSpa.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247230/images/logoq.jpg?t=636625033776930000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s138805",
+  "name": "Radio Art - Stress Relief",
+  "url": "https://air-tunein.radioart.com/fStress_relief.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s138805/images/logoq.jpg?t=636625049622700000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s247267",
+  "name": "Radio Art - Swing",
+  "url": "https://air-tunein.radioart.com/fSwing.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247267/images/logoq.jpg?t=636631272910830000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s247266",
+  "name": "Radio Art - Tango",
+  "url": "https://air-tunein.radioart.com/fTango.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247266/images/logoq.jpg?t=636631274577930000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Λατινική"
+ },
+ {
+  "id": "s247264",
+  "name": "Radio Art - Tokyo",
+  "url": "https://air-tunein.radioart.com/fTokyo.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247264/images/logoq.jpg?t=636631282691900000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s187598",
+  "name": "Radio Art - Vocal Jazz",
+  "url": "https://air-tunein.radioart.com/fVocal_jazz.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187598/images/logoq.jpg?t=636631890642700000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Jazz"
+ },
+ {
+  "id": "s187619",
+  "name": "Radio Art - Wolfgang A. Mozart",
+  "url": "https://air-tunein.radioart.com/fMozart.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s187619/images/logoq.jpg?t=636631933327570000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική"
+ },
+ {
+  "id": "s247229",
+  "name": "Radio Art - Yoga",
+  "url": "https://air-tunein.radioart.com/fYoga.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247229/images/logoq.jpg?t=636625036536770000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s78274",
+  "name": "Radio Astro",
+  "url": "http://eco.onestreaming.com:8099/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78274q.png",
+  "category": "greek",
+  "city": "Ρέθυμνο",
+  "genre": "Παγκόσμια μουσική",
+  "freq": "96.4"
+ },
+ {
+  "id": "s163039",
+  "name": "Radio Boo (GR)",
+  "url": "https://cloudwebradio.com:7007/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s163039q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Soft rock"
+ },
+ {
+  "id": "s17506",
+  "name": "Radio Christianity",
+  "url": "http://eu1.fastcast4u.com:9326/",
+  "logo": "https://cdn-profiles.tunein.com/s17506/images/logoq.png?t=637163394160000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Gospel"
+ },
+ {
+  "id": "s363646",
+  "name": "Radio Cult",
+  "url": "https://i2.streams.ovh:7086/stream",
+  "logo": "https://cdn-profiles.tunein.com/s363646/images/logoq.jpg?t=639284429640000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s114685",
+  "name": "Radio Deejay",
+  "url": "https://i3.streams.ovh:12218/",
+  "logo": "https://cdn-profiles.tunein.com/s114685/images/logoq.jpg?t=636870369330000000",
+  "category": "greek",
+  "city": "Πρέβεζα",
+  "genre": "Ελληνική μουσική",
+  "freq": "93.4"
+ },
+ {
+  "id": "s350965",
+  "name": "Radio Diplopenies",
+  "url": "https://play.streams.gr/sc/radiodiplopenies/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350965/images/logoq.jpg?t=639037320670000000",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s154602",
+  "name": "Radio Distomo",
+  "url": "http://radio.icehosting.com:8091/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s154602q.png",
+  "category": "greek",
+  "city": "ARIS",
+  "genre": "Κλασική",
+  "freq": "106.1"
+ },
+ {
+  "id": "s102645",
+  "name": "Radio Elassona 88.4",
+  "url": "http://solid33.streamupsolutions.com:30012/live",
+  "logo": "https://cdn-profiles.tunein.com/s102645/images/logoq.jpg?t=636749463780000000",
+  "category": "greek",
+  "city": "Ελασσόνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "88.4"
+ },
+ {
+  "id": "s242069",
+  "name": "RADIO EMERSON",
+  "url": "https://media.streambrothers.com:8552/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s242069q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασικές επιτυχίες"
+ },
+ {
+  "id": "s103768",
+  "name": "Radio Energeia",
+  "url": "http://s1.onweb.gr:8828/;",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103768q.png",
+  "category": "greek",
+  "city": "Κόρινθος",
+  "genre": "Top 40 & pop",
+  "freq": "106.4"
+ },
+ {
+  "id": "s151780",
+  "name": "Radio Enimerosi",
+  "url": "http://eco.onestreaming.com:8075",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s151780q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Μουσική",
+  "freq": "92.2"
+ },
+ {
+  "id": "s167206",
+  "name": "Radio Enosi",
+  "url": "http://live.ellinikos.gr:8010/973.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Δίστομο",
+  "genre": "Μουσική",
+  "freq": "97.3"
+ },
+ {
+  "id": "s99017",
+  "name": "Radio Epirus",
+  "url": "https://neos.win:59454/stream",
+  "logo": "https://cdn-profiles.tunein.com/s99017/images/logoq.jpg?t=637441615810000000",
+  "category": "greek",
+  "city": "Ιωάννινα",
+  "genre": "Παραδοσιακή",
+  "freq": "94.5"
+ },
+ {
+  "id": "s224683",
+  "name": "Radio Evros",
+  "url": "http://live.radioevros.gr:8000/live",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s224683q.png",
+  "category": "greek",
+  "city": "Ορεστιάδα",
+  "genre": "Ειδήσεις"
+ },
+ {
+  "id": "s363508",
+  "name": "Radio FM MELODY GR",
+  "url": "https://mcr2.streams.gr:10076/stream",
+  "logo": "https://cdn-profiles.tunein.com/s363508/images/logoq.png?t=639282062190000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s222151",
+  "name": "RADIO GALATSI - A300 RADIO",
+  "url": "https://s7.reliastream.com/proxy/mousikos/stream",
+  "logo": "https://cdn-profiles.tunein.com/s222151/images/logoq.jpg?t=639137511650000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική 60s"
+ },
+ {
+  "id": "s361639",
+  "name": "Radio Galaxy",
+  "url": "https://stream.zeno.fm/718bfqy5muhvv",
+  "logo": "https://cdn-profiles.tunein.com/s361639/images/logoq.png?t=639260267260000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ερωτικά τραγούδια"
+ },
+ {
+  "id": "s217843",
+  "name": "Radio Kalavryta",
+  "url": "https://rdst.win:48030/live",
+  "logo": "https://cdn-profiles.tunein.com/s217843/images/logoq.png?t=637519095570000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s152819",
+  "name": "Radio Kreta",
+  "url": "http://streamplus3.leonex.de:42422",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s152819q.png",
+  "category": "greek",
+  "city": "Παλαιόχωρα",
+  "genre": "Παραδοσιακή"
+ },
+ {
+  "id": "s50475",
+  "name": "Radio Kyparissia 93.6 FM STEREO",
+  "url": "https://live.radio936.gr/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "93.6"
+ },
+ {
+  "id": "s364037",
+  "name": "RADIO LAIKOS LIVE",
+  "url": "https://premium.streams.gr:8091/stream",
+  "logo": "https://cdn-profiles.tunein.com/s364037/images/logoq.jpg?t=639291243830000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική 00s"
+ },
+ {
+  "id": "s350966",
+  "name": "Radio Lampsi",
+  "url": "https://i6.streams.ovh/sc/radiolampsi/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350966/images/logoq.jpg?t=639037330680000000",
+  "category": "greek",
+  "city": "ΜΥΤΙΛΗΝΗ",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s352633",
+  "name": "RADIO LAMPSI",
+  "url": "https://i6.streams.ovh:16078/stream",
+  "logo": "https://cdn-profiles.tunein.com/s352633/images/logoq.jpg?t=639060097380000000",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s103671",
+  "name": "Radio Lehovo",
+  "url": "http://s4.onweb.gr:8468",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103671q.png",
+  "category": "greek",
+  "city": "Φλώρινα",
+  "genre": "Ελληνική μουσική",
+  "freq": "97.1"
+ },
+ {
+  "id": "s16272",
+  "name": "Radio Martyria",
+  "url": "http://sc2.streamwithq.com:8006/;",
+  "logo": "https://cdn-profiles.tunein.com/s16272/images/logoq.jpg?t=637768556110000000",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Θρησκευτική μουσική",
+  "freq": "95.5"
+ },
+ {
+  "id": "s109795",
+  "name": "Radio Melody FM Lemnos",
+  "url": "https://eu4.fastcast4u.com/proxy/jlwmwogj?mp=/1",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109795q.png",
+  "category": "greek",
+  "city": "Λήμνος",
+  "genre": "Ελληνική μουσική",
+  "freq": "96.7"
+ },
+ {
+  "id": "s351387",
+  "name": "RADIO MERAL",
+  "url": "https://i5.streams.ovh/ic/radiome1/stream",
+  "logo": "https://cdn-profiles.tunein.com/s351387/images/logoq.jpg?t=639037337030000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s339280",
+  "name": "Radio Metric",
+  "url": "https://stream.zeno.fm/gw1g98f0oemtv",
+  "logo": "https://cdn-profiles.tunein.com/s339280/images/logoq.jpg?t=638743619930000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Εναλλακτικό ροκ"
+ },
+ {
+  "id": "s102860",
+  "name": "Radio Mires",
+  "url": "http://s6.onweb.gr:8034",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102860q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Ελληνική μουσική",
+  "freq": "97.1"
+ },
+ {
+  "id": "s154653",
+  "name": "Radio Morias",
+  "url": "http://live.e-streaming.eu:8120/",
+  "logo": "https://cdn-profiles.tunein.com/s154653/images/logoq.png?t=637685419840000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.7"
+ },
+ {
+  "id": "s177306",
+  "name": "Radio Must Athens",
+  "url": "https://stream.radiomustathens.com/mpeghq",
+  "logo": "https://cdn-profiles.tunein.com/s177306/images/logoq.png?t=637834118410000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "House"
+ },
+ {
+  "id": "s361229",
+  "name": "Radio Nea Makri",
+  "url": "https://s45.myradiostream.com:8077/listen.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s361229/images/logoq.png?t=639251804190000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνικός λόγος"
+ },
+ {
+  "id": "s197109",
+  "name": "Radio Nostalgia",
+  "url": "https://tls-chrome.live24.gr/1648?http://radionostalgiagr.dyndns.org:2314/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s197109q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s204781",
+  "name": "Radio Notes.EU",
+  "url": "https://neos.win:48720/stream",
+  "logo": "https://cdn-profiles.tunein.com/s204781/images/logoq.png?t=637514211600000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s155185",
+  "name": "Radio Nowhere",
+  "url": "https://i.streams.ovh:9364/autodj",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s155185q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s130977",
+  "name": "Radio Olympos 100.2 FM",
+  "url": "http://eco.onestreaming.com:8146",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s130977q.png",
+  "category": "greek",
+  "city": "Κάρπαθος",
+  "genre": "Ελληνική μουσική",
+  "freq": "100.2"
+ },
+ {
+  "id": "s352634",
+  "name": "RADIO ORIGINAL LAIKOS",
+  "url": "https://play.streams.gr:22035/live",
+  "logo": "https://cdn-profiles.tunein.com/s352634/images/logoq.jpg?t=639060101290000000",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s303431",
+  "name": "RADIO PATRA",
+  "url": "http://live.cast-control.eu:9102/",
+  "logo": "https://cdn-profiles.tunein.com/s303431/images/logoq.jpg?t=636518888933070000",
+  "category": "greek",
+  "city": "Πάτρα",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s181392",
+  "name": "Radio Play",
+  "url": "http://s6.onweb.gr:8058/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s181392q.png",
+  "category": "greek",
+  "city": "Ξάνθη",
+  "genre": "Κλασικές επιτυχίες",
+  "freq": "91.5"
+ },
+ {
+  "id": "s2925",
+  "name": "Radio Polis",
+  "url": "http://sh.onweb.gr:9940/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s2925q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ελληνική μουσική",
+  "freq": "99.4"
+ },
+ {
+  "id": "s335266",
+  "name": "Radio Preveza",
+  "url": "https://stream3.proradio.gr/listen/radiopreveza/radiopreveza",
+  "logo": "https://cdn-profiles.tunein.com/s335266/images/logoq.jpg?t=638983000190000000",
+  "category": "greek",
+  "city": "Πρέβεζα",
+  "genre": "Ειδήσεις",
+  "freq": "93"
+ },
+ {
+  "id": "s211329",
+  "name": "Radio Q37",
+  "url": "https://radioq.radioca.st/stream",
+  "logo": "https://cdn-profiles.tunein.com/s211329/images/logoq.png?t=639044108860000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Chill"
+ },
+ {
+  "id": "s348282",
+  "name": "radio sampotaz",
+  "url": "https://eu10.fastcast4u.com/sampotaz",
+  "logo": "https://cdn-profiles.tunein.com/s348282/images/logoq.png?t=638959692490000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Παραδοσιακή"
+ },
+ {
+  "id": "s346444",
+  "name": "Radio Serenade",
+  "url": "https://sp.evostream.gr:8004/stream",
+  "logo": "https://cdn-profiles.tunein.com/s346444/images/logoq.jpg?t=638909169690000000",
+  "category": "greek",
+  "city": "Λαμία",
+  "genre": "Soul"
+ },
+ {
+  "id": "s103379",
+  "name": "Radio Stagon",
+  "url": "http://s1.onweb.gr:8830/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103379q.png",
+  "category": "greek",
+  "city": "Καλαμπάκα",
+  "genre": "Ειδήσεις",
+  "freq": "87.6"
+ },
+ {
+  "id": "s260983",
+  "name": "Radio Stournareika 95.5 fm Stereo (Trikala)",
+  "url": "https://i8.streams.ovh:18051/stream",
+  "logo": "https://cdn-profiles.tunein.com/s260983/images/logoq.jpg?t=638828421070000000",
+  "category": "greek",
+  "city": "Στουρναραίικα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s3037",
+  "name": "Radio Thessaloniki",
+  "url": "http://eu7.fastcast4u.com:6156/stream",
+  "logo": "https://cdn-profiles.tunein.com/s3037/images/logoq.png?t=637975884060000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "94.5"
+ },
+ {
+  "id": "s294242",
+  "name": "RADIO THIELA",
+  "url": "http://cast.magicstreams.gr:8047/live",
+  "logo": "https://cdn-profiles.tunein.com/s294242/images/logoq.jpg?t=636808163110000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s114557",
+  "name": "Radio TRT",
+  "url": "https://stream.iplayradio.net/proxy/radiotrt/stream",
+  "logo": "https://cdn-profiles.tunein.com/s114557/images/logoq.jpg?t=636263047833200000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ελληνική μουσική",
+  "freq": "95.1"
+ },
+ {
+  "id": "s103259",
+  "name": "Radio Tyrnavos",
+  "url": "http://s3.onweb.gr:8528/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103259q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ελληνική μουσική",
+  "freq": "103.8"
+ },
+ {
+  "id": "s102665",
+  "name": "Radio Velika",
+  "url": "http://69.30.243.166:9192/",
+  "logo": "https://cdn-profiles.tunein.com/s102665/images/logoq.jpg?t=637879939140000000",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Ελληνική μουσική",
+  "freq": "92.2"
+ },
+ {
+  "id": "s209281",
+  "name": "Radio with old folk 78-45",
+  "url": "https://rdst.win:37845/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s209281q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s185034",
+  "name": "Radio-Paris.gr",
+  "url": "https://stream.radiojar.com/kddqnna7yxmtv.m3u",
+  "logo": "https://cdn-profiles.tunein.com/s185034/images/logoq.jpg?t=637243129550000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s10185",
+  "name": "Radio1 FM88",
+  "url": "https://8000.radiohost.ovh/8000/stream",
+  "logo": "https://cdn-profiles.tunein.com/s10185/images/logoq.png?t=638302806300000000",
+  "category": "greek",
+  "city": "Ρόδος",
+  "genre": "Dance & electronic",
+  "freq": "88.0"
+ },
+ {
+  "id": "s173291",
+  "name": "RADIO981",
+  "url": "http://proradio.gr:8004/radio981m",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s173291q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ελληνικός λόγος"
+ },
+ {
+  "id": "s102824",
+  "name": "Radioactive (Sifnos)",
+  "url": "https://streamyourdream.org:8050/radioactive",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102824q.png",
+  "category": "greek",
+  "city": "Ελληνικά νησιά",
+  "genre": "Funk",
+  "freq": "91.3"
+ },
+ {
+  "id": "s183323",
+  "name": "RadioApopsi",
+  "url": "https://stream.radiojar.com/radio-apopsi",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s183323q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s247259",
+  "name": "RadioArt - Greek Art Mood Up",
+  "url": "https://air-tunein.radioart.com/fGreek_art_contemporary.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s247259/images/logoq.jpg?t=636631297785770000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s360133",
+  "name": "Radiobird",
+  "url": "https://stream.radiojar.com/6uqfysrasm0uv",
+  "logo": "https://cdn-profiles.tunein.com/s360133/images/logoq.png?t=639227490490000000",
+  "category": "greek",
+  "city": "Βραχάτι",
+  "genre": "Εκλεκτική μουσική"
+ },
+ {
+  "id": "s171757",
+  "name": "radiocity1028",
+  "url": "http://i2.streams.ovh:7050/live",
+  "logo": "https://cdn-profiles.tunein.com/s171757/images/logoq.jpg?t=636493667095670000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "80s",
+  "freq": "102.8"
+ },
+ {
+  "id": "s6659",
+  "name": "RADIOCOSMO",
+  "url": "http://eco.onestreaming.com:8689/",
+  "logo": "https://cdn-profiles.tunein.com/s6659/images/logoq.jpg?t=638260995770000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "95.1"
+ },
+ {
+  "id": "s350703",
+  "name": "RadioDayz",
+  "url": "https://es1.crystalweb.net:8030/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350703/images/logoq.png?t=639187378400000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s364707",
+  "name": "RadioFloga Orthodox Radio",
+  "url": "https://late-paper-b3de.nikolaos-pra.workers.dev/",
+  "logo": "https://cdn-profiles.tunein.com/s364707/images/logoq.png?t=639300294000000000",
+  "category": "greek",
+  "city": "Οία Σαντορίνης",
+  "genre": "Θρησκεία & πνευματικότητα"
+ },
+ {
+  "id": "s294846",
+  "name": "Radiofoniki Lesxi 97,6",
+  "url": "http://s3.onweb.gr:8438/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s294846q.png",
+  "category": "greek",
+  "city": "Τρίκαλα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s102830",
+  "name": "Radiofono 108",
+  "url": "http://s5.onweb.gr:8498",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102830q.png",
+  "category": "greek",
+  "city": "Μυτιλήνη",
+  "genre": "Ελληνική μουσική",
+  "freq": "108.0"
+ },
+ {
+  "id": "s238297",
+  "name": "RADIOTSAMBOUNO",
+  "url": "https://stream.radiojar.com/gbrgkbcfnq5tv.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s238297/images/logoq.png?t=636607702288170000",
+  "category": "greek",
+  "city": "Κάρπαθος",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s357064",
+  "name": "RadIQ",
+  "url": "https://live.radiq.gr/listen/radiq/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s357064/images/logoq.jpg?t=639156708320000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Μουσική 00s"
+ },
+ {
+  "id": "s168692",
+  "name": "Radyo City",
+  "url": "http://178.32.4.127/9998/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s168692q.png",
+  "category": "greek",
+  "city": "Κομοτηνή",
+  "genre": "Τουρκική μουσική",
+  "freq": "107.6"
+ },
+ {
+  "id": "s78253",
+  "name": "RealFM",
+  "url": "http://realfm.live24.gr:80/realfm",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78253q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "97.8"
+ },
+ {
+  "id": "s352508",
+  "name": "redlove radio",
+  "url": "https://a13.asurahosting.com/listen/redlove/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s352508/images/logoq.png?t=639058274250000000",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s348842",
+  "name": "Riffs And Tales",
+  "url": "https://a9.asurahosting.com/listen/riffs_and_tales/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s348842/images/logoq.jpg?t=638980969850000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s355882",
+  "name": "Rock Radio 104.7",
+  "url": "https://solid1.streamupsolutions.com/proxy/yhxdauqu/stream",
+  "logo": "https://cdn-profiles.tunein.com/s355882/images/logoq.png?t=639130042830000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ",
+  "freq": "104"
+ },
+ {
+  "id": "s251575",
+  "name": "Rock Velvet Radio",
+  "url": "http://88.198.10.229:8060/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s335670",
+  "name": "ROFA Station",
+  "url": "https://duthradio.ddns.net:8010/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s335670/images/logoq.png?t=638673295520000000",
+  "category": "greek",
+  "city": "Ελλάδα"
+ },
+ {
+  "id": "s240638",
+  "name": "Roxx Radio",
+  "url": "https://stream.radiojar.com/aay95tkmb",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s240638q.png",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s360113",
+  "name": "RTPRESS",
+  "url": "https://stream.rtpress.gr:8000/live",
+  "logo": "https://cdn-profiles.tunein.com/s360113/images/logoq.png?t=639226915670000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s304628",
+  "name": "Rythmos",
+  "url": "https://stream.rcs.revma.com/0btynq5r4a0uv.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s304628/images/logoq.jpg?t=637466775220000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s103562",
+  "name": "Rythmos 89.3",
+  "url": "https://i3.streams.ovh:12214/",
+  "logo": "https://cdn-profiles.tunein.com/s103562/images/logoq.jpg?t=636870313260000000",
+  "category": "greek",
+  "city": "Λευκάδα",
+  "genre": "Παγκόσμια μουσική",
+  "freq": "89.3"
+ },
+ {
+  "id": "s110091",
+  "name": "Rythmos FM",
+  "url": "https://24streams.gr:8088/stream",
+  "logo": "https://cdn-profiles.tunein.com/s110091/images/logoq.png?t=638156030610000000",
+  "category": "greek",
+  "city": "Άργος",
+  "genre": "Ελληνική μουσική",
+  "freq": "103.8"
+ },
+ {
+  "id": "s357175",
+  "name": "SAKIS YPOPTOS",
+  "url": "https://stream.zeno.fm/lgg6isl8thauv",
+  "logo": "https://cdn-profiles.tunein.com/s357175/images/logoq.png?t=639158941150000000",
+  "category": "greek",
+  "city": "Ναύπλιο",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s342089",
+  "name": "Saronikos Radio",
+  "url": "https://s40.myradiostream.com:23523/stream",
+  "logo": "https://cdn-profiles.tunein.com/s342089/images/logoq.png?t=638877654600000000",
+  "category": "greek",
+  "city": "Σαρωνικός",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s349854",
+  "name": "Satradio",
+  "url": "https://fra-pioneer08.dedicateware.com:1370/;?type=http&nocache=1786857612",
+  "logo": "https://cdn-profiles.tunein.com/s349854/images/logoq.png?t=639224874690000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Oldies"
+ },
+ {
+  "id": "s103244",
+  "name": "Scanner FM",
+  "url": "http://s1.onweb.gr:8074/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103244q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Euro hits",
+  "freq": "102.2"
+ },
+ {
+  "id": "s224419",
+  "name": "Seduction Dance Tunes Radio",
+  "url": "https://24streams.gr/download/13/15/radio.m3u",
+  "logo": "https://cdn-profiles.tunein.com/s224419/images/logoq.png?t=638163687270000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s266972",
+  "name": "SFERA 96.6",
+  "url": "https://stream.radiojar.com/mg2vq26eewzuv",
+  "logo": "https://cdn-profiles.tunein.com/s266972/images/logoq.jpg?t=637667114530000000",
+  "category": "greek",
+  "city": "Πάτρα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s115949",
+  "name": "Sfera Radio",
+  "url": "https://netradio.live24.gr/sfera941nauplio",
+  "logo": "https://cdn-profiles.tunein.com/s115949/images/logoq.png?t=637833508000000000",
+  "category": "greek",
+  "city": "Ναύπλιο",
+  "genre": "Ελληνική μουσική",
+  "freq": "94.1"
+ },
+ {
+  "id": "s323926",
+  "name": "Shook 104.4",
+  "url": "https://sh.onweb.gr/8812/;/chillout.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s323926/images/logoq.jpg?t=638213015380000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "104.4"
+ },
+ {
+  "id": "s103667",
+  "name": "SIERA FM",
+  "url": "https://radio.sierafm.gr:55469/Sierafm",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103667q.png",
+  "category": "greek",
+  "city": "Κοζάνη",
+  "genre": "Τοπική μουσική",
+  "freq": "105.3"
+ },
+ {
+  "id": "s346337",
+  "name": "Simple Radio",
+  "url": "https://ice.streams.ovh:1765/stream",
+  "logo": "https://cdn-profiles.tunein.com/s346337/images/logoq.png?t=638904838550000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Λόγος"
+ },
+ {
+  "id": "s185307",
+  "name": "Sin Radio",
+  "url": "https://solid67.streamupsolutions.com/proxy/lqomhdjk?mp=/;type=mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s185307q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s87091",
+  "name": "SKAI 92.6 FM",
+  "url": "http://s1.onweb.gr:8866/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s87091q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ειδήσεις",
+  "freq": "92.6"
+ },
+ {
+  "id": "s24726",
+  "name": "Skai FM",
+  "url": "http://netradio.live24.gr:80/skai1003",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s24726q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Λόγος",
+  "freq": "100.3"
+ },
+ {
+  "id": "s102604",
+  "name": "sky fm 100,7",
+  "url": "http://sc2.streamwithq.com:8060/;",
+  "logo": "https://cdn-profiles.tunein.com/s102604/images/logoq.png?t=637239437310000000",
+  "category": "greek",
+  "city": "Evrinos",
+  "genre": "Ελληνική μουσική",
+  "freq": "100.7"
+ },
+ {
+  "id": "s9066",
+  "name": "Sky Radio 99.2",
+  "url": "https://media.skyradio.gr:9920/stream",
+  "logo": "https://cdn-profiles.tunein.com/s9066/images/logoq.jpg?t=638974878870000000",
+  "category": "greek",
+  "city": "Ιωάννινα",
+  "genre": "Ελληνική μουσική",
+  "freq": "99.2"
+ },
+ {
+  "id": "s297521",
+  "name": "Skyline Thessaloniki",
+  "url": "https://a10.asurahosting.com:8140/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s297521/images/logoq.jpg?t=638887319400000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "House"
+ },
+ {
+  "id": "s284614",
+  "name": "Smooth Radiostation",
+  "url": "https://solid9.streamupsolutions.com/proxy/lrazisyb?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s284614/images/logoq.jpg?t=637740231900000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "80s"
+ },
+ {
+  "id": "s102473",
+  "name": "Sohos FM 88.7",
+  "url": "https://solid55.streamupsolutions.com/proxy/zskzsrci?mp=/1",
+  "logo": "https://cdn-profiles.tunein.com/s102473/images/logoq.png?t=637225620660000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "88.7"
+ },
+ {
+  "id": "s78188",
+  "name": "Sok FM",
+  "url": "https://stream.radiojar.com/zeqcyyvu48hvv",
+  "logo": "https://cdn-profiles.tunein.com/s78188/images/logoq.png?t=636734674773800000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop",
+  "freq": "104.8"
+ },
+ {
+  "id": "s350834",
+  "name": "Sokolata 102.4",
+  "url": "https://radio.streamings.gr/proxy/sokolatafm?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s350834/images/logoq.png?t=639028545590000000",
+  "category": "greek",
+  "city": "Σέρρες",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.4"
+ },
+ {
+  "id": "s154634",
+  "name": "Soul Radio",
+  "url": "https://cast4.magicstreams.gr:2200/ssl/soulradio?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s154634/images/logoq.png?t=637204957360000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s357711",
+  "name": "Sport Flash",
+  "url": "https://stream.zeno.fm/2wguz8uqztrtv",
+  "logo": "https://cdn-profiles.tunein.com/s357711/images/logoq.png?t=639170026150000000",
+  "category": "greek",
+  "city": "Νεάπολη",
+  "genre": "Μουσική 00s"
+ },
+ {
+  "id": "s154721",
+  "name": "SPORT FM",
+  "url": "http://www.gointernet.gr:8005/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s154721q.png",
+  "category": "greek",
+  "city": "Βόλος",
+  "genre": "Αθλητικά & ειδήσεις",
+  "freq": "89.5"
+ },
+ {
+  "id": "s363446",
+  "name": "Star 929",
+  "url": "https://netradio.live24.gr/star929-nauplio",
+  "logo": "https://cdn-profiles.tunein.com/s363446/images/logoq.png?t=639281077690000000",
+  "category": "greek",
+  "city": "Ναύπλιο",
+  "genre": "Top 40 & pop",
+  "freq": "92.9"
+ },
+ {
+  "id": "s87089",
+  "name": "Star FM",
+  "url": "https://sh.onweb.gr/8800/stream",
+  "logo": "https://cdn-profiles.tunein.com/s87089/images/logoq.jpg?t=637969323290000000",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Top 40 & pop",
+  "freq": "88.8"
+ },
+ {
+  "id": "s8049",
+  "name": "Star FM",
+  "url": "https://stream-relay-01.digitalstar.gr/stream",
+  "logo": "https://cdn-profiles.tunein.com/s8049/images/logoq.png?t=637830110020000000",
+  "category": "greek",
+  "city": "Λαμία",
+  "genre": "Ειδήσεις",
+  "freq": "97.1"
+ },
+ {
+  "id": "s304823",
+  "name": "Star fm Xanthi",
+  "url": "http://onairmediagroup.live24.gr/star888xanthi",
+  "logo": "https://cdn-profiles.tunein.com/s304823/images/logoq.png?t=637297327950000000",
+  "category": "greek",
+  "city": "Ξάνθη",
+  "genre": "Ελληνική μουσική",
+  "freq": "88.8"
+ },
+ {
+  "id": "s351769",
+  "name": "Star Radio Gr",
+  "url": "https://strw3.openstream.co/2443",
+  "logo": "https://cdn-profiles.tunein.com/s351769/images/logoq.png?t=639044819590000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Μουσική"
+ },
+ {
+  "id": "s356878",
+  "name": "StarFM",
+  "url": "https://mediaserver.cubecast.gr/proxy/starfm",
+  "logo": "https://cdn-profiles.tunein.com/s356878/images/logoq.png?t=639152884750000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s266589",
+  "name": "Status Internet Radio",
+  "url": "https://azura.streams.ovh/listen/statuswebradio/public",
+  "logo": "https://cdn-profiles.tunein.com/s266589/images/logoq.jpg?t=639279952260000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Top 40 & pop"
+ },
+ {
+  "id": "s355356",
+  "name": "Statusradio 94.2",
+  "url": "https://eco.onestreaming.com/proxy/statusradio/stream",
+  "logo": "https://cdn-profiles.tunein.com/s355356/images/logoq.jpg?t=639119308490000000",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Ειδήσεις",
+  "freq": "94"
+ },
+ {
+  "id": "s78186",
+  "name": "STIGMA FM",
+  "url": "https://sp3.streams.ovh/8062/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78186q.png",
+  "category": "greek",
+  "city": "Ζάκυνθος",
+  "genre": "Easy listening",
+  "freq": "97.6"
+ },
+ {
+  "id": "s140234",
+  "name": "Stoxos Fm",
+  "url": "http://s3.onweb.gr:8016",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s140234q.png",
+  "category": "greek",
+  "city": "Θάσος",
+  "freq": "98.9"
+ },
+ {
+  "id": "s299027",
+  "name": "Stoxos fm 104,9",
+  "url": "https://rdst.win:37777/stream",
+  "logo": "https://cdn-profiles.tunein.com/s299027/images/logoq.jpg?t=637528043890000000",
+  "category": "greek",
+  "city": "Καρπενήσι",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s206353",
+  "name": "Street Radio",
+  "url": "https://streamyourdream.org:8104/stream",
+  "logo": "https://cdn-profiles.tunein.com/s206353/images/logoq.png?t=637299910600000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ψυχαγωγία & μέσα"
+ },
+ {
+  "id": "s78264",
+  "name": "Studio 1",
+  "url": "http://s3.onweb.gr:8872/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78264q.png",
+  "category": "greek",
+  "city": "Κέρκυρα",
+  "genre": "Κλασική",
+  "freq": "87.6"
+ },
+ {
+  "id": "s234505",
+  "name": "Studio 3",
+  "url": "http://stream3.468.gr:9994",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s234505q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s120222",
+  "name": "Styl FM",
+  "url": "http://s3.onweb.gr:8530/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s120222q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική",
+  "freq": "104.8"
+ },
+ {
+  "id": "s102666",
+  "name": "Stylida FM",
+  "url": "https://aphrodite.freespirits.gr:8110/radio.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s102666q.png",
+  "category": "greek",
+  "city": "Λαμία",
+  "genre": "Ελληνικός λόγος",
+  "freq": "94.1"
+ },
+ {
+  "id": "s102853",
+  "name": "Super 904",
+  "url": "http://dione.shoutca.st:8530/",
+  "logo": "https://cdn-profiles.tunein.com/s102853/images/logoq.png?t=636463597594500000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Top 40 & pop",
+  "freq": "90.4"
+ },
+ {
+  "id": "s275733",
+  "name": "TA DAKRYA",
+  "url": "https://cast.iplayradio.net/radio/9000/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s275733q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Gospel"
+ },
+ {
+  "id": "s283412",
+  "name": "The 20th Century Classical Radio",
+  "url": "https://cast1.asurahosting.com/proxy/yiannis6/stream",
+  "logo": "https://cdn-profiles.tunein.com/s283412/images/logoq.png?t=639276760110000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Κλασική",
+  "freq": "12644"
+ },
+ {
+  "id": "s344032",
+  "name": "THEMA KRITIS 103,1",
+  "url": "https://party-spirosb.radioca.st",
+  "logo": "https://cdn-profiles.tunein.com/s344032/images/logoq.png?t=638847187770000000",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Λόγος",
+  "freq": "103.1"
+ },
+ {
+  "id": "s78184",
+  "name": "Thessaloniki Free Radio",
+  "url": "http://155.207.18.114:8000/1431high",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78184q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Πανεπιστημιακό ραδιόφωνο",
+  "freq": "1431"
+ },
+ {
+  "id": "s122794",
+  "name": "ThessRadio",
+  "url": "https://noc.ezhellas.com:30580/live",
+  "logo": "https://cdn-profiles.tunein.com/s122794/images/logoq.png?t=637255043000000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s205140",
+  "name": "THNX RADIO",
+  "url": "https://radio.streamings.gr/proxy/thnxradio?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s205140/images/logoq.jpg?t=637510164930000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παγκόσμια μουσική"
+ },
+ {
+  "id": "s97283",
+  "name": "Thraki FM",
+  "url": "http://eco.onestreaming.com:8010/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s97283q.png",
+  "category": "greek",
+  "city": "Αλεξανδρούπολη",
+  "genre": "Indie",
+  "freq": "99.8"
+ },
+ {
+  "id": "s303530",
+  "name": "To Pikap Radio",
+  "url": "http://comet.shoutca.st:8430/live",
+  "logo": "https://cdn-profiles.tunein.com/s303530/images/logoq.png?t=636518040415730000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ποικίλο"
+ },
+ {
+  "id": "s110243",
+  "name": "Top FM",
+  "url": "http://s6.onweb.gr:8012/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s110243q.png",
+  "category": "greek",
+  "city": "Βόλος",
+  "genre": "Ελληνική μουσική",
+  "freq": "106.4"
+ },
+ {
+  "id": "s355409",
+  "name": "TOP fm 102.4",
+  "url": "https://mcr.streams.gr/listen/topfm1024",
+  "logo": "https://cdn-profiles.tunein.com/s355409/images/logoq.png?t=639120144560000000",
+  "category": "greek",
+  "city": "Ρόδος",
+  "genre": "Ελληνική μουσική",
+  "freq": "102.4"
+ },
+ {
+  "id": "s78178",
+  "name": "Traffic FM",
+  "url": "http://s5.onweb.gr:8506",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78178q.png",
+  "category": "greek",
+  "city": "Ηράκλειο",
+  "genre": "Top 40 & pop",
+  "freq": "91.8"
+ },
+ {
+  "id": "s196811",
+  "name": "Trance Athena",
+  "url": "https://cast.streams.ovh:8008/stream",
+  "logo": "https://cdn-profiles.tunein.com/s196811/images/logoq.jpg?t=636580075111630000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Trance"
+ },
+ {
+  "id": "s358593",
+  "name": "Tranzistor 100.3",
+  "url": "https://metromedia.live24.gr/tranzistor1003thess",
+  "logo": "https://cdn-profiles.tunein.com/s358593/images/logoq.png?t=639190984320000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ελληνική μουσική",
+  "freq": "100.3"
+ },
+ {
+  "id": "s103754",
+  "name": "Trikala 103,5 Topiki",
+  "url": "http://s6.onweb.gr:8004",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103754q.png",
+  "category": "greek",
+  "city": "Τρίκαλα",
+  "genre": "Ελληνική μουσική",
+  "freq": "103.5"
+ },
+ {
+  "id": "s24866",
+  "name": "Trito",
+  "url": "https://radiostreaming.ert.gr/ert-trito",
+  "logo": "https://cdn-profiles.tunein.com/s24866/images/logoq.png?t=639250566780000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Κλασική",
+  "freq": "90.9"
+ },
+ {
+  "id": "s190414",
+  "name": "True Life in God Radio Greek",
+  "url": "https://stream.tligradio.org/listen/greek/radio.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s190414q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Χριστιανικός λόγος"
+ },
+ {
+  "id": "s107560",
+  "name": "Tsirigo FM",
+  "url": "http://s2.onweb.gr:8622/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s107560q.png",
+  "category": "greek",
+  "city": "Κύθηρα",
+  "genre": "Ελληνική μουσική",
+  "freq": "105.6"
+ },
+ {
+  "id": "s79361",
+  "name": "UP RADIO - Athens",
+  "url": "https://athensupradio.evostream.gr/listen/up_radio_-_athens/radio.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s79361/images/logoq.jpg?t=639025594590000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Dance & electronic",
+  "freq": "88"
+ },
+ {
+  "id": "s130490",
+  "name": "Vanilla Radio - Deep Flavour",
+  "url": "https://stream.vanillaradio.com:8012/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s130490q.png",
+  "category": "greek",
+  "city": "Κρέστενα",
+  "genre": "Dance & electronic"
+ },
+ {
+  "id": "s208277",
+  "name": "Vanilla Radio - Smooth Flavour",
+  "url": "https://smooth.vanillaradio.com:8006/live",
+  "logo": "https://cdn-profiles.tunein.com/s208277/images/logoq.png?t=637225669750000000",
+  "category": "greek",
+  "city": "Κρέστενα",
+  "genre": "Easy listening"
+ },
+ {
+  "id": "s168619",
+  "name": "Velvet 96.8 FM",
+  "url": "http://s10.voscast.com:9942",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s168619q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ενήλικο ποπ/ροκ",
+  "freq": "96.8"
+ },
+ {
+  "id": "s126150",
+  "name": "Velvet.FM",
+  "url": "https://ice.onestreaming.com/velvetfm",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s126150q.png",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s209969",
+  "name": "venus",
+  "url": "http://dos.venus91.gr:9100/stream",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s0q.png",
+  "category": "greek",
+  "city": "Χανιά",
+  "genre": "Ελληνική μουσική",
+  "freq": "91"
+ },
+ {
+  "id": "s102726",
+  "name": "Venus FM",
+  "url": "https://cast6.my-control-panel.com/proxy/venus1051/stream",
+  "logo": "https://cdn-profiles.tunein.com/s102726/images/logoq.png?t=637668205760000000",
+  "category": "greek",
+  "city": "Πύργος",
+  "genre": "Top 40 & pop",
+  "freq": "105.1"
+ },
+ {
+  "id": "s103181",
+  "name": "Vibe FM",
+  "url": "https://sh.onweb.gr:9540",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s103181q.png",
+  "category": "greek",
+  "city": "Λάρισα",
+  "genre": "Chill",
+  "freq": "95.4"
+ },
+ {
+  "id": "s154644",
+  "name": "Viva FM",
+  "url": "http://s3.onweb.gr:8030/",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s154644q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Ποικίλο",
+  "freq": "88.3"
+ },
+ {
+  "id": "s351552",
+  "name": "Viva Fm Greece",
+  "url": "https://s17.myradiostream.com/8742/listen.mp3",
+  "logo": "https://cdn-profiles.tunein.com/s351552/images/logoq.png?t=639040661780000000",
+  "category": "greek",
+  "city": "Πτολεμαΐδα",
+  "genre": "Top 40 & pop",
+  "freq": "95.3"
+ },
+ {
+  "id": "s248857",
+  "name": "Voice of Greece",
+  "url": "https://radiostreaming.ert.gr/ert-voiceofgreece",
+  "logo": "https://cdn-profiles.tunein.com/s248857/images/logoq.png?t=637768573410000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Πολιτισμός"
+ },
+ {
+  "id": "s347488",
+  "name": "Voice Radio",
+  "url": "https://stream.radiojar.com/u52ufw1qayduv",
+  "logo": "https://cdn-profiles.tunein.com/s347488/images/logoq.png?t=639173048570000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Εναλλακτικό ροκ",
+  "freq": "102"
+ },
+ {
+  "id": "s358672",
+  "name": "Volos Dee Jay 104.5",
+  "url": "https://s6.onweb.gr/8450/stream",
+  "logo": "https://cdn-profiles.tunein.com/s358672/images/logoq.png?t=639193192600000000",
+  "category": "greek",
+  "city": "Βόλος",
+  "freq": "104.5"
+ },
+ {
+  "id": "s258280",
+  "name": "Volume Radio",
+  "url": "http://i6.streams.ovh:16142/stream",
+  "logo": "https://cdn-profiles.tunein.com/s258280/images/logoq.jpg?t=637876569650000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Ελληνική μουσική"
+ },
+ {
+  "id": "s356879",
+  "name": "Wave Radio",
+  "url": "https://mediaserver.cubecast.gr/proxy/wave",
+  "logo": "https://cdn-profiles.tunein.com/s356879/images/logoq.png?t=639152920440000000",
+  "category": "greek",
+  "city": "Αττική",
+  "genre": "Εναλλακτικό ροκ"
+ },
+ {
+  "id": "s116175",
+  "name": "Wild Radio",
+  "url": "http://sip.wildradio.gr:8037/",
+  "logo": "https://cdn-profiles.tunein.com/s116175/images/logoq.jpg?t=637642923550000000",
+  "category": "greek",
+  "city": "Κορυδαλλός",
+  "genre": "Ροκ"
+ },
+ {
+  "id": "s187567",
+  "name": "Wonder Radio",
+  "url": "https://ice.onestreaming.com/wonder",
+  "logo": "https://cdn-profiles.tunein.com/s187567/images/logoq.png?t=636480027843530000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Indie"
+ },
+ {
+  "id": "s142721",
+  "name": "XRadio",
+  "url": "http://live.ellinikos.gr:8010/913.mp3",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s142721q.png",
+  "category": "greek",
+  "city": "Λιβαδειά",
+  "genre": "Top 40 & pop",
+  "freq": "91.3"
+ },
+ {
+  "id": "s267568",
+  "name": "Xradio",
+  "url": "https://cast.radiohost.ovh/xradio?mp=/stream",
+  "logo": "https://cdn-profiles.tunein.com/s267568/images/logoq.png?t=637292134910000000",
+  "category": "greek",
+  "city": "Ελλάδα",
+  "genre": "Ενήλικο ποπ/ροκ"
+ },
+ {
+  "id": "s109760",
+  "name": "Yes! 91,2",
+  "url": "https://ams-pioneer02.dedicateware.com:1060",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s109760q.png",
+  "category": "greek",
+  "city": "Πάτρα",
+  "genre": "Dance",
+  "freq": "91.2"
+ },
+ {
+  "id": "s102537",
+  "name": "Yparxw FM",
+  "url": "http://cast4.magicstreams.gr:10186/live",
+  "logo": "https://cdn-profiles.tunein.com/s102537/images/logoq.png?t=637448529540000000",
+  "category": "greek",
+  "city": "Αθήνα",
+  "genre": "Παραδοσιακή",
+  "freq": "101.4"
+ },
+ {
+  "id": "s78170",
+  "name": "Zoo Radio",
+  "url": "http://s10.voscast.com:9940",
+  "logo": "https://cdn-radiotime-logos.tunein.com/s78170q.png",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Top 40 & pop",
+  "freq": "90.8"
+ },
+ {
+  "id": "s363547",
+  "name": "Πτήση FM 103,2",
+  "url": "https://s6.e-resellers.gr:8098",
+  "logo": "https://cdn-profiles.tunein.com/s363547/images/logoq.png?t=639282516150000000",
+  "category": "greek",
+  "city": "Χαλκίδα",
+  "genre": "Ελληνικός λόγος",
+  "freq": "103.2"
+ },
+ {
+  "id": "s352107",
+  "name": "ΡΑΔΙΟ ΑΛΙΒΕΡΙ 1",
+  "url": "https://stream.radiojar.com/gby4re6bhnuvv",
+  "logo": "https://cdn-profiles.tunein.com/s352107/images/logoq.png?t=639052006280000000",
+  "category": "greek",
+  "city": "Αλιβέρι",
+  "genre": "Μουσική",
+  "freq": "102"
+ },
+ {
+  "id": "s361762",
+  "name": "ΡΑΔΙΟ ΜΑΚΕΔΟΝΙΑ 108.0 FM",
+  "url": "https://stream-177.surfernetwork.com/pbxkwfmzaitvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwYnhrd2ZtemFpdHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJ1eVl0UFp1TlRpZWdEbWRONEJiX0RnIiwiaWF0IjoxNzkwNzEyMjExLCJleHAiOjE3OTA3MTIyNzF9.jp_K2tMVJop0NdZ86YyQrW0tzRSfGoP7P8GFjzO_CYw",
+  "logo": "https://cdn-profiles.tunein.com/s361762/images/logoq.jpg?t=639263090430000000",
+  "category": "greek",
+  "city": "Θεσσαλονίκη",
+  "genre": "Podcast streams 24/7",
+  "freq": "108"
+ },
+ {
+  "id": "s364259",
+  "name": "Ράδιο Ρόδος",
+  "url": "https://everestcast.streams.ovh:1230/stream",
+  "logo": "https://cdn-profiles.tunein.com/s364259/images/logoq.jpg?t=639294903340000000",
+  "category": "greek",
+  "city": "Ρόδος",
+  "genre": "Ελληνική μουσική"
  }
 ]

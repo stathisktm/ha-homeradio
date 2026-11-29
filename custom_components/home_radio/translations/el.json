@@ -137,6 +137,28 @@
           "description": "0 έως 12."
         }
       }
+    },
+    "enqueue_youtube": {
+      "name": "Βάλε τραγούδι YouTube στην ουρά",
+      "description": "Βάζει ένα τραγούδι YouTube μετά από ό,τι παίζει και μετά από όσα μπήκαν πριν· μετά συνεχίζει το Mix του YouTube.",
+      "fields": {
+        "url": {
+          "name": "URL βίντεο",
+          "description": "Το βίντεο YouTube για την ουρά."
+        },
+        "title": {
+          "name": "Τίτλος",
+          "description": "Φαίνεται στην ουρά."
+        },
+        "channel": {
+          "name": "Κανάλι",
+          "description": "Φαίνεται στην ουρά."
+        },
+        "duration": {
+          "name": "Διάρκεια",
+          "description": "Δευτερόλεπτα."
+        }
+      }
     }
   }
 }

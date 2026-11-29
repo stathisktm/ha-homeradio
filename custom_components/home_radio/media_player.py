@@ -61,6 +61,7 @@ from .const import (
     SERVICE_REMOVE_LIST,
     SERVICE_PLAY_YOUTUBE,
     SERVICE_SEARCH_YOUTUBE,
+    SERVICE_ENQUEUE_YOUTUBE,
     SERVICE_SET_CROSSFADE,
     SPOTIFY_MATCH_RESULTS,
     SPOTIFY_MATCH_TOLERANCE_S,
@@ -75,7 +76,7 @@ from .stations import StationStore
 from .debuglog import dlog
 from .logos import display_logo
 from .stream_view import register_mix, short_url
-from .youtube import ResolvedAudio, YoutubeTrack, async_resolve, async_search
+from .youtube import ResolvedAudio, YoutubeTrack, async_mix, async_resolve, async_search
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -123,6 +124,16 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry, async_add_e
         SERVICE_PLAY_YOUTUBE,
         {vol.Optional("query"): cv.string, vol.Optional("url"): cv.string},
         "async_play_youtube",
+    )
+    platform.async_register_entity_service(
+        SERVICE_ENQUEUE_YOUTUBE,
+        {
+            vol.Required("url"): cv.string,
+            vol.Optional("title"): cv.string,
+            vol.Optional("channel"): cv.string,
+            vol.Optional("duration"): vol.Coerce(int),
+        },
+        "async_enqueue_youtube",
     )
     platform.async_register_entity_service(
         SERVICE_SEARCH_YOUTUBE,
@@ -177,6 +188,10 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
         self._kind: str | None = None
         self._station: dict[str, str] | None = None
         self._queue: list[YoutubeTrack] = []
+        # Songs the Mix top-up appended (taken out again when one is queued with "+"), and the
+        # songs queued with "+" still to play, in the order they were added.
+        self._mix_added: set[str] = set()
+        self._user_queued: list[str] = []
         self._index = -1
         self._query: str | None = None
         self._played: set[str] = set()
@@ -420,7 +435,9 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
 
     @property
     def source_list(self) -> list[str]:
-        return [s["name"] for s in self._stations.stations]
+        # The favorites only: a 581-entry source dropdown is unusable. select_source still finds
+        # any station by name.
+        return [s["name"] for s in self._stations.favorites]
 
     @property
     def extra_state_attributes(self) -> dict[str, Any]:
@@ -433,7 +450,7 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
             "recent_searches": self._recent,
             "stations": [
                 {"id": s["id"], "name": s["name"], "logo": display_logo(s),
-                 "category": s.get("category", "")}
+                 **{k: s[k] for k in ("fav", "city", "genre", "freq") if k in s}}
                 for s in self._stations.stations
             ],
             "target": self._target,
@@ -485,6 +502,8 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
         seq = self._seq
         track = self._queue[index]
         self._kind, self._index, self._loading = KIND_YOUTUBE, index, True
+        if track.video_id in self._user_queued:
+            self._user_queued.remove(track.video_id)
         self._now = ResolvedAudio("", track.title, track.channel, track.duration, track.thumbnail)
         self.async_write_ha_state()
         prepared, self._prepared = self._prepared, None
@@ -502,7 +521,8 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
         if resolved is None:
             dlog(self.hass, f"RESOLVE failed {track.url or track.query}")
             self._loading = False
-            if skips < MAX_SKIPS and index + 1 < len(self._queue):
+            # A search pick is queued alone: if it won't play, YouTube's Mix for it is what's next.
+            if skips < MAX_SKIPS and (index + 1 < len(self._queue) or await self._async_more_for_queue()):
                 await self._async_play_queue_item(index + 1, skips + 1)
             else:
                 self.async_write_ha_state()
@@ -755,13 +775,22 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
         return True
 
     async def _async_more_for_queue(self) -> bool:
-        """Autoplay ran past the results: fetch a bigger page for the same search (or one built
-        from the last title) and append what hasn't been played yet."""
+        """The queue is running out: append what YouTube itself would play next — its Mix for the
+        song playing now — minus what's queued or played already. Only if that can't be read, a
+        bigger page of the same search (or one built from the last title) instead."""
         current = self._queue[self._index] if 0 <= self._index < len(self._queue) else None
-        query = self._query or (f"{current.channel} {current.title}" if current else None)
+        known = {t.video_id for t in self._queue} | self._played
+        fresh: list[YoutubeTrack] = []
+        if current is not None and current.video_id:
+            fresh = [t for t in await async_mix(self.hass, current.video_id, YT_MORE_SIZE) if t.video_id not in known]
+            if fresh:
+                dlog(self.hass, f"MIX after {current.video_id}: +{len(fresh)}")
+                self._mix_added.update(t.video_id for t in fresh)
+                self._queue.extend(fresh)
+                return True
+        query = self._query or (f"{current.channel} {current.title}".strip() if current else None)
         if not query:
             return False
-        known = {t.video_id for t in self._queue} | self._played
         fresh = [t for t in await async_search(self.hass, query, YT_MORE_SIZE) if t.video_id not in known]
         music = [t for t in fresh if YT_MUSIC_MIN_S <= t.duration <= YT_MUSIC_MAX_S] or fresh
         self._queue.extend(music)
@@ -779,10 +808,13 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
             if nxt >= len(self._queue) and step > 0 and not await self._async_more_for_queue():
                 return
             await self._async_play_queue_item(max(0, min(nxt, len(self._queue) - 1)))
+            # Near the end (e.g. the songs added with "+" are running out): the Mix goes on after them.
+            self.hass.async_create_task(self._async_top_up_queue())
         elif self._kind == KIND_STATION and self._station and self._stations.stations:
-            ids = [s["id"] for s in self._stations.stations]
+            queue = self._stations.queue_for(self._station["id"])
+            ids = [s["id"] for s in queue]
             i = ids.index(self._station["id"]) if self._station["id"] in ids else 0
-            await self._async_start_station(self._stations.stations[(i + step) % len(ids)])
+            await self._async_start_station(queue[(i + step) % len(ids)])
 
     def _remember(self, query: str) -> None:
         self._recent = [query] + [q for q in self._recent if q.lower() != query.lower()]
@@ -831,8 +863,40 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
             raise HomeAssistantError(f"Δεν βρέθηκαν αποτελέσματα για: {query}")
         self._end_cast()
         self._query, self._list_id, self._list_name = query, None, None
-        self._queue, self._played = list(results), set()
-        await self._async_play_queue_item(start)
+        # Only the picked song: after it comes YouTube's own Mix for it (fetched right away, so
+        # Next and the queue already show it), never the next search result.
+        self._queue, self._played = [results[start]], set()
+        self._mix_added, self._user_queued = set(), []
+        await self._async_play_queue_item(0)
+        self.hass.async_create_task(self._async_top_up_queue())
+
+    async def async_enqueue_youtube(self, url: str, title: str = "", channel: str = "", duration: int = 0) -> None:
+        """"+" on a search result: the song goes after what's playing and after the songs already
+        added this way (in that order), ahead of the Mix — which is taken out and fetched again
+        once the added songs are close to running out, as after a single picked song. With no
+        YouTube queue playing it simply plays, like a tap."""
+        vid = url.split("v=")[-1].split("&")[0] if "v=" in url else url.rstrip("/").rsplit("/", 1)[-1]
+        if self._kind != KIND_YOUTUBE or not self._queue:
+            await self.async_play_youtube(url=url)
+            return
+        track = YoutubeTrack(vid, f"https://www.youtube.com/watch?v={vid}", title, channel, int(duration or 0),
+                             f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg")
+        head, upcoming = self._queue[: self._index + 1], self._queue[self._index + 1:]
+        kept = [t for t in upcoming if t.video_id not in self._mix_added]
+        added = 0
+        while added < len(kept) and kept[added].video_id in self._user_queued:
+            added += 1
+        self._queue = head + kept[:added] + [track] + kept[added:]
+        self._mix_added &= {t.video_id for t in self._queue}
+        self._user_queued.append(vid)
+        self._prepared = None  # whatever was readied as "next" may not be next any more
+        dlog(self.hass, f"ENQUEUE {vid} at #{self._index + added + 1} (queue {len(self._queue)})")
+        self.async_write_ha_state()
+        self.hass.async_create_task(self._async_top_up_queue())
+
+    async def _async_top_up_queue(self) -> None:
+        if self._kind == KIND_YOUTUBE and self._index >= len(self._queue) - 2 and await self._async_more_for_queue():
+            self.async_write_ha_state()
 
     async def async_play_spotify(self, url: str) -> None:
         """A Spotify playlist, album or song (the link as shared from the app): its songs become
@@ -857,6 +921,7 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
         self._queue = [YoutubeTrack("", "", s.title, s.artists, s.duration, found.image, query=s.query)
                        for s in found.songs]
         self._played = set()
+        self._mix_added, self._user_queued = set(), []
         await self._async_play_queue_item(0)
 
     async def _async_start_list(self, saved: dict[str, Any], start: int = 0, shuffle: bool = False) -> None:
@@ -874,6 +939,7 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
             random.shuffle(self._queue)
             start = 0
         self._played = set()
+        self._mix_added, self._user_queued = set(), []
         self._playlists.touch(saved["id"])
         await self._async_play_queue_item(max(0, min(start, len(self._queue) - 1)))
 
@@ -932,6 +998,7 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
         self._queue = [YoutubeTrack(video_id, f"https://www.youtube.com/watch?v={video_id}", "", "", 0,
                                     f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg")]
         self._played = set()
+        self._mix_added, self._user_queued = set(), []
         await self._async_play_queue_item(0)
         seq = self._seq
         ok = self._now is not None and bool(self._now.stream_url)
@@ -1057,7 +1124,13 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
 
         stations_dir = BrowseMedia(
             media_class=MediaClass.DIRECTORY, media_content_id="stations", media_content_type="home_radio",
-            title="Σταθμοί", can_play=False, can_expand=True, children_media_class=MediaClass.CHANNEL,
+            title="Σταθμοί — αγαπημένοι", can_play=False, can_expand=True, children_media_class=MediaClass.CHANNEL,
+            children=[station_item(s) for s in self._stations.favorites],
+            thumbnail="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fb/512.png",
+        )
+        all_stations_dir = BrowseMedia(
+            media_class=MediaClass.DIRECTORY, media_content_id="all_stations", media_content_type="home_radio",
+            title="Όλοι οι σταθμοί", can_play=False, can_expand=True, children_media_class=MediaClass.CHANNEL,
             children=[station_item(s) for s in self._stations.stations],
             thumbnail="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fb/512.png",
         )
@@ -1094,10 +1167,10 @@ class HomeRadioPlayer(MediaPlayerEntity, RestoreEntity):
             ],
             thumbnail="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3b6/512.png",
         )
-        folders = {"stations": stations_dir, "lists": lists_dir, "recent": recent_dir, "queue": queue_dir}
+        folders = {"stations": stations_dir, "all_stations": all_stations_dir, "lists": lists_dir, "recent": recent_dir, "queue": queue_dir}
         if media_content_id in folders:
             return folders[media_content_id]
-        shown = [stations_dir] + ([lists_dir] if lists else []) + [recent_dir] + ([queue_dir] if self._queue else [])
+        shown = [stations_dir, all_stations_dir] + ([lists_dir] if lists else []) + [recent_dir] + ([queue_dir] if self._queue else [])
         return BrowseMedia(
             media_class=MediaClass.DIRECTORY, media_content_id="root", media_content_type="home_radio",
             title="Home Radio", can_play=False, can_expand=True,

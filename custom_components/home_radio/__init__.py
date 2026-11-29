@@ -59,7 +59,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     stations = StationStore(hass, entry.entry_id, tv_urls(entry))
     await stations.async_load()
     entry.async_create_background_task(
-        hass, logos.async_prefetch(hass, list(stations.stations)), "home_radio_logo_prefetch"
+        hass, logos.async_prefetch(hass, list(stations.favorites)), "home_radio_logo_prefetch"
     )
     playlists = PlaylistStore(hass, entry.entry_id)
     await playlists.async_load()
