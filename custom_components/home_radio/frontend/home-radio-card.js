@@ -30,9 +30,11 @@ ha-card { display:block; position:relative; overflow:hidden; padding:0; }
 .hero { position:relative; padding:20px; color:#fff; min-height:170px; isolation:isolate; overflow:hidden; }
 [hidden] { display:none !important; }
 .hero .bg { position:absolute; inset:-40px; background-size:cover; background-position:center;
-  filter:blur(38px) saturate(1.5) brightness(.55); transform:scale(1.15); z-index:-2; transition:background-image .6s; }
+  filter:blur(38px) saturate(1.5) brightness(.55); transform:scale(1.15); z-index:-2; transition:background-image .6s;
+  opacity:var(--hr-hero-opacity, .6); }
 .hero::after { content:""; position:absolute; inset:0; z-index:-1;
-  background:linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.45)); }
+  background:linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.25)); }
+/* see-through like the theme's other cards: the card background shows behind the hero */
 .hero.empty .bg { background:linear-gradient(135deg, var(--hr-accent), var(--hr-accent-2)); filter:none; }
 .top { display:flex; gap:18px; align-items:center; }
 .art { flex:none; width:118px; height:118px; border-radius:18px; background:#fff center/contain no-repeat;
