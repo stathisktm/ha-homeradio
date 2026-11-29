@@ -2,6 +2,7 @@
 // type: custom:home-radio-card
 // entity: media_player.home_radio     # optional, found automatically
 // tabs: [stations, lists, youtube, queue]    # optional
+// theme: ios-dark-mode-blue-red             # optional, an HA theme for this card only (like the other cards)
 
 const ICONS = {
   play: "M8 5.14v13.72L19 12z",
@@ -134,6 +135,7 @@ class HomeRadioCard extends HTMLElement {
 
   setConfig(config) {
     this._config = { tabs: ["stations", "lists", "youtube", "queue"], ...config };
+    this._themeKey = undefined;
     this._tab = this._config.tabs[0];
     this._built = false;
   }
@@ -143,8 +145,30 @@ class HomeRadioCard extends HTMLElement {
   set hass(hass) {
     this._hass = hass;
     if (!this._config.entity) this._config.entity = HomeRadioCard.getStubConfig(hass).entity;
+    this._applyTheme();
     if (!this._built) this._build();
     this._update();
+  }
+
+  // Optional per-card theme: its variables are set on the card itself, so the card looks
+  // the same as the user's other cards whatever theme the dashboard / phone uses.
+  _applyTheme() {
+    const name = this._config.theme;
+    const key = name + "|" + !!this._hass?.themes?.darkMode;
+    if (this._themeKey === key) return;
+    const th = name && name !== "default" ? this._hass?.themes?.themes?.[name] : null;
+    if (name && name !== "default" && !th) return;   // themes not loaded yet, try on the next update
+    this._themeKey = key;
+    (this._themeVars || []).forEach((k) => this.style.removeProperty(k));
+    this._themeVars = [];
+    if (!th) return;
+    const modes = th.modes || {};
+    const mode = modes[this._hass.themes.darkMode ? "dark" : "light"] || modes.dark || modes.light || {};
+    for (const [k, v] of Object.entries({ ...th, ...mode })) {
+      if (typeof v !== "string") continue;
+      this.style.setProperty(`--${k}`, v);
+      this._themeVars.push(`--${k}`);
+    }
   }
 
   get _st() { return this._hass?.states[this._config.entity]; }
